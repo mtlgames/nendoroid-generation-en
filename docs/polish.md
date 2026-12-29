@@ -12,11 +12,15 @@ Phase 7 needs every box here ticked. Reviewers' Minor findings and small layout 
 - [ ] Song titles: "Generation Edit." is dropped from Love-Colored Master Spark and Maiden's Capriccio in the song list
   and save details because it doesn't fit; the credits keep it. Put it back if the list gets a third line or scrolls.
 - [ ] 13 executable strings are longer than their slot (episode titles, character names in saves). Relocate them.
-- [ ] Skill and talent lists: names over 158 px (skills) or 150 px (talents) must be drawn squeezed to the cell, the widest being
-  Jeweled Sword Zelretch (220 px). `docs/boxes.tsv` (`skill`, `talent`) and `compose.ROOMIER` already assume it.
-- [ ] Battle result item names: draw them at 0.75x or move the count right; `loot` allows 203 px, the row has 152 at 1x.
+- [ ] Skill list: names over 158 px must be drawn squeezed to the cell, the widest being Jeweled Sword Zelretch (220 px, 283 with
+  " LV 24"). `docs/boxes.tsv` (`skill`) and `compose.ROOMIER` already assume it. The talent row fits since its label is "Talent:".
+- [ ] Battle result item names: draw them at 0.75x or move the count right; the row has 152 px at 1x, items reach 201 and gear 218.
 - [ ] Target window in battle: enemy names up to 206 px start left of the strip. Widen the strip or check that it reads well.
-- [ ] Mission details: "Area" touches a long place name (Negakurai Labyrinth).
+- [ ] Mission details: values are centred on x 375, so long ones run into their label. "Area" touches Negakurai Labyrinth (180 px);
+  "Use Black★Rock Shooter" (233 px), "Mysterious Treasure 0/3" (229 px) and gear as a prize (218 px) overlap theirs. Start
+  the values after the label and squeeze them to the rule (x 312-460). `compose.ROOMIER` already assumes it.
+- [ ] Place name in the player's room: the label ("Nendoro Academy", "1F Hallway") overlaps the start of the character's speech
+  (`work/qa/draft/detail/ndch_room_04.png`). Hide or move it while she talks, then check with a two-line place name.
 - [ ] l1a1d3e19_610c - Black★Rock Shooter is investigating what caused the attacks - The roundabout phrasing softens her normally direct voice - Probably... That's what I'm trying to find out. That's why I'm investigating the academy...
 - [ ] lb93d6f66_97a1 - The creature gleefully considers its next prank - "What should I play at next~?" sounds unusually dainty for the crude, swaggering villain - Now then, what kinda trouble should I stir up next? Keh-heh-heh...!
 - [ ] lb93d6f66_9a94 - Haruhi insists the creature was bluffing - "A load of nonsense" weakens her certainty that it's deliberately lying - Obviously, it was lying! What else could've caused this!?
@@ -59,7 +63,6 @@ Phase 7 needs every box here ticked. Reviewers' Minor findings and small layout 
 - [ ] la2ce560f_5708 - Grudgingly gives up for today - The Sexy Lady loses her condescending air in defeat - I lost... I'll let you keep the place for today. But someday, I'll get myself a new home!!
 - [ ] l509fcbc1_4e5e - Demands the party take responsibility for the Boss's sulking - The Crew's scolding sounds stiff compared with their surrounding dialogue - You got the Boss into this funk, so go snap her out of it!
 - [ ] l2be96de1_530f - Wants to be left alone - "Stay out of my way" sounds combative when the Boss is withdrawing into self-pity - so leave me alone!
-- [ ] m9ba2e72d_30 - Mission description and cave unlock requirement - Missing line breaks disrupt the consistent DLC description layout - Adds the new mission\n"Grit! Battle Champion!"\n* Unlock this map first:\n"Nendoro Cave"
 - [ ] ma8901b5a_160 - A quiet sigh - "Phew" gives Nagato an unusually expressive sense of relief - Haa...
 - [ ] m93e64502_20 - Louise announces her attack - Identical to Nanoha's buoyant battle cry, losing Louise's commanding edge - Here I come! Get ready!
 - [ ] m5c97f0dc_60 - Arf steels herself for Fate's sake - "I'm doin' my best" sounds like a progress report and softens her determination - For Fate! I'm givin' it everything I've got!
@@ -132,7 +135,6 @@ Phase 7 needs every box here ticked. Reviewers' Minor findings and small layout 
 - [ ] mc736b02a_1230 - 「今回は一味違うわ…! 絶対に負けない!」 expresses determination to win this time - "I will never lose!" sounds odd immediately after admitting repeated defeats - I've lost every time so far, but this time I'm different...! I WON'T lose!
 - [ ] mc736b02a_12f0 - 「救助してもらえますか?」 explicitly requests a rescue - "Can you help?" loses the specific request - A Nendoro Academy student may have entered Negakurai Castle. Can you rescue them?
 - [ ] mc736b02a_1480 - 「様々なマネキンたち」 means various kinds of mannequins - "Mixed mannequins" sounds unnatural - Beat a mix of mannequins in back-to-back battles!
-- [ ] mc736b02a_1730 - 「恐怖!学校の怪談!」 emphasizes terror - The title loses its spooky opening flourish - School Ghost Scare!
 - [ ] mc736b02a_1770 - 「すぐ逃げてしまうので、速攻で仕留めよう!」 urges a quick defeat - Make the combat advice explicit - The sisters flee!\nBeat them fast for\n3 secret scrolls!\n* [COL SYS_NAM]Downloadable\nContent[COL SYS_DEF]
 - [ ] m81038ec6_80 - 「ハチの巣ショット」 plays on riddling someone with bullet holes - Literal “Honeycomb Shot” loses the English equivalent of the joke - Swiss Cheese!
 - [ ] m3d9773a5_b0 - 「ヤル気」状態にします means applying the Motivated buff - “Makes one allied Attacker Motivated” sounds stiff - Leaves one allied Attacker Motivated.
@@ -140,3 +142,8 @@ Phase 7 needs every box here ticked. Reviewers' Minor findings and small layout 
 - [ ] m3d9773a5_2d0 - 「ヤル気」状態にします applies the Motivated buff - “Grants Motivated” is awkward English - Restores crystals and leaves one allied Attacker Motivated.
 - [ ] mf423b4dd_180 - 「ゼロの覚醒」 means Zero's awakening - “Zero Awakening” reads like a numerical modifier - Zero Awakens
 - [ ] m55dc7802_1b0 - 「涼宮ハルヒの憂鬱」音声収録協力 means voice recording assistance for the series - Single quotes conflict with the punctuation rules, and “Recording Assistance” loses the voice-specific credit - "The Melancholy of Haruhi Suzumiya" Voice Recording Assistance
+- [ ] l4b115641_6d43 - Three stolen Student IDs to recover in total - Saying the rabbits still have three conflicts with subsequent progress reminders - The [COL SYS_NAM]Wild Rabbits[COL SYS_DEF] stole three [COL SYS_NAM]Student IDs[COL SYS_DEF] in all. Please get them back for me.
+- [ ] l8745facd_4a1 - Treasure found with inventory full - “Obtained” contradicts the capacity warning and differs from the earlier equivalent message - Found [STR TREASURE_NAME]...\nBut you can't carry\nany more of this item!
+- [ ] ld501491a_5239 - The Matador vows to keep improving - “Go on” and “further still” are redundant, weakening the solemn declaration - I shall continue to hone my skills.
+- [ ] lb5ad2579_6f6d - Sakura seeks sympathy for being unable to resist the cake - The cumbersome phrasing weakens her increasingly desperate attempt to justify herself before Nagato shuts her down. - Surely you can understand why I couldn't help myself once [COL SYS_CHR]Illya[COL SYS_DEF]-chan told me about it!?
+- [ ] m39fcf888_70 - Mayuri welcomes the player and invites them to stay awhile - "Take it easy!" sounds like a farewell and weakens her dreamy hospitality - Welcome to Mayushii's room! Make yourself at home~!

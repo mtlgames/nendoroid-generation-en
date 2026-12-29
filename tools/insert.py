@@ -106,8 +106,8 @@ def repack(data, groups, number, extra=()):
     return output
 
 
-def write(output, blocks, replacements, extra=()):
-    """extra: {disc archive member: new bytes} for fonts and graphics."""
+def write(output, blocks, replacements, extra=(), patch=bytes):
+    """extra: {disc archive member: new bytes} for fonts and graphics. patch: edits the executable's code."""
     if output.resolve() == ROM.resolve():
         raise ValueError("refusing to overwrite the original ISO")
     groups = defaultdict(lambda: defaultdict(list))
@@ -117,7 +117,7 @@ def write(output, blocks, replacements, extra=()):
             groups[scope][row["source"]].append((row, replacements[row["id"]]))
     disc = groups.pop("disc")
     sfo, eboot, data = read_iso(ROM, TITLE, EXE, DATAPACK)
-    elf = fixed(original_elf(eboot), disc.pop("EBOOT.ELF"))
+    elf = patch(fixed(original_elf(eboot), disc.pop("EBOOT.ELF")))
     files = {TITLE: fixed(sfo, disc.pop("PARAM.SFO")), EXE: signed(elf),
              DATAPACK: repack(data, disc, 0, extra)}
     output.parent.mkdir(parents=True, exist_ok=True)

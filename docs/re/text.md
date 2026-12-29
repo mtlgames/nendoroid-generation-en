@@ -101,4 +101,11 @@ The extra scan for kana runs in other archive members found developer comments i
     5. `[PAGE]`: Page break / wait for input (576 uses).
     6. `[TALK <name>]`, `[TALK_L <name>]`, `[TALK_R <name>]`: Dialogue speaker nameplate & portrait side (`TALK` 4,432; `TALK_R` 805; `TALK_L` 575; 100 unique speakers; empty `[TALK ]` = narration / no nameplate). **CRITICAL:** The `<name>` text after the space IS player-visible Japanese (e.g. `[TALK セイバー]` -> `[TALK Saber]`) and MUST be translated using `glossary.md`! Note one typo in the original JP script: `[TALK　未来戦士隊員]` uses a fullwidth space `U+3000` instead of `U+0020` — fix to ASCII space in EN.
     7. Whitespace: `\n` (`U+000A`, 1,317 in MWM) = explicit line break; ` ` (`U+0020`) = 8 px halfwidth space; `　` (`U+3000`) = 16 px fullwidth space.
+  - **Nameplates (verified live, `0xd38a0..0xd397c`):** the name is cut at 32 characters and drawn at one of the nine text sizes
+    in the table at `0x227578` (0.6, 0.7 ... 1.4). Lower box: x 24, y 172, size 4 (1.0), left-aligned. Portraits: centred on x 112
+    or 367, y 250, size 6 (1.2). `tools/patches.py` makes the portraits size 5 (1.1), centred on 116 and 363.
+  - **Names a variable can draw:** `compose.NAMES` lists the message tables behind each `[STR ...]`, and the lint takes the
+    widest entry. Mission targets come from `table/mission/{mainscenario,submission}_00.bin` (`MISS`, 292-byte records): three
+    `(kind, id, count)` triples from byte 184, kind 0 = defeat an enemy, 1 = collect item `id` (42-53 there, 54 in the DLC),
+    13 = clear it, -1 = none. No count is over 8.
   - **Runtime buffer limit (verified at `0xd2448`):** The message parser clears `0x800` bytes (1,024 UTF-16LE code units) at `0x4940($s5)` per string/page.

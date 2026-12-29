@@ -10,8 +10,10 @@ import pytest
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
 import ana
+import batches
 import compose
 import gfx
+import patches
 import review
 
 
@@ -45,6 +47,57 @@ def test_help_bar_keeps_words_apart():
 def test_stored_lines_survive_a_review_fix():
     changed = [r["id"] for r in rows().values() if r["en"] and compose.build(r, compose.plain(r, r["en"])) != r["en"]]
     assert changed == []
+
+
+def test_variables_are_as_wide_as_their_widest_english_name():
+    names = [r["en"].strip("\n") for r in rows().values() if "/msg_skill_" in r["source"] or "/msg_item_" in r["source"]]
+    assert "Jeweled Sword Zelretch" in names
+    assert compose.token_width("[STR SKILL_NAME]") >= compose.width("Jeweled Sword Zelretch")
+    assert compose.token_width("[STR TALENT_NAME]") >= compose.width("Assistant's Analysis")
+    assert compose.token_width("[STR CHARACTER]") >= compose.width("Black★Rock Shooter")
+    assert compose.token_width("[NUM LEVEL]") == 2 * compose.width("0")
+
+
+def test_skill_level_message_fits_the_result_window():
+    row = rows()["mf8c3e138_50"]
+    assert compose.box(row)[0] == compose.limits()["result"][0]  # no allowance for the Japanese or a squeezed list
+    line = row["en"].strip("\n").replace("[STR SKILL_NAME]", "Jeweled Sword Zelretch").replace("[NUM LEVEL]", "24")
+    assert "[" not in line and compose.width(line) <= compose.box(row)[0]
+
+
+def test_talent_row_fits_the_character_panel():
+    row = rows()["mff3a8f60_180"]
+    assert compose.box(row)[0] == compose.limits()["trait"][0]
+    line = compose.TOKEN.sub("", row["en"].strip("\n").replace("[STR TALENT_NAME]", "Assistant's Analysis"))
+    assert "Assistant's Analysis" in line and compose.width(line) <= compose.box(row)[0]
+
+
+def test_nameplates_are_checked_for_width_and_names():
+    units, _, _ = batches.load()
+    terms = [(["中佐"], ["Lieutenant Colonel"], [])]
+    assert batches.speaker_problems({"中佐": "Lieutenant Colonel"}, units, terms) == []
+    problems = "\n".join(batches.speaker_problems({"中佐": "Lt. Colonel", "凛": "W" * 40}, units, terms))
+    assert "glossary has 中佐 -> Lieutenant Colonel" in problems
+    assert "calls 中佐 Lieutenant Colonel" in problems
+    assert "px over the" in problems
+
+
+def test_a_changed_line_is_not_a_fixed_line():
+    assert review.state("a", "a", None) == "unchanged"
+    assert "not confirmed" in review.state("a", "b", None)
+    assert "not confirmed" in review.state("a", "c", ("ok", "b", ""))  # the ok was about older English
+    assert "rejected" in review.state("a", "b", ("issue", "b", "lost the thank-you"))
+    assert review.state("a", "b", ("ok", "b", "")) == ""
+
+
+def test_code_edits_check_the_original_word():
+    elf = bytearray(patches.ELF_HEADER + 0x10)
+    elf[patches.ELF_HEADER + 4:patches.ELF_HEADER + 8] = pack("<I", 0x34040006)
+    edits = {4: (0x34040006, 0x34040005)}
+    done = patches.apply(elf, edits)
+    assert unpack_from("<I", done, patches.ELF_HEADER + 4)[0] == 0x34040005 and len(done) == len(elf)
+    with pytest.raises(ValueError):
+        patches.apply(done, edits)
 
 
 def sprite(tex, rect, centre):

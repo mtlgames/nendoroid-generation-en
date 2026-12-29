@@ -1,7 +1,7 @@
 #group	wrap	line_max	shot	lines and measurement at 480x272
 talk-right	px	320	work/qa/marker/tour/talk_ch1.png	4 x80-400 before x410 cursor on last row
 talk-left	px	320	work/qa/marker/glyph/v0001_left.png	4 x80-400 mirrored portrait
-speaker	px	168	work/qa/marker/glyph/v0000_right.png	1 x270-462 centered name at 1.125x
+speaker	px	208	work/qa/nameplate/v0000_txt_000.png	1 centred on x116 (left) or x363 (right) at 1.1x with tools/patches.py: 205 px draws x8-225 and x254-471; lower box x25-450 at 1x
 talk	px	392	work/qa/marker/detail/chapter_card_ch1_06.png	3 x40-432 speaker above
 narration	px	392	work/qa/marker/detail/chapter_card_ch1_01.png	3 x40-432 before x444 cursor
 prompt	px	300	work/qa/marker/tour/dlc_list.png	3 x86-394 centered question
@@ -37,7 +37,7 @@ technique	px	242	work/qa/marker/detail/battle_cmd_01.png	1 x8-257 before scrollb
 skill-info	px	270	work/qa/marker/detail/battle_cmd_01.png	3 x8-282 at 1x
 area	px	268	work/qa/marker/tour/field_school.png	2 x10-230 centered at 0.8125x
 hub	px	160	work/qa/marker/tour/intermission.png	1 x90-216 at 0.75x
-mission	px	230	work/qa/marker/tour/obeya_mission.png	1 x46-224 before scroll at 0.75x
+mission	px	234	work/qa/marker/tour/obeya_mission.png	1 x46-224 before scroll at 0.75x (237 px)
 request	px	178	work/qa/marker/detail/obeya_mission_00.png	5 x116-254 beside portrait at 0.75x
 objective	px	236	work/qa/marker/tour/obeya_mission.png	2 x277-459 at 0.75x
 field	px	58	work/qa/marker/tour/obeya_mission.png	1 x276-320 at 0.75x, value starts at x322
@@ -53,8 +53,8 @@ score	px	100	work/qa/marker/tour/dance_menu.png	1 x23-98 before score at 0.75x
 music	px	176	work/qa/marker/detail/dance_menu_00.png	2 x34-171 before scroll at 0.75x
 stage	px	176	work/qa/marker/detail/dance_menu_03.png	1 x34-171 before scroll at 0.75x
 room	px	100	work/qa/marker/tour/ndch_room.png	1 x26-126 centered
-room-talk	px	264	work/qa/marker/detail/room-talk.png	2 x128-392
-pack	px	232	work/qa/marker/detail/dlc_list_00.png	1 x26-206 at 0.75x
+room-talk	px	264	work/qa/marker/detail/room-talk.png	2 x128-392; a third line is drawn over the balloon's lower edge
+pack	px	236	work/qa/marker/detail/dlc_list_00.png	1 x26-206 at 0.75x, scrollbar at x220
 pack-info	px	264	work/qa/marker/detail/dlc_list_00.png	4 x256-460 at 0.75x
 credits	px	560	work/qa/marker/tour/staffroll.png	1 x14-466, size per line chosen by tools/credits.py
 firmware	px	380	work/qa/marker/tour/data_install.png	6 x40-440 PSP dialog

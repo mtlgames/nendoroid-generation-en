@@ -1,4 +1,5 @@
-"""Build build/draft/draft.iso: every translated line so far with the tightened font, Japanese where there is none.
+"""Build build/draft/draft.iso: every translated line so far with the tightened font and the code edits of
+tools/patches.py, Japanese where there is no English.
 
 For looking at translations in the emulator before phase 7. Executable strings longer than their slot stay Japanese and
 are listed. `python -X utf8 tools/draft.py`
@@ -10,6 +11,7 @@ import extract
 import font
 import gfx
 import insert
+import patches
 from paths import ROOT
 
 ISO = ROOT / "build/draft/draft.iso"
@@ -34,7 +36,7 @@ def build(output=ISO):
                 long.append(f"{row['id']}: {len(text.encode())} bytes, slot {row['max']}: {text!r}")
                 text = row["jp"]
             texts[row["id"]] = text
-    insert.write(output, blocks, texts, extras(script))
+    insert.write(output, blocks, texts, extras(script), patches.apply)
     print(f"{output}: {sum(map(bool, english.values()))} of {len(texts)} rows in English")
     print(f"{len(long)} executable strings wait for relocation")
     return long

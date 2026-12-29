@@ -25,18 +25,33 @@ TAIL = re.compile(r"(?:[\n 　]*\[PAGE\])?\n*\Z")
 CENTRED = re.compile(r"(\n*)[ 　]{4,}")
 # Rows whose address is also built in code (HI16/LO16): they stay in their original slot, so bytes count.
 PINNED = {0x21bc7c, 0x21bcf0, 0x21bd28, 0x21bfe4, 0x21bfac, 0x21c754, 0x21c740, 0x21c720}
-# Rows allowed more room than their box, {id: (px, lines)}: Jeweled Sword Zelretch is kept in full and phase 7 draws it
-# squeezed (docs/polish.md); one copyright line takes two lines, which the staff roll draws and spaces correctly.
-ROOMIER = {"mf423b4dd_1e0": (220, 1), "m90740923_3c0": (560, 2)}
-# Widest value each variable can draw, in font units.
-VARIABLES = {
-    "CHARA_NAME": 184, "CHARACTER": 184, "CHARA": 184, "ITEM_NAME": 170, "TREASURE_NAME": 170, "GOODS": 90,
-    "SKILL_NAME": 190, "PACK_NAME": 232, "STAGE_NAME": 160, "BGM_NAME": 176, "TALENT_NAME": 144, "TARGET_NAME": 170,
-    "MONEY": 84, "REWARD_MONEY": 84, "HOUR": 24, "MINUTE": 24, "PRESENT": 180, "SCORE": 72, "EXP": 60, "CHAPTER_NO": 12,
-    "PARTY_MIN": 12, "PARTY_MAX": 12, "LV": 24, "LEVEL": 24, "ITEM_NUM": 22, "EQ_NUM": 12, "NOW_NUM": 24, "TARGET_NUM": 24,
+# Rows allowed more room than their box, {id: (px, lines)}. All but the last wait for a layout task of phase 7
+# (docs/polish.md): the skill list, item names in the battle result, the values in the mission details. One copyright line
+# takes two lines, which the staff roll draws and spaces correctly.
+ROOMIER = {
+    "mf423b4dd_1e0": (220, 1), "mff3a8f60_540": (283, 1), "mf8c3e138_20": (218, 1),
+    "m49152664_1e0": (229, 1), "m49152664_e0": (233, 1), "m49152664_f0": (224, 1), "m90740923_3c0": (560, 2),
 }
-# The longest Japanese character name is wider than any English one, so a label that fitted it has room to spare.
-JP_CHARA = 203
+# Digits each number can show; three where nothing is listed.
+DIGITS = {
+    "MONEY": 7, "REWARD_MONEY": 7, "HOUR": 2, "MINUTE": 2, "SCORE": 6, "EXP": 5, "CHAPTER_NO": 1, "PARTY_MIN": 1,
+    "PARTY_MAX": 1, "LV": 2, "LEVEL": 2, "ITEM_NUM": 2, "EQ_NUM": 1, "HP_BEFORE": 4, "HP_AFTER": 4,
+    "NOW_NUM": 1, "TARGET_NUM": 1,  # no mission asks for more than 8 (docs/re/text.md)
+}
+GEAR = tuple((table, None) for table in ("accessory", "body", "leg", "hair", "martialarts", "gun", "rod", "sword", "pole"))
+ITEMS = (("item", None), *GEAR)
+CHARACTERS = (("character", None),)
+# Message tables that fill each name variable, with the message numbers when only some of them can appear.
+NAMES = {
+    "CHARA_NAME": CHARACTERS, "CHARACTER": CHARACTERS, "CHARA": CHARACTERS, "ITEM_NAME": ITEMS, "TREASURE_NAME": ITEMS,
+    "SKILL_NAME": tuple((f"skill_{kind}", range(0, 1000, 2)) for kind in (
+        "gun", "martialarts", "performer", "pole", "rod", "special", "sword", "union")),
+    "PACK_NAME": (("dlc", range(11, 33, 2)),), "STAGE_NAME": (("mapstage", None),), "BGM_NAME": (("bgm", None),),
+    "TALENT_NAME": (("talent", range(23)),), "PRESENT": (("present", None), *ITEMS),
+    # The mission tables ask for items 42-54 and for monsters and people of the free maps (docs/re/text.md).
+    "TARGET_NAME": (("item", range(42, 55)), ("enemy", range(8, 11)), ("enemy", range(18, 31)), ("enemy", range(43, 47))),
+}
+GOODS = 90  # the shop's drawn "[STR GOODS]" is a price or a count, not a name
 
 
 def reading_order(rows):
@@ -119,14 +134,46 @@ def limits():
     return windows.limits()
 
 
-def token_width(token):
-    name = token[1:-1].split(" ")[-1]
+@lru_cache(None)
+def tables():
+    """{message table: [(message number, Japanese, English)]} of every table that fills a variable."""
+    wanted = {table for sources in NAMES.values() for table, _ in sources}
+    out = {}
+    for _, rows in blocks():
+        for row in rows:
+            name = row["source"].rsplit("/", 1)[-1]
+            if name.endswith(".mwm") and (table := name[4:-7]) in wanted and not skip(row):
+                out.setdefault(table, []).append((row["message"], row["jp"], row["en"]))
+    return out
+
+
+@lru_cache(None)
+def widest(variable, english):
+    """The widest name a variable can draw, English or Japanese, from the tables that fill it."""
+    measure = width if english else jp_width
+    return max(measure(line) for table, numbers in NAMES[variable] for number, jp, en in tables()[table]
+               if numbers is None or number in numbers for line in ((en or jp) if english else jp).split("\n"))
+
+
+def variable(token):
+    """ITEM_NAME for [STR ITEM_NAME_2], CHARA for [STR chara1]."""
+    return re.sub(r"_?\d+$", "", token[1:-1].split(" ")[-1].upper())
+
+
+def draws_name(line):
+    return any(variable(t) in NAMES for t in TOKEN.findall(line))
+
+
+def token_width(token, english=True):
+    name = token[1:-1].split(" ")[-1].upper()
     if token.startswith("[CODE"):
         return 16
-    if token.startswith("[STR"):
-        return VARIABLES.get(re.sub(r"_?\d+$", "", name).upper(), 100)
-    if token.startswith("[NUM"):
-        return VARIABLES.get(name.upper(), 36)
+    if token.startswith(("[STR", "[NUM")):
+        if variable(token) in NAMES:
+            return widest(variable(token), english)
+        if name == "GOODS":
+            return GOODS
+        return DIGITS.get(name, 3) * widths()["0"]
     return 0
 
 
@@ -137,19 +184,20 @@ def width(line):
 
 
 def jp_width(line):
-    """Width of the original line. Kana and kanji advance by 16 less a small trim; 15 is close enough for a floor."""
+    """Width of the original line with its widest Japanese values. Kana and kanji advance by 16 less a small trim; 15 is
+    close enough for a floor."""
     w = widths()
-    tokens = sum(JP_CHARA if "[STR CHARA" in t else token_width(t) for t in TOKEN.findall(line))
-    return tokens + sum(w.get(c, 15) for c in TOKEN.sub("", line))
+    return sum(token_width(t, False) for t in TOKEN.findall(line)) + sum(w.get(c, 15) for c in TOKEN.sub("", line))
 
 
 def box(row):
     """(widest line, lines) for the English of a row: the tightest window that shows it. A one-line label may be as
-    wide as the Japanese it replaces, which the original game already draws there."""
+    wide as the Japanese it replaces, which the original game already draws there. A line with a name in it may not:
+    nobody has seen the original draw its longest name."""
     sizes = [limits()[g] for g in windows.groups(row) if g != "speaker"]
     wide, high = min(s[0] for s in sizes), sizes[0][1]
     if high == 1:
-        wide = max(wide, max(jp_width(line) for line in body(row).split("\n")))
+        wide = max([wide, *(jp_width(line) for line in body(row).split("\n") if not draws_name(line))])
         high = max(high, body(row).count("\n") + 1)
     more = ROOMIER.get(row["id"], (0, 0))
     return max(wide, more[0]), max(high, more[1])

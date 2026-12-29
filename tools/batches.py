@@ -5,6 +5,7 @@ r"""Translation batches (docs/translator-brief.md): split untranslated text, che
                                                            English in script/. FILE: only the lines over their box
     python -X utf8 tools/batches.py merge bNNN ... [--overwrite]   check, then write the English into script/
     python -X utf8 tools/batches.py fix FILE [--dry]       review fixes, id<TAB>English rows from any batches
+    python -X utf8 tools/batches.py retag                  rewrite the [TALK ..] tags after a change in tbl/speakers.tsv
     python -X utf8 tools/batches.py lint                   whole script: check, and every line has English
     python -X utf8 tools/batches.py pairs bNNN ... --out FILE   reviewer pairs file
     python -X utf8 tools/batches.py chapters [--out work/qa/story/chapters]   one story-pass file per chapter
@@ -131,6 +132,11 @@ def used_terms(jp, terms):
             yield j, ens, avoid
 
 
+# Lines that leave a variable out on purpose. The room speech has two lines; its unfinished Japanese ran to three, over the
+# balloon's edge, and the popup right after it (mb2cffb7d_30) names the present.
+LEFT_OUT = {"me491a92c_c0": Counter(["[STR present1]"])}
+
+
 def codes(text):
     """Control codes that must survive: everything but the speaker tag and the trailing [PAGE]."""
     text = compose.TALK.sub("", text)
@@ -179,7 +185,7 @@ def problems(row, stored, terms):
     prose = plain.replace(" \n", "\n") if compose.in_help_bar(row) else plain
     if not compose.CENTRED.match(compose.body_raw(row)) and not compose.bare(text.strip(" ")) and re.search(r"  |(?:^|\n) | (?:\n|$)", prose.strip("\n")):
         out.append("stray blank (double, leading or trailing)")
-    if codes(row["jp"]) != codes(stored):
+    if codes(row["jp"]) - LEFT_OUT.get(row["id"], Counter()) != codes(stored):
         out.append(f"control codes differ: JP {dict(codes(row['jp']))} EN {dict(codes(stored))}")
     if (want := PRINTF.findall(row["jp"])) != (have := PRINTF.findall(stored)) and want:
         out.append(f"printf conversions differ: JP {want} EN {have}")
@@ -332,8 +338,33 @@ def merge(new, units, files, overwrite):
     print(f"merged: {len(new)} lines, {changed} rows changed")
 
 
+def speaker_problems(names, units, terms):
+    """Nameplates ({Japanese: English}) wider than their place, or named differently in the glossary or a name list."""
+    out, wide = [], compose.limits()["speaker"][0]
+    known = {j: ens for jps, ens, _ in terms for j in jps}
+    lists = {}
+    for u in units.values():
+        if u.group in ("target", "party", "member", "value") and u.en:
+            lists.setdefault(u.row["jp"], []).append(u)
+    for jp, en in names.items():
+        if compose.width(en) > wide:
+            out.append(f"nameplate {en}: {compose.width(en)} px over the {wide} px place")
+        if jp in known and en.lower() not in (e.lower() for e in known[jp]):
+            out.append(f"nameplate {en}: glossary has {jp} -> {' / '.join(known[jp])}")
+        out += [f"nameplate {en}: {u.id} calls {jp} {u.en}" for u in lists.get(jp, []) if u.en != en]
+    return out
+
+
+def retag(units, files):
+    """Put the tag of the speaker table on every translated line."""
+    new = {u.id: compose.tag(u.row) + compose.TALK.sub("", u.en, count=1)
+           for u in units.values() if u.en and compose.tag(u.row) and not u.en.startswith(compose.tag(u.row))}
+    merge(new, units, files, True)
+    return 0
+
+
 def check_all(units, terms, strict):
-    bad = []
+    bad = speaker_problems(compose.speakers(), units, terms)
     for u in units.values():
         if u.en:
             bad += [f"{u.id}: {p}: {u.en!r}" for p in problems(u.row, u.en, terms)]
@@ -458,6 +489,8 @@ def main(argv):
     if cmd == "fit":
         box, key = opt(args, "--box"), opt(args, "--id")
         return fit(" ".join(args), box, key, any_id)
+    if cmd == "retag":
+        return retag(units, files)
     if cmd == "chapters":
         return chapters(ROOT / opt(args, "--out", "work/qa/story/chapters"), any_id)
     if cmd == "pairs":

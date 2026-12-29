@@ -142,7 +142,11 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 中華の伝道師 | Evangelist of Chinese Cuisine | | Blazing Cooking Coliseum |  |
 | ドルチェの魔術師 | Dessert Wizard | | Blazing Cooking Coliseum |  |
 | コロシアム | Coliseum | |  | Colosseum |
-| 中佐 | Lieutenant Colonel | |  |  |
+| 中佐 | Lieutenant Colonel | |  | Lt. Colonel |
+| お嬢様 | Young Lady / Heiress | | Young Lady the person, Heiress the blazer and skirt |  |
+| 令嬢 | Rich Girl | | the client whose heirlooms the pirates stole |  |
+| チャイナ娘 | Chinese Dress Girl | | like the gear, Chinese Dress | Qipao Girl, China Dress Girl |
+| 板前さん | Japanese Chef | | calls himself the Master of Japanese Cuisine | Sushi Chef |
 
 ## System
 | JP | EN | max | notes | Avoid |
@@ -169,7 +173,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | パフォーマンス技 | Performance Skill / Performance Skills | | | |
 | 基本技 | Basic Skill / Basic Skills / Basic | | | |
 | 装備スキル | Gear Skill / Gear Skills | | effect given by equipment | |
-| キャラクタースキル | Character Skill | | talent | |
+| キャラクタースキル | Talent | | a character's own passive skill; the game's data calls it "talent" too | Character Skill |
 | 先制攻撃 | First Strike / first strike / first strikes | | | |
 | 不意打ち | Surprise Attack / surprise attack / surprise attacks | | | |
 | 耳鳴り | Tinnitus / tinnitus | | ailment | Ear Ringing |
@@ -338,11 +342,12 @@ A spell card may drop its sign prefix (霊符, 恋符, 神槍) when the full nam
 | 巫女鈴 | Miko Bells | | the NPC and the job are "shrine maiden", clothes and gear say Miko | Shrine Bells |
 | バンカラ学ラン | Bankara Coat | |  | Bancho Coat |
 | 学生帽 | School Cap | |  |  |
-| 世紀末戦士 | Road Warrior | |  |  |
+| 世紀末戦士 | Road Warrior | |  | Doomsday Warrior |
 | 青竜刀 | Dragon Sword | | Sky and Heaven versions: "Dragon Sword: Sky" |  |
 
 ## Decisions from earlier batches
-- Speaker nameplates live in `tbl/speakers.tsv`; the tool writes the [TALK ..] tag, translators never do.
+- Speaker nameplates live in `tbl/speakers.tsv`; the tool writes the [TALK ..] tag, translators never do. A nameplate matches
+  this glossary and the opponent or character list exactly; `batches.py lint` checks it. After a change: `batches.py retag`.
 - Gear effects show their size as plus and minus signs ("Accuracy ++", "Slash Resist -"): the full words don't fit the cell.
 - Gear names may drop the garment word when the cell is full; the picture beside it shows the garment (Road Warrior, Blue
   Stewardess, Small-Wing Lolita Devil).

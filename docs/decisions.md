@@ -30,3 +30,7 @@ Made by the agent during phase 6 under D6 (pre-approved, sensible defaults). The
 | A6 | 2026-12-30 | Help texts of two lines | two lines, one | Written as one row of at most 592 px, because the menu bar draws the lines end to end. |
 | A7 | 2026-12-30 | Title logo (g0426) and Nendoroid brand logo (g0004) | redraw, keep | Kept. D5 covers the title logo; the other is the official mark and already reads NENDOROID. |
 | A8 | 2026-12-30 | リタイア, 装備 | retire / give up; equipment / gear | "Give up" and "Gear". |
+| A9 | 2026-12-30 | Portrait nameplates too long for their place | shorten names, smaller text | Text size 1.1x instead of 1.2x and the centre moved 4 px inwards (`tools/patches.py`), so every name stays whole. |
+| A10 | 2026-12-30 | キャラクタースキル | Character Skill, Talent | "Talent": the longest talent doesn't fit beside "Character Skill", and the game's own files call it talent. |
+| A11 | 2026-12-30 | People with a different name in battle than in talk | either name | One name each: Road Warrior, Lieutenant Colonel, Chinese Dress Girl, Japanese Chef, Young Lady. `batches.py lint` compares them. |
+| A12 | 2026-12-30 | Room speech marked as a draft by the developers (`me491a92c_c0`) | keep the variable, keep "as always" | Three lines run over the balloon, so the present's name is left to the popup that follows. The draft note stays. |
