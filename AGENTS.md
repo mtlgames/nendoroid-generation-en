@@ -3,7 +3,7 @@
 Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.json; other agents: `~/.claude/plugins/marketplaces/retro-translation/skills/translate-retro-game/SKILL.md`). `python tools/skill.py` prints its folder; `python tools/skill.py X.py ...` runs one of its scripts. Read SKILL.md before ROM, text or QA work.
 
 ## Commands (run from repo root)
-- Build:    `python -X utf8 tools/build.py`  -> build/nendoroid_generation_en.iso (not written yet, phase 3; must call `check_rom.check()` first)
+- Build:    `python -X utf8 tools/build.py` -> build/nendoroid_generation_en.iso (currently Japanese). `--identity` checks the unmodified rebuild and available DLC. Keep `check_rom.check()` first.
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 tools/smoke.py` (built ISO, cold boot to the title menu); `tools/smoke.py rom` does the original
 - Emulator: `python -X utf8 tools/skill.py emu.py IMAGE --out work/qa/NAME --route tools/routes/boot.txt --sheet` (never pipe it: the exit code is the result)

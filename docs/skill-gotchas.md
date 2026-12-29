@@ -2,6 +2,7 @@
 
 One line each: the reference file it belongs in, then the fact.
 
+- `references/platform-psp.md` (DPLK archives) — read alignment and TOC offset separately in each archive. The disc and DLC packs use 2048/2048, their nested KPDs use 16/64, and directory headers are always 2048 bytes.
 - `references/setup.md` (selfcheck): a game that opens on a Yes/No dialog fails `emu.py --selfcheck`: Start does nothing there, and Circle on "No" reopens the same dialog, so the frames match. `--mash-key left` moves the cursor and passes.
 - `references/platform-psp.md` (`scripts/gim.py`): docstring line 2 lists `to_rgba(img,data)` but the actual signature is `to_rgba(d, img)` (bytes first, `Img` second); also `1x1` swizzled `idx4` dummy placeholder GIMs raise `IndexError` in `to_rgba` / `roundtrip` because `unswizzle` expects a full 8-row padded block.
 - `references/platform-psp.md` (`EncryptSave = False`): put `EncryptSave = False` inside the existing `[SystemParam]` section of a copied `ppsspp-hw.ini`; appending a second `[SystemParam]` header leaves `SAVE.DAT` encrypted (16 bytes longer).

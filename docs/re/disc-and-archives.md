@@ -36,40 +36,41 @@ Separate DLC folder: `rom/ULJS00441/` (`DlcPack_01.EDAT`–`DlcPack_11.EDAT`, `P
 
 ## 4. Compression
 - **verified** (full scan of all 4,534 top-level files in `DATAPACK.KPD`, 8,063 inner files across 451 nested `.kpd` archives, and all 11 DLC `.EDAT` packs):
-  - **No compression is used anywhere** in `DPLK`, `.mwm`, `.lbn`, `.ana`, `.gim`, `.flo`, or `.bin` tables. Every file is stored raw/uncompressed, 2048-byte sector aligned inside `DPLK`.
+  - **No compression is used anywhere** in `DPLK`, `.mwm`, `.lbn`, `.ana`, `.gim`, `.flo`, or `.bin` tables. DPLK members align to 2048 bytes in outer packs and 16 bytes in nested packs.
 
 ## 5. `DPLK` Archive Format (`DATAPACK.KPD`, nested `pkdata/*.kpd`, `DlcPack_*.EDAT`)
 - **verified** (parsed all 4,534 top-level files, all 451 nested `.kpd` archives / 8,063 inner files, and all 11 DLC packs with zero errors; verified magic headers of every extracted file):
-  - **Archive Header (`0x00..0x40`, padded to `align = 0x800`):**
+  - **Archive header** (64 bytes, padded to the TOC offset)
     - `0x00`: `4s` magic `b"DPLK"`
     - `0x04`: `u32` version `0x00000100`
-    - `0x08`: `u64` `total_size` (archive file size, multiple of `0x800`)
-    - `0x10`: `u64` `align` (`0x800` = 2048)
-    - `0x18`: `u64` `toc_off` (`0x800`)
-    - `0x20`: `u64` `toc_size` (multiple of `0x800`)
+    - `0x08`: `u64` `total_size` (archive file size, multiple of `align`)
+    - `0x10`: `u64` `align` (outer `0x800`, nested `0x10`)
+    - `0x18`: `u64` `toc_off` (outer `0x800`, nested `0x40`)
+    - `0x20`: `u64` `toc_size` (multiple of `align`)
     - `0x28`: `u64` `data_off` (`toc_off + toc_size`)
     - `0x30`: `u64` `data_size` (`total_size - data_off`)
   - **Directory Node (at `toc_off`, and recursively at `node_off + sub_off + child_off`):**
     - `0x00`: `u32` `kind` (`0` = has child dir nodes or empty, `1` = leaf file node; note: entry-level `is_file` is authoritative)
     - `0x04`: `u32` `entries_off` (`0x800`, relative to this node)
-    - `0x08`: `u64` `entries_size` (multiple of `0x800`)
+    - `0x08`: `u64` `entries_size` (`count * 80` rounded up to `align`)
     - `0x10`: `u64` `sub_off` (`entries_off + entries_size`, relative to this node)
     - `0x18`: `u64` `sub_size` (total size of child directory nodes; `0` for leaf dirs)
     - `0x20`: `u64` `rel_data_off` (**absolute relative to `data_off`**, NOT cumulative with parent nodes — verified on `dlc/ana/dlc.ana` and `staffroll/*`)
     - `0x28`: `u64` `rel_data_size` (total aligned bytes of files in this subtree)
     - `0x30`: `u16` `count` (number of 80-byte entries)
-    - `0x32`: `u16` `align_val` (`0x0800`)
+    - `0x32`: `u16` `align_val` (matches archive `align`)
     - `0x34`: `u16` `nbuckets` (`997` = `0x03e5`)
     - `0x36..0x800`: `u16[997]` hash table bucket heads (`0xffff` = empty chain; `0x36 + 997*2 = 0x800` exact)
   - **Entry Record (`0x50` = 80 bytes each, starting at `node_off + entries_off`):**
     - `0x00`: `u64` `is_file` (`0` = subdirectory node, `1` = file)
-    - `0x08`: `u64` `offset` (if subdir: offset from `node_off + sub_off`; if file: offset from `data_off + rel_data_off`, 2048-byte aligned)
+    - `0x08`: `u64` `offset` (subdirectories relative to `node_off + sub_off`, files relative to `data_off + rel_data_off`, in multiples of `align`)
     - `0x10`: `u64` `size` (if subdir: child node size; if file: exact file byte length)
     - `0x18`: `u16` `next_in_chain` (`0xffff` = end of hash bucket chain)
     - `0x1a`: `char[54]` NUL-terminated ASCII/SJIS entry name (note: leaf entries can include `/` in their name, e.g. `ana/bt_chain.ana` inside `battle`)
-  - **Hash function & repacking note:**
-    - **guess / Phase 3 note**: Because the translation never adds, removes, or renames files in any `DPLK` archive, every directory node's entry order, hash bucket table (`0x36..0x800`), and `next_in_chain` links remain **100% unchanged** during repacking. Only `offset`, `size`, `rel_data_off`, `rel_data_size`, `data_size`, and `total_size` change!
-    - **Critical patch-size / PGD layout rule:** When modifying `DATAPACK.KPD`, keep every unmodified file at its **original offset** (updating in place when `new_size <= aligned_slot`, or appending grown files past `total_size` and updating their single `offset`/`size` entry — or per-directory if needed; verify whether the engine requires `f_off` within `rel_data_size` in Phase 3). This keeps xdelta patches tiny and prevents `INSDIR/DATAPACK.KPD` PGD keystream shifts across untouched data.
+  - **Identity rebuild verified** with `python -X utf8 tools/build.py --identity` and `tests/test_identity.py`.
+    - `tools/dplk.py` reads 452 archives on disc (12,597 entries including 451 nested packs) and 27 in the 11 optional DLC packs (211 entries including 16 nested packs). Directory order covers the data region exactly. Rebuilding each payload with zero alignment padding reproduces every byte.
+    - `Archive(data).entries` maps paths to offsets and sizes. `read(name)` returns the member. `repack({"outer.kpd::path": payload})` rewrites the file offset and length and keeps the original names, order, bucket heads, links and directory spans. The hash formula remains unknown. Edits must currently keep the same rounded slot size. Verify any future relocation in game before relying on it.
+    - `tools/build.py` reinserts all 30 files with the vendored skill helper `tools/iso9660.py` and compares the complete image including gaps. EBOOT.BIN and the install archive remain opaque. The separate DLC check compares the plain EDATs in memory.
 
 ## 6. `@ANA` 2D Animation/UI Container Format
 - **verified** (inspected `install/mis.ana` and extracted all 480 embedded GIMs across all `.ana` files with `gim.py roundtrip` 100% passing on non-1x1 images):
@@ -83,8 +84,8 @@ Separate DLC folder: `rom/ULJS00441/` (`DlcPack_01.EDAT`–`DlcPack_11.EDAT`, `P
 
 ## 7. `INSDIR/DATAPACK.KPD` (Data Install / PGD)
 - **verified** (header + EBOOT strings): `PSP_GAME/INSDIR/DATAPACK.KPD` starts with `\0PGD`, `key_idx=1`, `drm_type=1`, size `305,543,824` B.
-- **guess** (strong exact arithmetic match, to verify with PGD decryptor in Phase 3): `0x90 + (300,843,008 / 1024) * (1024 + 16) = 305,543,824` bytes exact — it is the PGD-encrypted Data Install copy of `USRDIR/DATAPACK.KPD` (1024-byte blocks + 16-byte MAC per block).
-- The game boots and runs from `disc0:/PSP_GAME/USRDIR/DATAPACK.KPD` directly unless the user runs Data Install from the Options menu (which copies `INSDIR/DATAPACK.KPD` to `ms0:/PSP/SAVEDATA/...`). In Phase 3/7, verify PGD decrypt/re-encrypt at `drm_type=1` (no game key needed, vkey recovered from MAC at `0x70`) and keep unchanged blocks at identical offsets so `patchaudit.py` passes cleanly.
+- **Guess** — file size suggests a mirror of `USRDIR/DATAPACK.KPD`. The phase 3 rebuild preserved the original encrypted bytes. Its identity check establishes no equivalence between the contents of these two files.
+- Normal boot reads `disc0:/PSP_GAME/USRDIR/DATAPACK.KPD`. Options → Data Install uses `INSDIR/DATAPACK.KPD`. Test installed data separately when the disc changes.
 
 ## 8. DLC Packs (`rom/ULJS00441/`)
 - **verified** (parsed all 11 `.EDAT` files + `PARAM.PBP`):
@@ -101,4 +102,4 @@ Separate DLC folder: `rom/ULJS00441/` (`DlcPack_01.EDAT`–`DlcPack_11.EDAT`, `P
   - `pkdata/staffroll.kpd` ↔ `staffroll/` (10 files, 100% identical — includes 8 `.mwm` credit files and `en_logo.ana`).
   - `DATAPACK.KPD :: save/*.png` ↔ `PSP_GAME/USRDIR/data/save/*.PNG` (8 files, 100% identical).
   - Duplicate GIM textures across separate `.ana`/`.gim` files (see `graphics.md`: `encount_00`/`03`, `result`/`tu_battle`, `tu_battle.ana`/`tu_battle00.gim`, `menu.ana`/`shop.ana`, `staffroll.kpd`/`staffroll/`).
-  - `USRDIR/DATAPACK.KPD` ↔ `INSDIR/DATAPACK.KPD` (data-install mirror).
+- **Unverified** — the presumed data-install mirror in §7.
