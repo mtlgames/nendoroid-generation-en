@@ -1,0 +1,9182 @@
+[
+ {
+  "id": "mce587fab_20",
+  "source": "msg/msg_battlechara_00000000_00.mwm",
+  "offset": 116,
+  "ptr": [
+   32
+  ],
+  "message": 0,
+  "size": 14,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "(・・・攻撃)",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mce587fab_30",
+  "source": "msg/msg_battlechara_00000000_00.mwm",
+  "offset": 130,
+  "ptr": [
+   48
+  ],
+  "message": 1,
+  "size": 18,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "(攻撃開始・・・)",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mce587fab_40",
+  "source": "msg/msg_battlechara_00000000_00.mwm",
+  "offset": 148,
+  "ptr": [
+   64
+  ],
+  "message": 2,
+  "size": 14,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "(始動・・・)",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mce587fab_50",
+  "source": "msg/msg_battlechara_00000000_00.mwm",
+  "offset": 162,
+  "ptr": [
+   80
+  ],
+  "message": 3,
+  "size": 14,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "(実行・・・)",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mce587fab_60",
+  "source": "msg/msg_battlechara_00000000_00.mwm",
+  "offset": 176,
+  "ptr": [
+   96
+  ],
+  "message": 4,
+  "size": 16,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "(・・・決める)",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mce587fab_70",
+  "source": "msg/msg_battlechara_00000000_00.mwm",
+  "offset": 192,
+  "ptr": [
+   112
+  ],
+  "message": 5,
+  "size": 14,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "(解放・・・)",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mfa89383e_20",
+  "source": "msg/msg_battlechara_00000001_00.mwm",
+  "offset": 116,
+  "ptr": [
+   32
+  ],
+  "message": 0,
+  "size": 10,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "いくぞっ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mfa89383e_30",
+  "source": "msg/msg_battlechara_00000001_00.mwm",
+  "offset": 126,
+  "ptr": [
+   48
+  ],
+  "message": 1,
+  "size": 18,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "悪いがここまでだ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mfa89383e_40",
+  "source": "msg/msg_battlechara_00000001_00.mwm",
+  "offset": 144,
+  "ptr": [
+   64
+  ],
+  "message": 2,
+  "size": 16,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "手加減はしない!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mfa89383e_50",
+  "source": "msg/msg_battlechara_00000001_00.mwm",
+  "offset": 160,
+  "ptr": [
+   80
+  ],
+  "message": 3,
+  "size": 10,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "見切った!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mfa89383e_60",
+  "source": "msg/msg_battlechara_00000001_00.mwm",
+  "offset": 170,
+  "ptr": [
+   96
+  ],
+  "message": 4,
+  "size": 24,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "覚悟はできているかっ!?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mfa89383e_70",
+  "source": "msg/msg_battlechara_00000001_00.mwm",
+  "offset": 194,
+  "ptr": [
+   112
+  ],
+  "message": 5,
+  "size": 18,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "終わりにしましょう",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m366972f3_20",
+  "source": "msg/msg_battlechara_00000002_00.mwm",
+  "offset": 116,
+  "ptr": [
+   32
+  ],
+  "message": 0,
+  "size": 18,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "(行くわよ・・・)",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m366972f3_30",
+  "source": "msg/msg_battlechara_00000002_00.mwm",
+  "offset": 134,
+  "ptr": [
+   48
+  ],
+  "message": 1,
+  "size": 18,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "(私の番ね・・・)",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m366972f3_40",
+  "source": "msg/msg_battlechara_00000002_00.mwm",
+  "offset": 152,
+  "ptr": [
+   64
+  ],
+  "message": 2,
+  "size": 16,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "(ふふふ・・・)",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m366972f3_50",
+  "source": "msg/msg_battlechara_00000002_00.mwm",
+  "offset": 168,
+  "ptr": [
+   80
+  ],
+  "message": 3,
+  "size": 28,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "(可愛がってあげるわ・・・)",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m366972f3_60",
+  "source": "msg/msg_battlechara_00000002_00.mwm",
+  "offset": 196,
+  "ptr": [
+   96
+  ],
+  "message": 4,
+  "size": 30,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "(そこで待っていなさい・・・)",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m366972f3_70",
+  "source": "msg/msg_battlechara_00000002_00.mwm",
+  "offset": 226,
+  "ptr": [
+   112
+  ],
+  "message": 5,
+  "size": 26,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "(今楽にしてあげる・・・)",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m6035d514_20",
+  "source": "msg/msg_battlechara_00000003_00.mwm",
+  "offset": 116,
+  "ptr": [
+   32
+  ],
+  "message": 0,
+  "size": 12,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "いっくよー!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m6035d514_30",
+  "source": "msg/msg_battlechara_00000003_00.mwm",
+  "offset": 128,
+  "ptr": [
+   48
+  ],
+  "message": 1,
+  "size": 10,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ごめんね!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m6035d514_40",
+  "source": "msg/msg_battlechara_00000003_00.mwm",
+  "offset": 138,
+  "ptr": [
+   64
+  ],
+  "message": 2,
+  "size": 26,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "高町なのは、いっきまーす!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m6035d514_50",
+  "source": "msg/msg_battlechara_00000003_00.mwm",
+  "offset": 164,
+  "ptr": [
+   80
+  ],
+  "message": 3,
+  "size": 16,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "よーい、どんっ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m6035d514_60",
+  "source": "msg/msg_battlechara_00000003_00.mwm",
+  "offset": 180,
+  "ptr": [
+   96
+  ],
+  "message": 4,
+  "size": 26,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "お願い、レイジングハート!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m6035d514_70",
+  "source": "msg/msg_battlechara_00000003_00.mwm",
+  "offset": 206,
+  "ptr": [
+   112
+  ],
+  "message": 5,
+  "size": 14,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "受けてみてっ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ma520705d_20",
+  "source": "msg/msg_battlechara_00000004_00.mwm",
+  "offset": 116,
+  "ptr": [
+   32
+  ],
+  "message": 0,
+  "size": 16,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ついてこられる?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ma520705d_30",
+  "source": "msg/msg_battlechara_00000004_00.mwm",
+  "offset": 132,
+  "ptr": [
+   48
+  ],
+  "message": 1,
+  "size": 12,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "攻め込むっ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ma520705d_40",
+  "source": "msg/msg_battlechara_00000004_00.mwm",
+  "offset": 144,
+  "ptr": [
+   64
+  ],
+  "message": 2,
+  "size": 20,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "避けれるものならっ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ma520705d_50",
+  "source": "msg/msg_battlechara_00000004_00.mwm",
+  "offset": 164,
+  "ptr": [
+   80
+  ],
+  "message": 3,
+  "size": 16,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "できるだけ早く!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ma520705d_60",
+  "source": "msg/msg_battlechara_00000004_00.mwm",
+  "offset": 180,
+  "ptr": [
+   96
+  ],
+  "message": 4,
+  "size": 24,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "いこう、バルディッシュ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ma520705d_70",
+  "source": "msg/msg_battlechara_00000004_00.mwm",
+  "offset": 204,
+  "ptr": [
+   112
+  ],
+  "message": 5,
+  "size": 20,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "手は抜かない・・・!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m0846b8e0_20",
+  "source": "msg/msg_battlechara_00000005_00.mwm",
+  "offset": 116,
+  "ptr": [
+   32
+  ],
+  "message": 0,
+  "size": 20,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ついてこられますか?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m0846b8e0_30",
+  "source": "msg/msg_battlechara_00000005_00.mwm",
+  "offset": 136,
+  "ptr": [
+   48
+  ],
+  "message": 1,
+  "size": 10,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "消えなさい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m0846b8e0_40",
+  "source": "msg/msg_battlechara_00000005_00.mwm",
+  "offset": 146,
+  "ptr": [
+   64
+  ],
+  "message": 2,
+  "size": 24,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "排除して差し上げましょう",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m0846b8e0_50",
+  "source": "msg/msg_battlechara_00000005_00.mwm",
+  "offset": 170,
+  "ptr": [
+   80
+  ],
+  "message": 3,
+  "size": 18,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "お手並み拝見します",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m0846b8e0_60",
+  "source": "msg/msg_battlechara_00000005_00.mwm",
+  "offset": 188,
+  "ptr": [
+   96
+  ],
+  "message": 4,
+  "size": 18,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "余興はここまでです",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m0846b8e0_70",
+  "source": "msg/msg_battlechara_00000005_00.mwm",
+  "offset": 206,
+  "ptr": [
+   112
+  ],
+  "message": 5,
+  "size": 22,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "絶望を差し上げましょう",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m93e64502_20",
+  "source": "msg/msg_battlechara_00000006_00.mwm",
+  "offset": 116,
+  "ptr": [
+   32
+  ],
+  "message": 0,
+  "size": 12,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "いくわよー!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m93e64502_30",
+  "source": "msg/msg_battlechara_00000006_00.mwm",
+  "offset": 128,
+  "ptr": [
+   48
+  ],
+  "message": 1,
+  "size": 22,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "こうでよかったかしら?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m93e64502_40",
+  "source": "msg/msg_battlechara_00000006_00.mwm",
+  "offset": 150,
+  "ptr": [
+   64
+  ],
+  "message": 2,
+  "size": 22,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "しつけがなってないわね",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m93e64502_50",
+  "source": "msg/msg_battlechara_00000006_00.mwm",
+  "offset": 172,
+  "ptr": [
+   80
+  ],
+  "message": 3,
+  "size": 16,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "受けてみなさい!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m93e64502_60",
+  "source": "msg/msg_battlechara_00000006_00.mwm",
+  "offset": 188,
+  "ptr": [
+   96
+  ],
+  "message": 4,
+  "size": 22,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "虚無の力、見せてあげる",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m93e64502_70",
+  "source": "msg/msg_battlechara_00000006_00.mwm",
+  "offset": 210,
+  "ptr": [
+   112
+  ],
+  "message": 5,
+  "size": 24,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "後悔しても遅いんだから!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m864c56ee_20",
+  "source": "msg/msg_battlechara_00000007_00.mwm",
+  "offset": 116,
+  "ptr": [
+   32
+  ],
+  "message": 0,
+  "size": 8,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "む・・・",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m864c56ee_30",
+  "source": "msg/msg_battlechara_00000007_00.mwm",
+  "offset": 124,
+  "ptr": [
+   48
+  ],
+  "message": 1,
+  "size": 8,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "む・・・",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m864c56ee_40",
+  "source": "msg/msg_battlechara_00000007_00.mwm",
+  "offset": 132,
+  "ptr": [
+   64
+  ],
+  "message": 2,
+  "size": 10,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "うむ・・・",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m864c56ee_50",
+  "source": "msg/msg_battlechara_00000007_00.mwm",
+  "offset": 142,
+  "ptr": [
+   80
+  ],
+  "message": 3,
+  "size": 10,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "うむ・・・",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m864c56ee_60",
+  "source": "msg/msg_battlechara_00000007_00.mwm",
+  "offset": 152,
+  "ptr": [
+   96
+  ],
+  "message": 4,
+  "size": 16,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ふぅぅぅぅ・・・",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m864c56ee_70",
+  "source": "msg/msg_battlechara_00000007_00.mwm",
+  "offset": 168,
+  "ptr": [
+   112
+  ],
+  "message": 5,
+  "size": 16,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ふぅぅぅぅ・・・",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m65e3c086_20",
+  "source": "msg/msg_battlechara_00000008_00.mwm",
+  "offset": 116,
+  "ptr": [
+   32
+  ],
+  "message": 0,
+  "size": 8,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "いくわ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m65e3c086_30",
+  "source": "msg/msg_battlechara_00000008_00.mwm",
+  "offset": 124,
+  "ptr": [
+   48
+  ],
+  "message": 1,
+  "size": 14,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "くらいなさい!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m65e3c086_40",
+  "source": "msg/msg_battlechara_00000008_00.mwm",
+  "offset": 138,
+  "ptr": [
+   64
+  ],
+  "message": 2,
+  "size": 18,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "避けられるかしら?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m65e3c086_50",
+  "source": "msg/msg_battlechara_00000008_00.mwm",
+  "offset": 156,
+  "ptr": [
+   80
+  ],
+  "message": 3,
+  "size": 48,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "Es ist gros,Es ist klein",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m65e3c086_60",
+  "source": "msg/msg_battlechara_00000008_00.mwm",
+  "offset": 204,
+  "ptr": [
+   96
+  ],
+  "message": 4,
+  "size": 12,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "Anfang",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m65e3c086_70",
+  "source": "msg/msg_battlechara_00000008_00.mwm",
+  "offset": 216,
+  "ptr": [
+   112
+  ],
+  "message": 5,
+  "size": 14,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "これならどう?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m60d9ffc5_20",
+  "source": "msg/msg_battlechara_00000009_00.mwm",
+  "offset": 116,
+  "ptr": [
+   32
+  ],
+  "message": 0,
+  "size": 12,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "いくわよー!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m60d9ffc5_30",
+  "source": "msg/msg_battlechara_00000009_00.mwm",
+  "offset": 128,
+  "ptr": [
+   48
+  ],
+  "message": 1,
+  "size": 22,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "こうでよかったかしら?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m60d9ffc5_40",
+  "source": "msg/msg_battlechara_00000009_00.mwm",
+  "offset": 150,
+  "ptr": [
+   64
+  ],
+  "message": 2,
+  "size": 22,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "しつけがなってないわね",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m60d9ffc5_50",
+  "source": "msg/msg_battlechara_00000009_00.mwm",
+  "offset": 172,
+  "ptr": [
+   80
+  ],
+  "message": 3,
+  "size": 16,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "受けてみなさい!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m60d9ffc5_60",
+  "source": "msg/msg_battlechara_00000009_00.mwm",
+  "offset": 188,
+  "ptr": [
+   96
+  ],
+  "message": 4,
+  "size": 22,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "虚無の力、見せてあげる",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m60d9ffc5_70",
+  "source": "msg/msg_battlechara_00000009_00.mwm",
+  "offset": 210,
+  "ptr": [
+   112
+  ],
+  "message": 5,
+  "size": 24,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "後悔しても遅いんだから!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "md3e1c675_20",
+  "source": "msg/msg_battlechara_00000010_00.mwm",
+  "offset": 116,
+  "ptr": [
+   32
+  ],
+  "message": 0,
+  "size": 14,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "攻撃するぐま!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "md3e1c675_30",
+  "source": "msg/msg_battlechara_00000010_00.mwm",
+  "offset": 130,
+  "ptr": [
+   48
+  ],
+  "message": 1,
+  "size": 20,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "思いっきりいくぐま!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "md3e1c675_40",
+  "source": "msg/msg_battlechara_00000010_00.mwm",
+  "offset": 150,
+  "ptr": [
+   64
+  ],
+  "message": 2,
+  "size": 14,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "お仕置きぐま!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "md3e1c675_50",
+  "source": "msg/msg_battlechara_00000010_00.mwm",
+  "offset": 164,
+  "ptr": [
+   80
+  ],
+  "message": 3,
+  "size": 12,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ぐまぐーま!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "md3e1c675_60",
+  "source": "msg/msg_battlechara_00000010_00.mwm",
+  "offset": 176,
+  "ptr": [
+   96
+  ],
+  "message": 4,
+  "size": 28,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "うどんの力をみるがいいぐま!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "md3e1c675_70",
+  "source": "msg/msg_battlechara_00000010_00.mwm",
+  "offset": 204,
+  "ptr": [
+   112
+  ],
+  "message": 5,
+  "size": 12,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "任せるぐま!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m6937e87a_20",
+  "source": "msg/msg_battlechara_00000011_00.mwm",
+  "offset": 116,
+  "ptr": [
+   32
+  ],
+  "message": 0,
+  "size": 12,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "いくわよー!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m6937e87a_30",
+  "source": "msg/msg_battlechara_00000011_00.mwm",
+  "offset": 128,
+  "ptr": [
+   48
+  ],
+  "message": 1,
+  "size": 18,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "邪魔なのよ、邪魔!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m6937e87a_40",
+  "source": "msg/msg_battlechara_00000011_00.mwm",
+  "offset": 146,
+  "ptr": [
+   64
+  ],
+  "message": 2,
+  "size": 24,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "今回はどうしようかしら?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m6937e87a_50",
+  "source": "msg/msg_battlechara_00000011_00.mwm",
+  "offset": 170,
+  "ptr": [
+   80
+  ],
+  "message": 3,
+  "size": 18,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "まっかせなさーい!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m6937e87a_60",
+  "source": "msg/msg_battlechara_00000011_00.mwm",
+  "offset": 188,
+  "ptr": [
+   96
+  ],
+  "message": 4,
+  "size": 20,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "さぁ、主役の登場よ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m6937e87a_70",
+  "source": "msg/msg_battlechara_00000011_00.mwm",
+  "offset": 208,
+  "ptr": [
+   112
+  ],
+  "message": 5,
+  "size": 18,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "派手にいくわよー!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m571b43dc_20",
+  "source": "msg/msg_battlechara_00000012_00.mwm",
+  "offset": 116,
+  "ptr": [
+   32
+  ],
+  "message": 0,
+  "size": 8,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "行動開始",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m571b43dc_30",
+  "source": "msg/msg_battlechara_00000012_00.mwm",
+  "offset": 124,
+  "ptr": [
+   48
+  ],
+  "message": 1,
+  "size": 8,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "…許可を",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m571b43dc_40",
+  "source": "msg/msg_battlechara_00000012_00.mwm",
+  "offset": 132,
+  "ptr": [
+   64
+  ],
+  "message": 2,
+  "size": 8,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "実行する",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m571b43dc_50",
+  "source": "msg/msg_battlechara_00000012_00.mwm",
+  "offset": 140,
+  "ptr": [
+   80
+  ],
+  "message": 3,
+  "size": 10,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "私に任せて",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m571b43dc_60",
+  "source": "msg/msg_battlechara_00000012_00.mwm",
+  "offset": 150,
+  "ptr": [
+   96
+  ],
+  "message": 4,
+  "size": 16,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "プログラム展開…",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m571b43dc_70",
+  "source": "msg/msg_battlechara_00000012_00.mwm",
+  "offset": 166,
+  "ptr": [
+   112
+  ],
+  "message": 5,
+  "size": 22,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "コマンドの変更を確認…",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m56a4beb2_20",
+  "source": "msg/msg_battlechara_00000013_00.mwm",
+  "offset": 116,
+  "ptr": [
+   32
+  ],
+  "message": 0,
+  "size": 14,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "いっいきます!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m56a4beb2_30",
+  "source": "msg/msg_battlechara_00000013_00.mwm",
+  "offset": 130,
+  "ptr": [
+   48
+  ],
+  "message": 1,
+  "size": 24,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "よろしくおねがいしますぅ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m56a4beb2_40",
+  "source": "msg/msg_battlechara_00000013_00.mwm",
+  "offset": 154,
+  "ptr": [
+   64
+  ],
+  "message": 2,
+  "size": 14,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "や、やります!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m56a4beb2_50",
+  "source": "msg/msg_battlechara_00000013_00.mwm",
+  "offset": 168,
+  "ptr": [
+   80
+  ],
+  "message": 3,
+  "size": 16,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "大丈夫かな・・・",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m56a4beb2_60",
+  "source": "msg/msg_battlechara_00000013_00.mwm",
+  "offset": 184,
+  "ptr": [
+   96
+  ],
+  "message": 4,
+  "size": 20,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ま、任せてくださいー",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m56a4beb2_70",
+  "source": "msg/msg_battlechara_00000013_00.mwm",
+  "offset": 204,
+  "ptr": [
+   112
+  ],
+  "message": 5,
+  "size": 22,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "な、なんとかしてみます",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m5c97f0dc_20",
+  "source": "msg/msg_battlechara_00000014_00.mwm",
+  "offset": 116,
+  "ptr": [
+   32
+  ],
+  "message": 0,
+  "size": 10,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "くらえっ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m5c97f0dc_30",
+  "source": "msg/msg_battlechara_00000014_00.mwm",
+  "offset": 126,
+  "ptr": [
+   48
+  ],
+  "message": 1,
+  "size": 12,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "受けてみな!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m5c97f0dc_40",
+  "source": "msg/msg_battlechara_00000014_00.mwm",
+  "offset": 138,
+  "ptr": [
+   64
+  ],
+  "message": 2,
+  "size": 8,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "いくよ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m5c97f0dc_50",
+  "source": "msg/msg_battlechara_00000014_00.mwm",
+  "offset": 146,
+  "ptr": [
+   80
+  ],
+  "message": 3,
+  "size": 18,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "なめんじゃないよ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m5c97f0dc_60",
+  "source": "msg/msg_battlechara_00000014_00.mwm",
+  "offset": 164,
+  "ptr": [
+   96
+  ],
+  "message": 4,
+  "size": 32,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "フェイトのために、がんばるんだ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m5c97f0dc_70",
+  "source": "msg/msg_battlechara_00000014_00.mwm",
+  "offset": 196,
+  "ptr": [
+   112
+  ],
+  "message": 5,
+  "size": 24,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "どうなっても知らないよ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mbdd4dc6a_20",
+  "source": "msg/msg_battlechara_00000015_00.mwm",
+  "offset": 116,
+  "ptr": [
+   32
+  ],
+  "message": 0,
+  "size": 14,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "やってみます!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mbdd4dc6a_30",
+  "source": "msg/msg_battlechara_00000015_00.mwm",
+  "offset": 130,
+  "ptr": [
+   48
+  ],
+  "message": 1,
+  "size": 22,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "私にできることを・・・",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mbdd4dc6a_40",
+  "source": "msg/msg_battlechara_00000015_00.mwm",
+  "offset": 152,
+  "ptr": [
+   64
+  ],
+  "message": 2,
+  "size": 14,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "私だって・・・",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mbdd4dc6a_50",
+  "source": "msg/msg_battlechara_00000015_00.mwm",
+  "offset": 166,
+  "ptr": [
+   80
+  ],
+  "message": 3,
+  "size": 20,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "みなさんのためにも!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mbdd4dc6a_60",
+  "source": "msg/msg_battlechara_00000015_00.mwm",
+  "offset": 186,
+  "ptr": [
+   96
+  ],
+  "message": 4,
+  "size": 16,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "任せてください!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mbdd4dc6a_70",
+  "source": "msg/msg_battlechara_00000015_00.mwm",
+  "offset": 202,
+  "ptr": [
+   112
+  ],
+  "message": 5,
+  "size": 18,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "準備が整いました!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ma159f52a_20",
+  "source": "msg/msg_battlechara_00000016_00.mwm",
+  "offset": 116,
+  "ptr": [
+   32
+  ],
+  "message": 0,
+  "size": 8,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "よーし!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ma159f52a_30",
+  "source": "msg/msg_battlechara_00000016_00.mwm",
+  "offset": 124,
+  "ptr": [
+   48
+  ],
+  "message": 1,
+  "size": 16,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "なにしよっかなぁ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ma159f52a_40",
+  "source": "msg/msg_battlechara_00000016_00.mwm",
+  "offset": 140,
+  "ptr": [
+   64
+  ],
+  "message": 2,
+  "size": 16,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "いいこと考えた!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ma159f52a_50",
+  "source": "msg/msg_battlechara_00000016_00.mwm",
+  "offset": 156,
+  "ptr": [
+   80
+  ],
+  "message": 3,
+  "size": 16,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "やっちゃうわよ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ma159f52a_60",
+  "source": "msg/msg_battlechara_00000016_00.mwm",
+  "offset": 172,
+  "ptr": [
+   96
+  ],
+  "message": 4,
+  "size": 14,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "とっておきよ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ma159f52a_70",
+  "source": "msg/msg_battlechara_00000016_00.mwm",
+  "offset": 186,
+  "ptr": [
+   112
+  ],
+  "message": 5,
+  "size": 30,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ちょっとだけ、本気出してあげる",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m6b8585b4_20",
+  "source": "msg/msg_battlechara_00000017_00.mwm",
+  "offset": 116,
+  "ptr": [
+   32
+  ],
+  "message": 0,
+  "size": 8,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "邪魔よ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m6b8585b4_30",
+  "source": "msg/msg_battlechara_00000017_00.mwm",
+  "offset": 124,
+  "ptr": [
+   48
+  ],
+  "message": 1,
+  "size": 18,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "どんどんいくわよ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m6b8585b4_40",
+  "source": "msg/msg_battlechara_00000017_00.mwm",
+  "offset": 142,
+  "ptr": [
+   64
+  ],
+  "message": 2,
+  "size": 12,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "これはどう?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m6b8585b4_50",
+  "source": "msg/msg_battlechara_00000017_00.mwm",
+  "offset": 154,
+  "ptr": [
+   80
+  ],
+  "message": 3,
+  "size": 16,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "当たると痛いわよ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m6b8585b4_60",
+  "source": "msg/msg_battlechara_00000017_00.mwm",
+  "offset": 170,
+  "ptr": [
+   96
+  ],
+  "message": 4,
+  "size": 14,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "とっておきよ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m6b8585b4_70",
+  "source": "msg/msg_battlechara_00000017_00.mwm",
+  "offset": 184,
+  "ptr": [
+   112
+  ],
+  "message": 5,
+  "size": 20,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "覚悟してちょうだい!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m63d2e83b_20",
+  "source": "msg/msg_battlechara_00000018_00.mwm",
+  "offset": 116,
+  "ptr": [
+   32
+  ],
+  "message": 0,
+  "size": 10,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "いくぜっ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m63d2e83b_30",
+  "source": "msg/msg_battlechara_00000018_00.mwm",
+  "offset": 126,
+  "ptr": [
+   48
+  ],
+  "message": 1,
+  "size": 10,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "くらえっ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m63d2e83b_40",
+  "source": "msg/msg_battlechara_00000018_00.mwm",
+  "offset": 136,
+  "ptr": [
+   64
+  ],
+  "message": 2,
+  "size": 14,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "なめんなよっ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m63d2e83b_50",
+  "source": "msg/msg_battlechara_00000018_00.mwm",
+  "offset": 150,
+  "ptr": [
+   80
+  ],
+  "message": 3,
+  "size": 18,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "やっぱ攻撃だよな!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m63d2e83b_60",
+  "source": "msg/msg_battlechara_00000018_00.mwm",
+  "offset": 168,
+  "ptr": [
+   96
+  ],
+  "message": 4,
+  "size": 18,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "人知れず砕けちれ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m63d2e83b_70",
+  "source": "msg/msg_battlechara_00000018_00.mwm",
+  "offset": 186,
+  "ptr": [
+   112
+  ],
+  "message": 5,
+  "size": 16,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "でかいのいくぜ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m852c84ad_20",
+  "source": "msg/msg_battlechara_00000019_00.mwm",
+  "offset": 116,
+  "ptr": [
+   32
+  ],
+  "message": 0,
+  "size": 10,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "いくわよ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m852c84ad_30",
+  "source": "msg/msg_battlechara_00000019_00.mwm",
+  "offset": 126,
+  "ptr": [
+   48
+  ],
+  "message": 1,
+  "size": 12,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "みてなさい!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m852c84ad_40",
+  "source": "msg/msg_battlechara_00000019_00.mwm",
+  "offset": 138,
+  "ptr": [
+   64
+  ],
+  "message": 2,
+  "size": 22,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "私だって頑張るんだから",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m852c84ad_50",
+  "source": "msg/msg_battlechara_00000019_00.mwm",
+  "offset": 160,
+  "ptr": [
+   80
+  ],
+  "message": 3,
+  "size": 36,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "いくお!・・・じゃなくて、いくわよ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m852c84ad_60",
+  "source": "msg/msg_battlechara_00000019_00.mwm",
+  "offset": 196,
+  "ptr": [
+   96
+  ],
+  "message": 4,
+  "size": 26,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "さーて、上手くいくかしら?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m852c84ad_70",
+  "source": "msg/msg_battlechara_00000019_00.mwm",
+  "offset": 222,
+  "ptr": [
+   112
+  ],
+  "message": 5,
+  "size": 22,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "これを使いましょうか!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ma2bc8305_20",
+  "source": "msg/msg_battlechara_00000020_00.mwm",
+  "offset": 116,
+  "ptr": [
+   32
+  ],
+  "message": 0,
+  "size": 12,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "がんばるよぉ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ma2bc8305_30",
+  "source": "msg/msg_battlechara_00000020_00.mwm",
+  "offset": 128,
+  "ptr": [
+   48
+  ],
+  "message": 1,
+  "size": 16,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "役に立てるかなぁ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ma2bc8305_40",
+  "source": "msg/msg_battlechara_00000020_00.mwm",
+  "offset": 144,
+  "ptr": [
+   64
+  ],
+  "message": 2,
+  "size": 8,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "せーの!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ma2bc8305_50",
+  "source": "msg/msg_battlechara_00000020_00.mwm",
+  "offset": 152,
+  "ptr": [
+   80
+  ],
+  "message": 3,
+  "size": 12,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "いっくよー!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ma2bc8305_60",
+  "source": "msg/msg_battlechara_00000020_00.mwm",
+  "offset": 164,
+  "ptr": [
+   96
+  ],
+  "message": 4,
+  "size": 26,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "まゆしぃにおまかせなのです",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ma2bc8305_70",
+  "source": "msg/msg_battlechara_00000020_00.mwm",
+  "offset": 190,
+  "ptr": [
+   112
+  ],
+  "message": 5,
+  "size": 16,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "まゆしぃの出番ー",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m1e75c3ef_20",
+  "source": "msg/msg_battlechara_00000021_00.mwm",
+  "offset": 116,
+  "ptr": [
+   32
+  ],
+  "message": 0,
+  "size": 14,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "いっいきます!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m1e75c3ef_30",
+  "source": "msg/msg_battlechara_00000021_00.mwm",
+  "offset": 130,
+  "ptr": [
+   48
+  ],
+  "message": 1,
+  "size": 24,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "よろしくおねがいしますぅ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m1e75c3ef_40",
+  "source": "msg/msg_battlechara_00000021_00.mwm",
+  "offset": 154,
+  "ptr": [
+   64
+  ],
+  "message": 2,
+  "size": 14,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "や、やります!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m1e75c3ef_50",
+  "source": "msg/msg_battlechara_00000021_00.mwm",
+  "offset": 168,
+  "ptr": [
+   80
+  ],
+  "message": 3,
+  "size": 16,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "大丈夫かな・・・",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m1e75c3ef_60",
+  "source": "msg/msg_battlechara_00000021_00.mwm",
+  "offset": 184,
+  "ptr": [
+   96
+  ],
+  "message": 4,
+  "size": 20,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ま、任せてくださいー",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m1e75c3ef_70",
+  "source": "msg/msg_battlechara_00000021_00.mwm",
+  "offset": 204,
+  "ptr": [
+   112
+  ],
+  "message": 5,
+  "size": 22,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "な、なんとかしてみます",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m533ef9df_20",
+  "source": "msg/msg_battlechara_00000022_00.mwm",
+  "offset": 116,
+  "ptr": [
+   32
+  ],
+  "message": 0,
+  "size": 16,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "受けてみなさい!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m533ef9df_30",
+  "source": "msg/msg_battlechara_00000022_00.mwm",
+  "offset": 132,
+  "ptr": [
+   48
+  ],
+  "message": 1,
+  "size": 16,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "避けれるかしら?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m533ef9df_40",
+  "source": "msg/msg_battlechara_00000022_00.mwm",
+  "offset": 148,
+  "ptr": [
+   64
+  ],
+  "message": 2,
+  "size": 20,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "楽しませてちょうだい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m533ef9df_50",
+  "source": "msg/msg_battlechara_00000022_00.mwm",
+  "offset": 168,
+  "ptr": [
+   80
+  ],
+  "message": 3,
+  "size": 8,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "いくわよ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m533ef9df_60",
+  "source": "msg/msg_battlechara_00000022_00.mwm",
+  "offset": 176,
+  "ptr": [
+   96
+  ],
+  "message": 4,
+  "size": 16,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "さぁ、恐れなさい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m533ef9df_70",
+  "source": "msg/msg_battlechara_00000022_00.mwm",
+  "offset": 192,
+  "ptr": [
+   112
+  ],
+  "message": 5,
+  "size": 12,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "どうするの?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mc5cd27f4_20",
+  "source": "msg/msg_battlechara_00000023_00.mwm",
+  "offset": 116,
+  "ptr": [
+   32
+  ],
+  "message": 0,
+  "size": 38,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "自分にできることは、頑張らないとです!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mc5cd27f4_30",
+  "source": "msg/msg_battlechara_00000023_00.mwm",
+  "offset": 154,
+  "ptr": [
+   48
+  ],
+  "message": 1,
+  "size": 16,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "いっきますよー!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mc5cd27f4_40",
+  "source": "msg/msg_battlechara_00000023_00.mwm",
+  "offset": 170,
+  "ptr": [
+   64
+  ],
+  "message": 2,
+  "size": 16,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "任せてください!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mc5cd27f4_50",
+  "source": "msg/msg_battlechara_00000023_00.mwm",
+  "offset": 186,
+  "ptr": [
+   80
+  ],
+  "message": 3,
+  "size": 12,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "出番ですね!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mc5cd27f4_60",
+  "source": "msg/msg_battlechara_00000023_00.mwm",
+  "offset": 198,
+  "ptr": [
+   96
+  ],
+  "message": 4,
+  "size": 28,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "みなさん、おまたせしました♪",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mc5cd27f4_70",
+  "source": "msg/msg_battlechara_00000023_00.mwm",
+  "offset": 226,
+  "ptr": [
+   112
+  ],
+  "message": 5,
+  "size": 34,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "勝って、楽しい明日を掴みましょう!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mabdacbc0_20",
+  "source": "msg/msg_battlechara_01000000_00.mwm",
+  "offset": 116,
+  "ptr": [
+   32
+  ],
+  "message": 0,
+  "size": 10,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "いくぞー!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mabdacbc0_30",
+  "source": "msg/msg_battlechara_01000000_00.mwm",
+  "offset": 126,
+  "ptr": [
+   48
+  ],
+  "message": 1,
+  "size": 10,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "いくぞー!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mabdacbc0_40",
+  "source": "msg/msg_battlechara_01000000_00.mwm",
+  "offset": 136,
+  "ptr": [
+   64
+  ],
+  "message": 2,
+  "size": 10,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "いくぞー!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mabdacbc0_50",
+  "source": "msg/msg_battlechara_01000000_00.mwm",
+  "offset": 146,
+  "ptr": [
+   80
+  ],
+  "message": 3,
+  "size": 10,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "いくぞー!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mabdacbc0_60",
+  "source": "msg/msg_battlechara_01000000_00.mwm",
+  "offset": 156,
+  "ptr": [
+   96
+  ],
+  "message": 4,
+  "size": 14,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "がんばるぞー!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mabdacbc0_70",
+  "source": "msg/msg_battlechara_01000000_00.mwm",
+  "offset": 170,
+  "ptr": [
+   112
+  ],
+  "message": 5,
+  "size": 14,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "がんばるぞー!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m3f4319c3_20",
+  "source": "msg/msg_battlechara_01000001_00.mwm",
+  "offset": 116,
+  "ptr": [
+   32
+  ],
+  "message": 0,
+  "size": 8,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "キキー!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m3f4319c3_30",
+  "source": "msg/msg_battlechara_01000001_00.mwm",
+  "offset": 124,
+  "ptr": [
+   48
+  ],
+  "message": 1,
+  "size": 8,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "キキー!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m3f4319c3_40",
+  "source": "msg/msg_battlechara_01000001_00.mwm",
+  "offset": 132,
+  "ptr": [
+   64
+  ],
+  "message": 2,
+  "size": 8,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "キキー!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m3f4319c3_50",
+  "source": "msg/msg_battlechara_01000001_00.mwm",
+  "offset": 140,
+  "ptr": [
+   80
+  ],
+  "message": 3,
+  "size": 8,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "キキー!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m3f4319c3_60",
+  "source": "msg/msg_battlechara_01000001_00.mwm",
+  "offset": 148,
+  "ptr": [
+   96
+  ],
+  "message": 4,
+  "size": 8,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "キキー!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m3f4319c3_70",
+  "source": "msg/msg_battlechara_01000001_00.mwm",
+  "offset": 156,
+  "ptr": [
+   112
+  ],
+  "message": 5,
+  "size": 8,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "キキー!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m270c9556_20",
+  "source": "msg/msg_battlechara_01000002_00.mwm",
+  "offset": 116,
+  "ptr": [
+   32
+  ],
+  "message": 0,
+  "size": 6,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ムー!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m270c9556_30",
+  "source": "msg/msg_battlechara_01000002_00.mwm",
+  "offset": 122,
+  "ptr": [
+   48
+  ],
+  "message": 1,
+  "size": 6,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ムー!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m270c9556_40",
+  "source": "msg/msg_battlechara_01000002_00.mwm",
+  "offset": 128,
+  "ptr": [
+   64
+  ],
+  "message": 2,
+  "size": 6,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ムー!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m270c9556_50",
+  "source": "msg/msg_battlechara_01000002_00.mwm",
+  "offset": 134,
+  "ptr": [
+   80
+  ],
+  "message": 3,
+  "size": 6,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ムー!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m270c9556_60",
+  "source": "msg/msg_battlechara_01000002_00.mwm",
+  "offset": 140,
+  "ptr": [
+   96
+  ],
+  "message": 4,
+  "size": 6,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ムー!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m270c9556_70",
+  "source": "msg/msg_battlechara_01000002_00.mwm",
+  "offset": 146,
+  "ptr": [
+   112
+  ],
+  "message": 5,
+  "size": 6,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ムー!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m3f63f66d_20",
+  "source": "msg/msg_battlechara_01000003_00.mwm",
+  "offset": 116,
+  "ptr": [
+   32
+  ],
+  "message": 0,
+  "size": 20,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "オォォォォォ・・・・",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m3f63f66d_30",
+  "source": "msg/msg_battlechara_01000003_00.mwm",
+  "offset": 136,
+  "ptr": [
+   48
+  ],
+  "message": 1,
+  "size": 20,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "オォォォォォ・・・・",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m3f63f66d_40",
+  "source": "msg/msg_battlechara_01000003_00.mwm",
+  "offset": 156,
+  "ptr": [
+   64
+  ],
+  "message": 2,
+  "size": 20,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "オォォォォォ・・・・",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m3f63f66d_50",
+  "source": "msg/msg_battlechara_01000003_00.mwm",
+  "offset": 176,
+  "ptr": [
+   80
+  ],
+  "message": 3,
+  "size": 20,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "オォォォォォ・・・・",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m3f63f66d_60",
+  "source": "msg/msg_battlechara_01000003_00.mwm",
+  "offset": 196,
+  "ptr": [
+   96
+  ],
+  "message": 4,
+  "size": 20,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "オォォォォォ・・・・",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m3f63f66d_70",
+  "source": "msg/msg_battlechara_01000003_00.mwm",
+  "offset": 216,
+  "ptr": [
+   112
+  ],
+  "message": 5,
+  "size": 20,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "オォォォォォ・・・・",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m6806e026_20",
+  "source": "msg/msg_battlechara_01000004_00.mwm",
+  "offset": 116,
+  "ptr": [
+   32
+  ],
+  "message": 0,
+  "size": 20,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "オォォォォォ・・・・",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m6806e026_30",
+  "source": "msg/msg_battlechara_01000004_00.mwm",
+  "offset": 136,
+  "ptr": [
+   48
+  ],
+  "message": 1,
+  "size": 20,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "オォォォォォ・・・・",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m6806e026_40",
+  "source": "msg/msg_battlechara_01000004_00.mwm",
+  "offset": 156,
+  "ptr": [
+   64
+  ],
+  "message": 2,
+  "size": 20,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "オォォォォォ・・・・",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m6806e026_50",
+  "source": "msg/msg_battlechara_01000004_00.mwm",
+  "offset": 176,
+  "ptr": [
+   80
+  ],
+  "message": 3,
+  "size": 20,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "オォォォォォ・・・・",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m6806e026_60",
+  "source": "msg/msg_battlechara_01000004_00.mwm",
+  "offset": 196,
+  "ptr": [
+   96
+  ],
+  "message": 4,
+  "size": 20,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "オォォォォォ・・・・",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m6806e026_70",
+  "source": "msg/msg_battlechara_01000004_00.mwm",
+  "offset": 216,
+  "ptr": [
+   112
+  ],
+  "message": 5,
+  "size": 20,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "オォォォォォ・・・・",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mfee6e2a6_20",
+  "source": "msg/msg_battlechara_01000005_00.mwm",
+  "offset": 116,
+  "ptr": [
+   32
+  ],
+  "message": 0,
+  "size": 10,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "くらえっ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mfee6e2a6_30",
+  "source": "msg/msg_battlechara_01000005_00.mwm",
+  "offset": 126,
+  "ptr": [
+   48
+  ],
+  "message": 1,
+  "size": 12,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "受けてみな!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mfee6e2a6_40",
+  "source": "msg/msg_battlechara_01000005_00.mwm",
+  "offset": 138,
+  "ptr": [
+   64
+  ],
+  "message": 2,
+  "size": 8,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "いくよ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mfee6e2a6_50",
+  "source": "msg/msg_battlechara_01000005_00.mwm",
+  "offset": 146,
+  "ptr": [
+   80
+  ],
+  "message": 3,
+  "size": 18,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "なめんじゃないよ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mfee6e2a6_60",
+  "source": "msg/msg_battlechara_01000005_00.mwm",
+  "offset": 164,
+  "ptr": [
+   96
+  ],
+  "message": 4,
+  "size": 32,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "フェイトのために、がんばるんだ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mfee6e2a6_70",
+  "source": "msg/msg_battlechara_01000005_00.mwm",
+  "offset": 196,
+  "ptr": [
+   112
+  ],
+  "message": 5,
+  "size": 24,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "どうなっても知らないよ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "me7cdfbec_20",
+  "source": "msg/msg_battlechara_01000006_00.mwm",
+  "offset": 116,
+  "ptr": [
+   32
+  ],
+  "message": 0,
+  "size": 8,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "よーし!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "me7cdfbec_30",
+  "source": "msg/msg_battlechara_01000006_00.mwm",
+  "offset": 124,
+  "ptr": [
+   48
+  ],
+  "message": 1,
+  "size": 16,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "なにしよっかなぁ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "me7cdfbec_40",
+  "source": "msg/msg_battlechara_01000006_00.mwm",
+  "offset": 140,
+  "ptr": [
+   64
+  ],
+  "message": 2,
+  "size": 16,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "いいこと考えた!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "me7cdfbec_50",
+  "source": "msg/msg_battlechara_01000006_00.mwm",
+  "offset": 156,
+  "ptr": [
+   80
+  ],
+  "message": 3,
+  "size": 16,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "やっちゃうわよ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "me7cdfbec_60",
+  "source": "msg/msg_battlechara_01000006_00.mwm",
+  "offset": 172,
+  "ptr": [
+   96
+  ],
+  "message": 4,
+  "size": 14,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "とっておきよ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "me7cdfbec_70",
+  "source": "msg/msg_battlechara_01000006_00.mwm",
+  "offset": 186,
+  "ptr": [
+   112
+  ],
+  "message": 5,
+  "size": 30,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ちょっとだけ、本気出してあげる",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mf7919c3d_20",
+  "source": "msg/msg_battlechara_01000007_00.mwm",
+  "offset": 116,
+  "ptr": [
+   32
+  ],
+  "message": 0,
+  "size": 16,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ついてこられる?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mf7919c3d_30",
+  "source": "msg/msg_battlechara_01000007_00.mwm",
+  "offset": 132,
+  "ptr": [
+   48
+  ],
+  "message": 1,
+  "size": 12,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "攻め込むっ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mf7919c3d_40",
+  "source": "msg/msg_battlechara_01000007_00.mwm",
+  "offset": 144,
+  "ptr": [
+   64
+  ],
+  "message": 2,
+  "size": 20,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "避けれるものならっ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mf7919c3d_50",
+  "source": "msg/msg_battlechara_01000007_00.mwm",
+  "offset": 164,
+  "ptr": [
+   80
+  ],
+  "message": 3,
+  "size": 16,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "できるだけ早く!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mf7919c3d_60",
+  "source": "msg/msg_battlechara_01000007_00.mwm",
+  "offset": 180,
+  "ptr": [
+   96
+  ],
+  "message": 4,
+  "size": 24,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "いこう、バルディッシュ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mf7919c3d_70",
+  "source": "msg/msg_battlechara_01000007_00.mwm",
+  "offset": 204,
+  "ptr": [
+   112
+  ],
+  "message": 5,
+  "size": 20,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "手は抜かない・・・!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m9db7c273_20",
+  "source": "msg/msg_battlechara_01000008_00.mwm",
+  "offset": 116,
+  "ptr": [
+   32
+  ],
+  "message": 0,
+  "size": 20,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ついてこられますか?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m9db7c273_30",
+  "source": "msg/msg_battlechara_01000008_00.mwm",
+  "offset": 136,
+  "ptr": [
+   48
+  ],
+  "message": 1,
+  "size": 10,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "消えなさい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m9db7c273_40",
+  "source": "msg/msg_battlechara_01000008_00.mwm",
+  "offset": 146,
+  "ptr": [
+   64
+  ],
+  "message": 2,
+  "size": 24,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "排除して差し上げましょう",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m9db7c273_50",
+  "source": "msg/msg_battlechara_01000008_00.mwm",
+  "offset": 170,
+  "ptr": [
+   80
+  ],
+  "message": 3,
+  "size": 18,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "お手並み拝見します",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m9db7c273_60",
+  "source": "msg/msg_battlechara_01000008_00.mwm",
+  "offset": 188,
+  "ptr": [
+   96
+  ],
+  "message": 4,
+  "size": 18,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "余興はここまでです",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m9db7c273_70",
+  "source": "msg/msg_battlechara_01000008_00.mwm",
+  "offset": 206,
+  "ptr": [
+   112
+  ],
+  "message": 5,
+  "size": 22,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "絶望を差し上げましょう",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mc30cd5ec_20",
+  "source": "msg/msg_battlechara_01000009_00.mwm",
+  "offset": 116,
+  "ptr": [
+   32
+  ],
+  "message": 0,
+  "size": 10,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "いくぜっ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mc30cd5ec_30",
+  "source": "msg/msg_battlechara_01000009_00.mwm",
+  "offset": 126,
+  "ptr": [
+   48
+  ],
+  "message": 1,
+  "size": 10,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "くらえっ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mc30cd5ec_40",
+  "source": "msg/msg_battlechara_01000009_00.mwm",
+  "offset": 136,
+  "ptr": [
+   64
+  ],
+  "message": 2,
+  "size": 14,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "なめんなよっ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mc30cd5ec_50",
+  "source": "msg/msg_battlechara_01000009_00.mwm",
+  "offset": 150,
+  "ptr": [
+   80
+  ],
+  "message": 3,
+  "size": 18,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "やっぱ攻撃だよな!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mc30cd5ec_60",
+  "source": "msg/msg_battlechara_01000009_00.mwm",
+  "offset": 168,
+  "ptr": [
+   96
+  ],
+  "message": 4,
+  "size": 18,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "人知れず砕けちれ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mc30cd5ec_70",
+  "source": "msg/msg_battlechara_01000009_00.mwm",
+  "offset": 186,
+  "ptr": [
+   112
+  ],
+  "message": 5,
+  "size": 16,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "でかいのいくぜ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m197da2ff_20",
+  "source": "msg/msg_battlechara_01000010_00.mwm",
+  "offset": 116,
+  "ptr": [
+   32
+  ],
+  "message": 0,
+  "size": 16,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "受けてみなさい!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m197da2ff_30",
+  "source": "msg/msg_battlechara_01000010_00.mwm",
+  "offset": 132,
+  "ptr": [
+   48
+  ],
+  "message": 1,
+  "size": 16,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "避けれるかしら?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m197da2ff_40",
+  "source": "msg/msg_battlechara_01000010_00.mwm",
+  "offset": 148,
+  "ptr": [
+   64
+  ],
+  "message": 2,
+  "size": 20,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "楽しませてちょうだい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m197da2ff_50",
+  "source": "msg/msg_battlechara_01000010_00.mwm",
+  "offset": 168,
+  "ptr": [
+   80
+  ],
+  "message": 3,
+  "size": 8,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "いくわよ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m197da2ff_60",
+  "source": "msg/msg_battlechara_01000010_00.mwm",
+  "offset": 176,
+  "ptr": [
+   96
+  ],
+  "message": 4,
+  "size": 16,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "さぁ、恐れなさい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m197da2ff_70",
+  "source": "msg/msg_battlechara_01000010_00.mwm",
+  "offset": 192,
+  "ptr": [
+   112
+  ],
+  "message": 5,
+  "size": 14,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "どうしますか?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mb5849857_20",
+  "source": "msg/msg_battlechara_01000011_00.mwm",
+  "offset": 116,
+  "ptr": [
+   32
+  ],
+  "message": 0,
+  "size": 18,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "(行くわよ・・・)",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mb5849857_30",
+  "source": "msg/msg_battlechara_01000011_00.mwm",
+  "offset": 134,
+  "ptr": [
+   48
+  ],
+  "message": 1,
+  "size": 18,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "(私の番ね・・・)",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mb5849857_40",
+  "source": "msg/msg_battlechara_01000011_00.mwm",
+  "offset": 152,
+  "ptr": [
+   64
+  ],
+  "message": 2,
+  "size": 16,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "(ふふふ・・・)",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mb5849857_50",
+  "source": "msg/msg_battlechara_01000011_00.mwm",
+  "offset": 168,
+  "ptr": [
+   80
+  ],
+  "message": 3,
+  "size": 28,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "(可愛がって上げるわ・・・)",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mb5849857_60",
+  "source": "msg/msg_battlechara_01000011_00.mwm",
+  "offset": 196,
+  "ptr": [
+   96
+  ],
+  "message": 4,
+  "size": 30,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "(そこで待っていなさい・・・)",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mb5849857_70",
+  "source": "msg/msg_battlechara_01000011_00.mwm",
+  "offset": 226,
+  "ptr": [
+   112
+  ],
+  "message": 5,
+  "size": 26,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "(今楽にしてあげる・・・)",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mf1e349ff_20",
+  "source": "msg/msg_battlechara_01000012_00.mwm",
+  "offset": 116,
+  "ptr": [
+   32
+  ],
+  "message": 0,
+  "size": 8,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "む・・・",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mf1e349ff_30",
+  "source": "msg/msg_battlechara_01000012_00.mwm",
+  "offset": 124,
+  "ptr": [
+   48
+  ],
+  "message": 1,
+  "size": 10,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "うむ・・・",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mf1e349ff_40",
+  "source": "msg/msg_battlechara_01000012_00.mwm",
+  "offset": 134,
+  "ptr": [
+   64
+  ],
+  "message": 2,
+  "size": 6,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "・・・",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mf1e349ff_50",
+  "source": "msg/msg_battlechara_01000012_00.mwm",
+  "offset": 140,
+  "ptr": [
+   80
+  ],
+  "message": 3,
+  "size": 6,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "・・・",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mf1e349ff_60",
+  "source": "msg/msg_battlechara_01000012_00.mwm",
+  "offset": 146,
+  "ptr": [
+   96
+  ],
+  "message": 4,
+  "size": 16,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ふぅぅぅぅ・・・",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mf1e349ff_70",
+  "source": "msg/msg_battlechara_01000012_00.mwm",
+  "offset": 162,
+  "ptr": [
+   112
+  ],
+  "message": 5,
+  "size": 6,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "・・・",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "md3ba50f2_20",
+  "source": "msg/msg_battlechara_01000013_00.mwm",
+  "offset": 116,
+  "ptr": [
+   32
+  ],
+  "message": 0,
+  "size": 8,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "いくわよ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "md3ba50f2_30",
+  "source": "msg/msg_battlechara_01000013_00.mwm",
+  "offset": 124,
+  "ptr": [
+   48
+  ],
+  "message": 1,
+  "size": 14,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "・・・それでは",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "md3ba50f2_40",
+  "source": "msg/msg_battlechara_01000013_00.mwm",
+  "offset": 138,
+  "ptr": [
+   64
+  ],
+  "message": 2,
+  "size": 12,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "お黙りなさい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "md3ba50f2_50",
+  "source": "msg/msg_battlechara_01000013_00.mwm",
+  "offset": 150,
+  "ptr": [
+   80
+  ],
+  "message": 3,
+  "size": 14,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "片付けましょう",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "md3ba50f2_60",
+  "source": "msg/msg_battlechara_01000013_00.mwm",
+  "offset": 164,
+  "ptr": [
+   96
+  ],
+  "message": 4,
+  "size": 34,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "見せてちょうだい、あなたの泣き顔…",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "md3ba50f2_70",
+  "source": "msg/msg_battlechara_01000013_00.mwm",
+  "offset": 198,
+  "ptr": [
+   112
+  ],
+  "message": 5,
+  "size": 34,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "見せてちょうだい、あなたの泣き顔…",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m7c5f544b_20",
+  "source": "msg/msg_battlechara_01000014_00.mwm",
+  "offset": 116,
+  "ptr": [
+   32
+  ],
+  "message": 0,
+  "size": 12,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "いっくよー♪",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m7c5f544b_30",
+  "source": "msg/msg_battlechara_01000014_00.mwm",
+  "offset": 128,
+  "ptr": [
+   48
+  ],
+  "message": 1,
+  "size": 12,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "はいはーい♪",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m7c5f544b_40",
+  "source": "msg/msg_battlechara_01000014_00.mwm",
+  "offset": 140,
+  "ptr": [
+   64
+  ],
+  "message": 2,
+  "size": 16,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "殴っちゃうよー♪",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m7c5f544b_50",
+  "source": "msg/msg_battlechara_01000014_00.mwm",
+  "offset": 156,
+  "ptr": [
+   80
+  ],
+  "message": 3,
+  "size": 18,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "あたしの出番ねー♪",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m7c5f544b_60",
+  "source": "msg/msg_battlechara_01000014_00.mwm",
+  "offset": 174,
+  "ptr": [
+   96
+  ],
+  "message": 4,
+  "size": 28,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "見せてよ♪あなたの泣き顔っ♪",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m7c5f544b_70",
+  "source": "msg/msg_battlechara_01000014_00.mwm",
+  "offset": 202,
+  "ptr": [
+   112
+  ],
+  "message": 5,
+  "size": 28,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "見せてよ♪あなたの泣き顔っ♪",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m714b1ed0_20",
+  "source": "msg/msg_battlechara_01000015_00.mwm",
+  "offset": 116,
+  "ptr": [
+   32
+  ],
+  "message": 0,
+  "size": 20,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "オラオラ、いくぜェ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m714b1ed0_30",
+  "source": "msg/msg_battlechara_01000015_00.mwm",
+  "offset": 136,
+  "ptr": [
+   48
+  ],
+  "message": 1,
+  "size": 14,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "オレの出番か!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m714b1ed0_40",
+  "source": "msg/msg_battlechara_01000015_00.mwm",
+  "offset": 150,
+  "ptr": [
+   64
+  ],
+  "message": 2,
+  "size": 18,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "こっちの番だぜェ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m714b1ed0_50",
+  "source": "msg/msg_battlechara_01000015_00.mwm",
+  "offset": 168,
+  "ptr": [
+   80
+  ],
+  "message": 3,
+  "size": 16,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "泣かしてやるぞ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m714b1ed0_60",
+  "source": "msg/msg_battlechara_01000015_00.mwm",
+  "offset": 184,
+  "ptr": [
+   96
+  ],
+  "message": 4,
+  "size": 28,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "見せろよ!おまえの泣き顔っ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m714b1ed0_70",
+  "source": "msg/msg_battlechara_01000015_00.mwm",
+  "offset": 212,
+  "ptr": [
+   112
+  ],
+  "message": 5,
+  "size": 28,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "見せろよ!おまえの泣き顔っ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mef6324d5_20",
+  "source": "msg/msg_battlechara_01000016_00.mwm",
+  "offset": 116,
+  "ptr": [
+   32
+  ],
+  "message": 0,
+  "size": 12,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "では、行くぞ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mef6324d5_30",
+  "source": "msg/msg_battlechara_01000016_00.mwm",
+  "offset": 128,
+  "ptr": [
+   48
+  ],
+  "message": 1,
+  "size": 12,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "仕方ないな…",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mef6324d5_40",
+  "source": "msg/msg_battlechara_01000016_00.mwm",
+  "offset": 140,
+  "ptr": [
+   64
+  ],
+  "message": 2,
+  "size": 12,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "遊んでやろう",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mef6324d5_50",
+  "source": "msg/msg_battlechara_01000016_00.mwm",
+  "offset": 152,
+  "ptr": [
+   80
+  ],
+  "message": 3,
+  "size": 22,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "肩慣らしにはなるだろう",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mef6324d5_60",
+  "source": "msg/msg_battlechara_01000016_00.mwm",
+  "offset": 174,
+  "ptr": [
+   96
+  ],
+  "message": 4,
+  "size": 28,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "見せてみろ、お前の泣き顔…!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mef6324d5_70",
+  "source": "msg/msg_battlechara_01000016_00.mwm",
+  "offset": 202,
+  "ptr": [
+   112
+  ],
+  "message": 5,
+  "size": 28,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "見せてみろ、お前の泣き顔…!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "md6cb7ed1_20",
+  "source": "msg/msg_battlechara_01000017_00.mwm",
+  "offset": 116,
+  "ptr": [
+   32
+  ],
+  "message": 0,
+  "size": 24,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "さぁ・・・行くぞ・・・!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "md6cb7ed1_30",
+  "source": "msg/msg_battlechara_01000017_00.mwm",
+  "offset": 140,
+  "ptr": [
+   48
+  ],
+  "message": 1,
+  "size": 22,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "壊してくれよう・・・!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "md6cb7ed1_40",
+  "source": "msg/msg_battlechara_01000017_00.mwm",
+  "offset": 162,
+  "ptr": [
+   64
+  ],
+  "message": 2,
+  "size": 18,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "おおおお・・・・!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "md6cb7ed1_50",
+  "source": "msg/msg_battlechara_01000017_00.mwm",
+  "offset": 180,
+  "ptr": [
+   80
+  ],
+  "message": 3,
+  "size": 22,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "まだ刃向かうか・・・!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "md6cb7ed1_60",
+  "source": "msg/msg_battlechara_01000017_00.mwm",
+  "offset": 202,
+  "ptr": [
+   96
+  ],
+  "message": 4,
+  "size": 30,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "見せるがいい…お前の泣き顔!!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "md6cb7ed1_70",
+  "source": "msg/msg_battlechara_01000017_00.mwm",
+  "offset": 232,
+  "ptr": [
+   112
+  ],
+  "message": 5,
+  "size": 30,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "見せるがいい…お前の泣き顔!!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "me43445f3_20",
+  "source": "msg/msg_battlechara_01000018_00.mwm",
+  "offset": 116,
+  "ptr": [
+   32
+  ],
+  "message": 0,
+  "size": 14,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "やってみます!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "me43445f3_30",
+  "source": "msg/msg_battlechara_01000018_00.mwm",
+  "offset": 130,
+  "ptr": [
+   48
+  ],
+  "message": 1,
+  "size": 22,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "私にできることを・・・",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "me43445f3_40",
+  "source": "msg/msg_battlechara_01000018_00.mwm",
+  "offset": 152,
+  "ptr": [
+   64
+  ],
+  "message": 2,
+  "size": 14,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "私だって・・・",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "me43445f3_50",
+  "source": "msg/msg_battlechara_01000018_00.mwm",
+  "offset": 166,
+  "ptr": [
+   80
+  ],
+  "message": 3,
+  "size": 20,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "みなさんのためにも!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "me43445f3_60",
+  "source": "msg/msg_battlechara_01000018_00.mwm",
+  "offset": 186,
+  "ptr": [
+   96
+  ],
+  "message": 4,
+  "size": 16,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "任せてください!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "me43445f3_70",
+  "source": "msg/msg_battlechara_01000018_00.mwm",
+  "offset": 202,
+  "ptr": [
+   112
+  ],
+  "message": 5,
+  "size": 18,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "準備が整いました!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m53a77d6e_20",
+  "source": "msg/msg_battlechara_01000019_00.mwm",
+  "offset": 116,
+  "ptr": [
+   32
+  ],
+  "message": 0,
+  "size": 16,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ケーケッケッケ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m53a77d6e_30",
+  "source": "msg/msg_battlechara_01000019_00.mwm",
+  "offset": 132,
+  "ptr": [
+   48
+  ],
+  "message": 1,
+  "size": 14,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "これは痛ぇぞ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m53a77d6e_40",
+  "source": "msg/msg_battlechara_01000019_00.mwm",
+  "offset": 146,
+  "ptr": [
+   64
+  ],
+  "message": 2,
+  "size": 16,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ケーケッケッケ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m53a77d6e_50",
+  "source": "msg/msg_battlechara_01000019_00.mwm",
+  "offset": 162,
+  "ptr": [
+   80
+  ],
+  "message": 3,
+  "size": 14,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "これは痛ぇぞ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m53a77d6e_60",
+  "source": "msg/msg_battlechara_01000019_00.mwm",
+  "offset": 176,
+  "ptr": [
+   96
+  ],
+  "message": 4,
+  "size": 16,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ケーケッケッケ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m53a77d6e_70",
+  "source": "msg/msg_battlechara_01000019_00.mwm",
+  "offset": 192,
+  "ptr": [
+   112
+  ],
+  "message": 5,
+  "size": 14,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "これは痛ぇぞ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "md9a80001_20",
+  "source": "msg/msg_battlechara_01000020_00.mwm",
+  "offset": 116,
+  "ptr": [
+   32
+  ],
+  "message": 0,
+  "size": 18,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ホホホ、行くわよ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "md9a80001_30",
+  "source": "msg/msg_battlechara_01000020_00.mwm",
+  "offset": 134,
+  "ptr": [
+   48
+  ],
+  "message": 1,
+  "size": 14,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "覚悟しなさい!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "md9a80001_40",
+  "source": "msg/msg_battlechara_01000020_00.mwm",
+  "offset": 148,
+  "ptr": [
+   64
+  ],
+  "message": 2,
+  "size": 18,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ホホホ、行くわよ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "md9a80001_50",
+  "source": "msg/msg_battlechara_01000020_00.mwm",
+  "offset": 166,
+  "ptr": [
+   80
+  ],
+  "message": 3,
+  "size": 14,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "覚悟しなさい!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "md9a80001_60",
+  "source": "msg/msg_battlechara_01000020_00.mwm",
+  "offset": 180,
+  "ptr": [
+   96
+  ],
+  "message": 4,
+  "size": 18,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ホホホ、行くわよ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "md9a80001_70",
+  "source": "msg/msg_battlechara_01000020_00.mwm",
+  "offset": 198,
+  "ptr": [
+   112
+  ],
+  "message": 5,
+  "size": 14,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "覚悟しなさい!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m0459e37b_20",
+  "source": "msg/msg_battlechara_01000021_00.mwm",
+  "offset": 116,
+  "ptr": [
+   32
+  ],
+  "message": 0,
+  "size": 12,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "行きますよ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m0459e37b_30",
+  "source": "msg/msg_battlechara_01000021_00.mwm",
+  "offset": 128,
+  "ptr": [
+   48
+  ],
+  "message": 1,
+  "size": 12,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "行きますよ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m0459e37b_40",
+  "source": "msg/msg_battlechara_01000021_00.mwm",
+  "offset": 140,
+  "ptr": [
+   64
+  ],
+  "message": 2,
+  "size": 12,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "行きますよ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m0459e37b_50",
+  "source": "msg/msg_battlechara_01000021_00.mwm",
+  "offset": 152,
+  "ptr": [
+   80
+  ],
+  "message": 3,
+  "size": 12,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "行きますよ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m0459e37b_60",
+  "source": "msg/msg_battlechara_01000021_00.mwm",
+  "offset": 164,
+  "ptr": [
+   96
+  ],
+  "message": 4,
+  "size": 12,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "行きますよ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m0459e37b_70",
+  "source": "msg/msg_battlechara_01000021_00.mwm",
+  "offset": 176,
+  "ptr": [
+   112
+  ],
+  "message": 5,
+  "size": 12,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "行きますよ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m83c75d20_20",
+  "source": "msg/msg_battlechara_01000022_00.mwm",
+  "offset": 116,
+  "ptr": [
+   32
+  ],
+  "message": 0,
+  "size": 12,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "行っくよー!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m83c75d20_30",
+  "source": "msg/msg_battlechara_01000022_00.mwm",
+  "offset": 128,
+  "ptr": [
+   48
+  ],
+  "message": 1,
+  "size": 12,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "行っくよー!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m83c75d20_40",
+  "source": "msg/msg_battlechara_01000022_00.mwm",
+  "offset": 140,
+  "ptr": [
+   64
+  ],
+  "message": 2,
+  "size": 12,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "行っくよー!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m83c75d20_50",
+  "source": "msg/msg_battlechara_01000022_00.mwm",
+  "offset": 152,
+  "ptr": [
+   80
+  ],
+  "message": 3,
+  "size": 12,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "行っくよー!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m83c75d20_60",
+  "source": "msg/msg_battlechara_01000022_00.mwm",
+  "offset": 164,
+  "ptr": [
+   96
+  ],
+  "message": 4,
+  "size": 12,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "行っくよー!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m83c75d20_70",
+  "source": "msg/msg_battlechara_01000022_00.mwm",
+  "offset": 176,
+  "ptr": [
+   112
+  ],
+  "message": 5,
+  "size": 12,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "行っくよー!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m69e17f24_20",
+  "source": "msg/msg_battlemenu_00.mwm",
+  "offset": 164,
+  "ptr": [
+   32
+  ],
+  "message": 0,
+  "size": 8,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "たたかう",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m69e17f24_30",
+  "source": "msg/msg_battlemenu_00.mwm",
+  "offset": 172,
+  "ptr": [
+   48
+  ],
+  "message": 1,
+  "size": 6,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "にげる",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m69e17f24_40",
+  "source": "msg/msg_battlemenu_00.mwm",
+  "offset": 178,
+  "ptr": [
+   64
+  ],
+  "message": 2,
+  "size": 6,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "合体技",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m69e17f24_50",
+  "source": "msg/msg_battlemenu_00.mwm",
+  "offset": 184,
+  "ptr": [
+   80
+  ],
+  "message": 3,
+  "size": 8,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "スキル技",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m69e17f24_60",
+  "source": "msg/msg_battlemenu_00.mwm",
+  "offset": 192,
+  "ptr": [
+   96
+  ],
+  "message": 4,
+  "size": 6,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "固有技",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m69e17f24_70",
+  "source": "msg/msg_battlemenu_00.mwm",
+  "offset": 198,
+  "ptr": [
+   112
+  ],
+  "message": 5,
+  "size": 8,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "集中攻撃",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m69e17f24_80",
+  "source": "msg/msg_battlemenu_00.mwm",
+  "offset": 206,
+  "ptr": [
+   128
+  ],
+  "message": 6,
+  "size": 8,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "アイテム",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m69e17f24_90",
+  "source": "msg/msg_battlemenu_00.mwm",
+  "offset": 214,
+  "ptr": [
+   144
+  ],
+  "message": 7,
+  "size": 4,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "防御",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m69e17f24_a0",
+  "source": "msg/msg_battlemenu_00.mwm",
+  "offset": 218,
+  "ptr": [
+   160
+  ],
+  "message": 8,
+  "size": 6,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ためる",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mf8c3e138_20",
+  "source": "msg/msg_battleresult_00.mwm",
+  "offset": 324,
+  "ptr": [
+   32
+  ],
+  "message": 0,
+  "size": 30,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "[STR ITEM_NAME]",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mf8c3e138_30",
+  "source": "msg/msg_battleresult_00.mwm",
+  "offset": 354,
+  "ptr": [
+   48
+  ],
+  "message": 1,
+  "size": 34,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "[STR CHARACTER]は、",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mf8c3e138_40",
+  "source": "msg/msg_battleresult_00.mwm",
+  "offset": 388,
+  "ptr": [
+   64
+  ],
+  "message": 2,
+  "size": 48,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "「[STR SKILL_NAME]」を習得した!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mf8c3e138_50",
+  "source": "msg/msg_battleresult_00.mwm",
+  "offset": 436,
+  "ptr": [
+   80
+  ],
+  "message": 3,
+  "size": 74,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "「[STR SKILL_NAME]」がLv[NUM LEVEL]になった!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mf8c3e138_60",
+  "source": "msg/msg_battleresult_00.mwm",
+  "offset": 510,
+  "ptr": [
+   96
+  ],
+  "message": 4,
+  "size": 118,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "HP:[NUM HP_BEFORE]→[COL SYS_GRE][NUM HP_AFTER][COL SYS_DEF]",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mf8c3e138_70",
+  "source": "msg/msg_battleresult_00.mwm",
+  "offset": 628,
+  "ptr": [
+   112
+  ],
+  "message": 5,
+  "size": 66,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "HP:[NUM HP_BEFORE]→[NUM HP_AFTER]",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mf8c3e138_80",
+  "source": "msg/msg_battleresult_00.mwm",
+  "offset": 694,
+  "ptr": [
+   128
+  ],
+  "message": 6,
+  "size": 120,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "力:[NUM STR_BEFORE]→[COL SYS_GRE][NUM STR_AFTER][COL SYS_DEF]",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mf8c3e138_90",
+  "source": "msg/msg_battleresult_00.mwm",
+  "offset": 814,
+  "ptr": [
+   144
+  ],
+  "message": 7,
+  "size": 68,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "力:[NUM STR_BEFORE]→[NUM STR_AFTER]",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mf8c3e138_a0",
+  "source": "msg/msg_battleresult_00.mwm",
+  "offset": 882,
+  "ptr": [
+   160
+  ],
+  "message": 8,
+  "size": 128,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "可愛さ:[NUM CUTE_BEFORE]→[COL SYS_GRE][NUM CUTE_AFTER][COL SYS_DEF]",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mf8c3e138_b0",
+  "source": "msg/msg_battleresult_00.mwm",
+  "offset": 1010,
+  "ptr": [
+   176
+  ],
+  "message": 9,
+  "size": 76,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "可愛さ:[NUM CUTE_BEFORE]→[NUM CUTE_AFTER]",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mf8c3e138_c0",
+  "source": "msg/msg_battleresult_00.mwm",
+  "offset": 1086,
+  "ptr": [
+   192
+  ],
+  "message": 10,
+  "size": 124,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "頑丈さ:[NUM VIT_BEFORE]→[COL SYS_GRE][NUM VIT_AFTER][COL SYS_DEF]",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mf8c3e138_d0",
+  "source": "msg/msg_battleresult_00.mwm",
+  "offset": 1210,
+  "ptr": [
+   208
+  ],
+  "message": 11,
+  "size": 72,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "頑丈さ:[NUM VIT_BEFORE]→[NUM VIT_AFTER]",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mf8c3e138_e0",
+  "source": "msg/msg_battleresult_00.mwm",
+  "offset": 1282,
+  "ptr": [
+   224
+  ],
+  "message": 12,
+  "size": 124,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "素早さ:[NUM AGI_BEFORE]→[COL SYS_GRE][NUM AGI_AFTER][COL SYS_DEF]",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mf8c3e138_f0",
+  "source": "msg/msg_battleresult_00.mwm",
+  "offset": 1406,
+  "ptr": [
+   240
+  ],
+  "message": 13,
+  "size": 72,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "素早さ:[NUM AGI_BEFORE]→[NUM AGI_AFTER]",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mf8c3e138_100",
+  "source": "msg/msg_battleresult_00.mwm",
+  "offset": 1478,
+  "ptr": [
+   256
+  ],
+  "message": 14,
+  "size": 124,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "心:[NUM MIND_BEFORE]→[COL SYS_GRE][NUM MIND_AFTER][COL SYS_DEF]",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mf8c3e138_110",
+  "source": "msg/msg_battleresult_00.mwm",
+  "offset": 1602,
+  "ptr": [
+   272
+  ],
+  "message": 15,
+  "size": 72,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "心:[NUM MIND_BEFORE]→[NUM MIND_AFTER]",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mf8c3e138_120",
+  "source": "msg/msg_battleresult_00.mwm",
+  "offset": 1674,
+  "ptr": [
+   288
+  ],
+  "message": 16,
+  "size": 124,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "運:[NUM LUCK_BEFORE]→[COL SYS_GRE][NUM LUCK_AFTER][COL SYS_DEF]",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mf8c3e138_130",
+  "source": "msg/msg_battleresult_00.mwm",
+  "offset": 1798,
+  "ptr": [
+   304
+  ],
+  "message": 17,
+  "size": 72,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "運:[NUM LUCK_BEFORE]→[NUM LUCK_AFTER]",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mf8c3e138_140",
+  "source": "msg/msg_battleresult_00.mwm",
+  "offset": 1870,
+  "ptr": [
+   320
+  ],
+  "message": 18,
+  "size": 70,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "[STR CHARACTER]は、Lv[NUM LEVEL]になった!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m8ac98c6c_20",
+  "source": "msg/msg_battlesystem_00.mwm",
+  "offset": 148,
+  "ptr": [
+   32
+  ],
+  "message": 0,
+  "size": 12,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "逃げ出した!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m8ac98c6c_30",
+  "source": "msg/msg_battlesystem_00.mwm",
+  "offset": 160,
+  "ptr": [
+   48
+  ],
+  "message": 1,
+  "size": 20,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "逃げるのに失敗した!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m8ac98c6c_40",
+  "source": "msg/msg_battlesystem_00.mwm",
+  "offset": 180,
+  "ptr": [
+   64
+  ],
+  "message": 2,
+  "size": 48,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "[STR CHARA_NAME]は防御している!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m8ac98c6c_50",
+  "source": "msg/msg_battlesystem_00.mwm",
+  "offset": 228,
+  "ptr": [
+   80
+  ],
+  "message": 3,
+  "size": 54,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "[STR CHARA_NAME]は精神力をためている!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m8ac98c6c_60",
+  "source": "msg/msg_battlesystem_00.mwm",
+  "offset": 282,
+  "ptr": [
+   96
+  ],
+  "message": 4,
+  "size": 42,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "[STR ITEM_NAME_0]を獲得!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m8ac98c6c_70",
+  "source": "msg/msg_battlesystem_00.mwm",
+  "offset": 324,
+  "ptr": [
+   112
+  ],
+  "message": 5,
+  "size": 36,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "[STR ITEM_NAME_1]、",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m8ac98c6c_80",
+  "source": "msg/msg_battlesystem_00.mwm",
+  "offset": 360,
+  "ptr": [
+   128
+  ],
+  "message": 6,
+  "size": 36,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "[STR ITEM_NAME_2]、",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m8ac98c6c_90",
+  "source": "msg/msg_battlesystem_00.mwm",
+  "offset": 396,
+  "ptr": [
+   144
+  ],
+  "message": 7,
+  "size": 46,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "[STR CHARA_NAME]は逃げ出した!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ma1649280_20",
+  "source": "msg/msg_chapter_00.mwm",
+  "offset": 196,
+  "ptr": [
+   32
+  ],
+  "message": 0,
+  "size": 36,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "第[NUM chapter_no]章",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ma1649280_30",
+  "source": "msg/msg_chapter_00.mwm",
+  "offset": 232,
+  "ptr": [
+   48
+  ],
+  "message": 1,
+  "size": 16,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "第一章のタイトル",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ma1649280_40",
+  "source": "msg/msg_chapter_00.mwm",
+  "offset": 248,
+  "ptr": [
+   64
+  ],
+  "message": 2,
+  "size": 16,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "第二章のタイトル",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ma1649280_50",
+  "source": "msg/msg_chapter_00.mwm",
+  "offset": 264,
+  "ptr": [
+   80
+  ],
+  "message": 3,
+  "size": 16,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "第三章のタイトル",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ma1649280_60",
+  "source": "msg/msg_chapter_00.mwm",
+  "offset": 280,
+  "ptr": [
+   96
+  ],
+  "message": 4,
+  "size": 16,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "第四章のタイトル",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ma1649280_70",
+  "source": "msg/msg_chapter_00.mwm",
+  "offset": 296,
+  "ptr": [
+   112
+  ],
+  "message": 5,
+  "size": 16,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "第五章のタイトル",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ma1649280_80",
+  "source": "msg/msg_chapter_00.mwm",
+  "offset": 312,
+  "ptr": [
+   128
+  ],
+  "message": 6,
+  "size": 16,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "第六章のタイトル",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ma1649280_90",
+  "source": "msg/msg_chapter_00.mwm",
+  "offset": 328,
+  "ptr": [
+   144
+  ],
+  "message": 7,
+  "size": 16,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "第七章のタイトル",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ma1649280_a0",
+  "source": "msg/msg_chapter_00.mwm",
+  "offset": 344,
+  "ptr": [
+   160
+  ],
+  "message": 8,
+  "size": 16,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "第八章のタイトル",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ma1649280_b0",
+  "source": "msg/msg_chapter_00.mwm",
+  "offset": 360,
+  "ptr": [
+   176
+  ],
+  "message": 9,
+  "size": 16,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "第九章のタイトル",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ma1649280_c0",
+  "source": "msg/msg_chapter_00.mwm",
+  "offset": 376,
+  "ptr": [
+   192
+  ],
+  "message": 10,
+  "size": 16,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "第十章のタイトル",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ma0ef48e5_20",
+  "source": "msg/msg_face_00.mwm",
+  "offset": 804,
+  "ptr": [
+   32
+  ],
+  "message": 0,
+  "size": 16,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "B★RSフェイス",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ma0ef48e5_30",
+  "source": "msg/msg_face_00.mwm",
+  "offset": 820,
+  "ptr": [
+   48
+  ],
+  "message": 1,
+  "size": 16,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "セイバーフェイス",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ma0ef48e5_40",
+  "source": "msg/msg_face_00.mwm",
+  "offset": 836,
+  "ptr": [
+   64
+  ],
+  "message": 2,
+  "size": 22,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "デッドマスターフェイス",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ma0ef48e5_50",
+  "source": "msg/msg_face_00.mwm",
+  "offset": 858,
+  "ptr": [
+   80
+  ],
+  "message": 3,
+  "size": 14,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "なのはフェイス",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ma0ef48e5_60",
+  "source": "msg/msg_face_00.mwm",
+  "offset": 872,
+  "ptr": [
+   96
+  ],
+  "message": 4,
+  "size": 16,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "フェイトフェイス",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ma0ef48e5_70",
+  "source": "msg/msg_face_00.mwm",
+  "offset": 888,
+  "ptr": [
+   112
+  ],
+  "message": 5,
+  "size": 16,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ライダーフェイス",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ma0ef48e5_80",
+  "source": "msg/msg_face_00.mwm",
+  "offset": 904,
+  "ptr": [
+   128
+  ],
+  "message": 6,
+  "size": 14,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ルイズフェイス",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ma0ef48e5_90",
+  "source": "msg/msg_face_00.mwm",
+  "offset": 918,
+  "ptr": [
+   144
+  ],
+  "message": 7,
+  "size": 14,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "BGSフェイス",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ma0ef48e5_a0",
+  "source": "msg/msg_face_00.mwm",
+  "offset": 932,
+  "ptr": [
+   160
+  ],
+  "message": 8,
+  "size": 10,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "凛フェイス",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ma0ef48e5_b0",
+  "source": "msg/msg_face_00.mwm",
+  "offset": 942,
+  "ptr": [
+   176
+  ],
+  "message": 9,
+  "size": 14,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "シャナフェイス",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ma0ef48e5_c0",
+  "source": "msg/msg_face_00.mwm",
+  "offset": 956,
+  "ptr": [
+   192
+  ],
+  "message": 10,
+  "size": 12,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "NPC-01",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ma0ef48e5_d0",
+  "source": "msg/msg_face_00.mwm",
+  "offset": 968,
+  "ptr": [
+   208
+  ],
+  "message": 11,
+  "size": 10,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ザコ-01",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ma0ef48e5_e0",
+  "source": "msg/msg_face_00.mwm",
+  "offset": 978,
+  "ptr": [
+   224
+  ],
+  "message": 12,
+  "size": 10,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ザコ-02",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ma0ef48e5_f0",
+  "source": "msg/msg_face_00.mwm",
+  "offset": 988,
+  "ptr": [
+   240
+  ],
+  "message": 13,
+  "size": 10,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ザコ-03",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ma0ef48e5_100",
+  "source": "msg/msg_face_00.mwm",
+  "offset": 998,
+  "ptr": [
+   256
+  ],
+  "message": 14,
+  "size": 14,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ぐま子フェイス",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ma0ef48e5_110",
+  "source": "msg/msg_face_00.mwm",
+  "offset": 1012,
+  "ptr": [
+   272
+  ],
+  "message": 15,
+  "size": 14,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ハルヒフェイス",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ma0ef48e5_120",
+  "source": "msg/msg_face_00.mwm",
+  "offset": 1026,
+  "ptr": [
+   288
+  ],
+  "message": 16,
+  "size": 12,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "有希フェイス",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ma0ef48e5_130",
+  "source": "msg/msg_face_00.mwm",
+  "offset": 1038,
+  "ptr": [
+   304
+  ],
+  "message": 17,
+  "size": 14,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "みくるフェイス",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ma0ef48e5_140",
+  "source": "msg/msg_face_00.mwm",
+  "offset": 1052,
+  "ptr": [
+   320
+  ],
+  "message": 18,
+  "size": 14,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "アルフフェイス",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ma0ef48e5_150",
+  "source": "msg/msg_face_00.mwm",
+  "offset": 1066,
+  "ptr": [
+   336
+  ],
+  "message": 19,
+  "size": 14,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ガイコツ(白)",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ma0ef48e5_160",
+  "source": "msg/msg_face_00.mwm",
+  "offset": 1080,
+  "ptr": [
+   352
+  ],
+  "message": 20,
+  "size": 14,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ガイコツ(黒)",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ma0ef48e5_170",
+  "source": "msg/msg_face_00.mwm",
+  "offset": 1094,
+  "ptr": [
+   368
+  ],
+  "message": 21,
+  "size": 14,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ガイコツ(赤)",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ma0ef48e5_180",
+  "source": "msg/msg_face_00.mwm",
+  "offset": 1108,
+  "ptr": [
+   384
+  ],
+  "message": 22,
+  "size": 14,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "さくらフェイス",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ma0ef48e5_190",
+  "source": "msg/msg_face_00.mwm",
+  "offset": 1122,
+  "ptr": [
+   400
+  ],
+  "message": 23,
+  "size": 14,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "イリヤフェイス",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ma0ef48e5_1a0",
+  "source": "msg/msg_face_00.mwm",
+  "offset": 1136,
+  "ptr": [
+   416
+  ],
+  "message": 24,
+  "size": 12,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "霊夢フェイス",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ma0ef48e5_1b0",
+  "source": "msg/msg_face_00.mwm",
+  "offset": 1148,
+  "ptr": [
+   432
+  ],
+  "message": 25,
+  "size": 14,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "魔理沙フェイス",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ma0ef48e5_1c0",
+  "source": "msg/msg_face_00.mwm",
+  "offset": 1162,
+  "ptr": [
+   448
+  ],
+  "message": 26,
+  "size": 14,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "紅莉栖フェイス",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ma0ef48e5_1d0",
+  "source": "msg/msg_face_00.mwm",
+  "offset": 1176,
+  "ptr": [
+   464
+  ],
+  "message": 27,
+  "size": 14,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "まゆりフェイス",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ma0ef48e5_1e0",
+  "source": "msg/msg_face_00.mwm",
+  "offset": 1190,
+  "ptr": [
+   480
+  ],
+  "message": 28,
+  "size": 14,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "まどかフェイス",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ma0ef48e5_1f0",
+  "source": "msg/msg_face_00.mwm",
+  "offset": 1204,
+  "ptr": [
+   496
+  ],
+  "message": 29,
+  "size": 16,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "レミリアフェイス",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ma0ef48e5_200",
+  "source": "msg/msg_face_00.mwm",
+  "offset": 1220,
+  "ptr": [
+   512
+  ],
+  "message": 30,
+  "size": 8,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "マネキン",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ma0ef48e5_210",
+  "source": "msg/msg_face_00.mwm",
+  "offset": 1228,
+  "ptr": [
+   528
+  ],
+  "message": 31,
+  "size": 18,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "うさぎ型モンスター",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ma0ef48e5_220",
+  "source": "msg/msg_face_00.mwm",
+  "offset": 1246,
+  "ptr": [
+   544
+  ],
+  "message": 32,
+  "size": 18,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "おばけ型モンスター",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ma0ef48e5_230",
+  "source": "msg/msg_face_00.mwm",
+  "offset": 1264,
+  "ptr": [
+   560
+  ],
+  "message": 33,
+  "size": 20,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ミルヒオーレフェイス",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ma0ef48e5_240",
+  "source": "msg/msg_face_00.mwm",
+  "offset": 1284,
+  "ptr": [
+   576
+  ],
+  "message": 34,
+  "size": 20,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "うさぎ型モンスター黒",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ma0ef48e5_250",
+  "source": "msg/msg_face_00.mwm",
+  "offset": 1304,
+  "ptr": [
+   592
+  ],
+  "message": 35,
+  "size": 20,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "うさぎ型モンスター白",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ma0ef48e5_260",
+  "source": "msg/msg_face_00.mwm",
+  "offset": 1324,
+  "ptr": [
+   608
+  ],
+  "message": 36,
+  "size": 20,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "おばけ型モンスター紫",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ma0ef48e5_270",
+  "source": "msg/msg_face_00.mwm",
+  "offset": 1344,
+  "ptr": [
+   624
+  ],
+  "message": 37,
+  "size": 20,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "おばけ型モンスター白",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ma0ef48e5_280",
+  "source": "msg/msg_face_00.mwm",
+  "offset": 1364,
+  "ptr": [
+   640
+  ],
+  "message": 38,
+  "size": 2,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "藁",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ma0ef48e5_290",
+  "source": "msg/msg_face_00.mwm",
+  "offset": 1366,
+  "ptr": [
+   656
+  ],
+  "message": 39,
+  "size": 6,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "藁　緑",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ma0ef48e5_2a0",
+  "source": "msg/msg_face_00.mwm",
+  "offset": 1372,
+  "ptr": [
+   672
+  ],
+  "message": 40,
+  "size": 6,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "藁　赤",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ma0ef48e5_2b0",
+  "source": "msg/msg_face_00.mwm",
+  "offset": 1378,
+  "ptr": [
+   688
+  ],
+  "message": 41,
+  "size": 16,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "一つ目モンスター",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ma0ef48e5_2c0",
+  "source": "msg/msg_face_00.mwm",
+  "offset": 1394,
+  "ptr": [
+   704
+  ],
+  "message": 42,
+  "size": 20,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "一つ目モンスター　青",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ma0ef48e5_2d0",
+  "source": "msg/msg_face_00.mwm",
+  "offset": 1414,
+  "ptr": [
+   720
+  ],
+  "message": 43,
+  "size": 20,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "一つ目モンスター　金",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ma0ef48e5_2e0",
+  "source": "msg/msg_face_00.mwm",
+  "offset": 1434,
+  "ptr": [
+   736
+  ],
+  "message": 44,
+  "size": 14,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "エニャフェイス",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ma0ef48e5_2f0",
+  "source": "msg/msg_face_00.mwm",
+  "offset": 1448,
+  "ptr": [
+   752
+  ],
+  "message": 45,
+  "size": 14,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "クマコフェイス",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ma0ef48e5_300",
+  "source": "msg/msg_face_00.mwm",
+  "offset": 1462,
+  "ptr": [
+   768
+  ],
+  "message": 46,
+  "size": 14,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ピエロフェイス",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ma0ef48e5_310",
+  "source": "msg/msg_face_00.mwm",
+  "offset": 1476,
+  "ptr": [
+   784
+  ],
+  "message": 47,
+  "size": 16,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ラスボス第1形態",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ma0ef48e5_320",
+  "source": "msg/msg_face_00.mwm",
+  "offset": 1492,
+  "ptr": [
+   800
+  ],
+  "message": 48,
+  "size": 16,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ラスボス第2形態",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mb561e48c_20",
+  "source": "msg/msg_immenu_00.mwm",
+  "offset": 244,
+  "ptr": [
+   32
+  ],
+  "message": 0,
+  "size": 18,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "コミュニケーション",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mb561e48c_30",
+  "source": "msg/msg_immenu_00.mwm",
+  "offset": 262,
+  "ptr": [
+   48
+  ],
+  "message": 1,
+  "size": 6,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ダンス",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mb561e48c_40",
+  "source": "msg/msg_immenu_00.mwm",
+  "offset": 268,
+  "ptr": [
+   64
+  ],
+  "message": 2,
+  "size": 18,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ねんどろの館に入る",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mb561e48c_50",
+  "source": "msg/msg_immenu_00.mwm",
+  "offset": 286,
+  "ptr": [
+   80
+  ],
+  "message": 3,
+  "size": 8,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "出かける",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mb561e48c_60",
+  "source": "msg/msg_immenu_00.mwm",
+  "offset": 294,
+  "ptr": [
+   96
+  ],
+  "message": 4,
+  "size": 6,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "買い物",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mb561e48c_70",
+  "source": "msg/msg_immenu_00.mwm",
+  "offset": 300,
+  "ptr": [
+   112
+  ],
+  "message": 5,
+  "size": 10,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "?????",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mb561e48c_80",
+  "source": "msg/msg_immenu_00.mwm",
+  "offset": 310,
+  "ptr": [
+   128
+  ],
+  "message": 6,
+  "size": 12,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "!!注意!!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mb561e48c_90",
+  "source": "msg/msg_immenu_00.mwm",
+  "offset": 322,
+  "ptr": [
+   144
+  ],
+  "message": 7,
+  "size": 38,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ミッション参加条件を満たしていません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mb561e48c_a0",
+  "source": "msg/msg_immenu_00.mwm",
+  "offset": 360,
+  "ptr": [
+   160
+  ],
+  "message": 8,
+  "size": 12,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "【参加必須】",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mb561e48c_b0",
+  "source": "msg/msg_immenu_00.mwm",
+  "offset": 372,
+  "ptr": [
+   176
+  ],
+  "message": 9,
+  "size": 12,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "【参加禁止】",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mb561e48c_c0",
+  "source": "msg/msg_immenu_00.mwm",
+  "offset": 384,
+  "ptr": [
+   192
+  ],
+  "message": 10,
+  "size": 46,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "【参加人数】　[NUM ninzu1]人　固定",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mb561e48c_d0",
+  "source": "msg/msg_immenu_00.mwm",
+  "offset": 430,
+  "ptr": [
+   208
+  ],
+  "message": 11,
+  "size": 46,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "【参加人数】　[NUM ninzu2]人　以内",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mb561e48c_e0",
+  "source": "msg/msg_immenu_00.mwm",
+  "offset": 476,
+  "ptr": [
+   224
+  ],
+  "message": 12,
+  "size": 46,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "【参加人数】　[NUM ninzu3]人　以上",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mb561e48c_f0",
+  "source": "msg/msg_immenu_00.mwm",
+  "offset": 522,
+  "ptr": [
+   240
+  ],
+  "message": 13,
+  "size": 102,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "[STR chara1]\n[STR chara2]\n[STR chara3]\n[STR chara4]",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_20",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 2388,
+  "ptr": [
+   32
+  ],
+  "message": 0,
+  "size": 22,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ねんどろ学園・1階廊下",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_30",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 2410,
+  "ptr": [
+   48
+  ],
+  "message": 1,
+  "size": 20,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ねんどろ学園・職員室",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_40",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 2430,
+  "ptr": [
+   64
+  ],
+  "message": 2,
+  "size": 20,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ねんどろ学園・保健室",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_50",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 2450,
+  "ptr": [
+   80
+  ],
+  "message": 3,
+  "size": 22,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ねんどろ学園・用務員室",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_60",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 2472,
+  "ptr": [
+   96
+  ],
+  "message": 4,
+  "size": 22,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ねんどろ学園・2階廊下",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_70",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 2494,
+  "ptr": [
+   112
+  ],
+  "message": 5,
+  "size": 24,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ねんどろ学園・2階教室A",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_80",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 2518,
+  "ptr": [
+   128
+  ],
+  "message": 6,
+  "size": 24,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ねんどろ学園・2階教室B",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_90",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 2542,
+  "ptr": [
+   144
+  ],
+  "message": 7,
+  "size": 24,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ねんどろ学園・2階教室C",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_a0",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 2566,
+  "ptr": [
+   160
+  ],
+  "message": 8,
+  "size": 24,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ねんどろ学園・2階教室D",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_b0",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 2590,
+  "ptr": [
+   176
+  ],
+  "message": 9,
+  "size": 22,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ねんどろ学園・3階廊下",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_c0",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 2612,
+  "ptr": [
+   192
+  ],
+  "message": 10,
+  "size": 24,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ねんどろ学園・3階教室A",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_d0",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 2636,
+  "ptr": [
+   208
+  ],
+  "message": 11,
+  "size": 24,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ねんどろ学園・3階教室B",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_e0",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 2660,
+  "ptr": [
+   224
+  ],
+  "message": 12,
+  "size": 24,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ねんどろ学園・3階教室C",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_f0",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 2684,
+  "ptr": [
+   240
+  ],
+  "message": 13,
+  "size": 20,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ねんどろ学園・会議室",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_100",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 2704,
+  "ptr": [
+   256
+  ],
+  "message": 14,
+  "size": 18,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ねんどろ学園・屋上",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_110",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 2722,
+  "ptr": [
+   272
+  ],
+  "message": 15,
+  "size": 16,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "りあるの森・入口",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_120",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 2738,
+  "ptr": [
+   288
+  ],
+  "message": 16,
+  "size": 22,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "りあるの森・1番エリア",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_130",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 2760,
+  "ptr": [
+   304
+  ],
+  "message": 17,
+  "size": 22,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "りあるの森・4番エリア",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_140",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 2782,
+  "ptr": [
+   320
+  ],
+  "message": 18,
+  "size": 22,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "りあるの森・5番エリア",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_150",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 2804,
+  "ptr": [
+   336
+  ],
+  "message": 19,
+  "size": 22,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "りあるの森・7番エリア",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_160",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 2826,
+  "ptr": [
+   352
+  ],
+  "message": 20,
+  "size": 22,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "りあるの森・2番エリア",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_170",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 2848,
+  "ptr": [
+   368
+  ],
+  "message": 21,
+  "size": 22,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "りあるの森・3番エリア",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_180",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 2870,
+  "ptr": [
+   384
+  ],
+  "message": 22,
+  "size": 22,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "りあるの森・6番エリア",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_190",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 2892,
+  "ptr": [
+   400
+  ],
+  "message": 23,
+  "size": 22,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "りあるの森・8番エリア",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_1a0",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 2914,
+  "ptr": [
+   416
+  ],
+  "message": 24,
+  "size": 22,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "りあるの森・9番エリア",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_1b0",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 2936,
+  "ptr": [
+   432
+  ],
+  "message": 25,
+  "size": 24,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "りあるの森・10番エリア",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_1c0",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 2960,
+  "ptr": [
+   448
+  ],
+  "message": 26,
+  "size": 22,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "りあるの森・大樹の広場",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_1d0",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 2982,
+  "ptr": [
+   464
+  ],
+  "message": 27,
+  "size": 18,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ねんどろ洞窟・入口",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_1e0",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 3000,
+  "ptr": [
+   480
+  ],
+  "message": 28,
+  "size": 24,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ねんどろ洞窟・地下1階C",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_1f0",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 3024,
+  "ptr": [
+   496
+  ],
+  "message": 29,
+  "size": 24,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ねんどろ洞窟・地下1階A",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_200",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 3048,
+  "ptr": [
+   512
+  ],
+  "message": 30,
+  "size": 24,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ねんどろ洞窟・地下1階B",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_210",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 3072,
+  "ptr": [
+   528
+  ],
+  "message": 31,
+  "size": 24,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ねんどろ洞窟・地下2階A",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_220",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 3096,
+  "ptr": [
+   544
+  ],
+  "message": 32,
+  "size": 24,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ねんどろ洞窟・地下2階B",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_230",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 3120,
+  "ptr": [
+   560
+  ],
+  "message": 33,
+  "size": 24,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ねんどろ洞窟・地下2階C",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_240",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 3144,
+  "ptr": [
+   576
+  ],
+  "message": 34,
+  "size": 24,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ねんどろ洞窟・地下2階D",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_250",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 3168,
+  "ptr": [
+   592
+  ],
+  "message": 35,
+  "size": 24,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ねんどろ洞窟・地下3階A",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_260",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 3192,
+  "ptr": [
+   608
+  ],
+  "message": 36,
+  "size": 24,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ねんどろ洞窟・地下3階B",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_270",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 3216,
+  "ptr": [
+   624
+  ],
+  "message": 37,
+  "size": 24,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ねんどろ洞窟・地下3階C",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_280",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 3240,
+  "ptr": [
+   640
+  ],
+  "message": 38,
+  "size": 24,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ねんどろ洞窟・地下3階D",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_290",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 3264,
+  "ptr": [
+   656
+  ],
+  "message": 39,
+  "size": 22,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ねんどろ洞窟・地下4階",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_2a0",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 3286,
+  "ptr": [
+   672
+  ],
+  "message": 40,
+  "size": 24,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ねんどろの森・4番エリア",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_2b0",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 3310,
+  "ptr": [
+   688
+  ],
+  "message": 41,
+  "size": 24,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ねんどろの森・6番エリア",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_2c0",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 3334,
+  "ptr": [
+   704
+  ],
+  "message": 42,
+  "size": 24,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ねんどろの森・9番エリア",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_2d0",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 3358,
+  "ptr": [
+   720
+  ],
+  "message": 43,
+  "size": 24,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ねんどろの森・8番エリア",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_2e0",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 3382,
+  "ptr": [
+   736
+  ],
+  "message": 44,
+  "size": 24,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ねんどろの森・2番エリア",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_2f0",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 3406,
+  "ptr": [
+   752
+  ],
+  "message": 45,
+  "size": 24,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ねんどろの森・5番エリア",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_300",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 3430,
+  "ptr": [
+   768
+  ],
+  "message": 46,
+  "size": 24,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ねんどろの森・7番エリア",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_310",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 3454,
+  "ptr": [
+   784
+  ],
+  "message": 47,
+  "size": 24,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ねんどろの森・3番エリア",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_320",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 3478,
+  "ptr": [
+   800
+  ],
+  "message": 48,
+  "size": 24,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ねんどろの森・1番エリア",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_330",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 3502,
+  "ptr": [
+   816
+  ],
+  "message": 49,
+  "size": 18,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ねんどろの森・入口",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_340",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 3520,
+  "ptr": [
+   832
+  ],
+  "message": 50,
+  "size": 26,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ねんどろの森・10番エリア",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_350",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 3546,
+  "ptr": [
+   848
+  ],
+  "message": 51,
+  "size": 24,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ねんどろの森・聖樹の広場",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_360",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 3570,
+  "ptr": [
+   864
+  ],
+  "message": 52,
+  "size": 26,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ねんどろの館・エントランス",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_370",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 3596,
+  "ptr": [
+   880
+  ],
+  "message": 53,
+  "size": 22,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ねんどろの館・2階廊下",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_380",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 3618,
+  "ptr": [
+   896
+  ],
+  "message": 54,
+  "size": 22,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ねんどろの館・3階廊下",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_390",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 3640,
+  "ptr": [
+   912
+  ],
+  "message": 55,
+  "size": 22,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ねんどろの館・1階和室",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_3a0",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 3662,
+  "ptr": [
+   928
+  ],
+  "message": 56,
+  "size": 22,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ねんどろの館・2階和室",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_3b0",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 3684,
+  "ptr": [
+   944
+  ],
+  "message": 57,
+  "size": 22,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ねんどろの館・3階和室",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_3c0",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 3706,
+  "ptr": [
+   960
+  ],
+  "message": 58,
+  "size": 22,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ねんどろの館・衣装部屋",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_3d0",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 3728,
+  "ptr": [
+   976
+  ],
+  "message": 59,
+  "size": 22,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ねんどろの館・1階洋室",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_3e0",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 3750,
+  "ptr": [
+   992
+  ],
+  "message": 60,
+  "size": 22,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ねんどろの館・2階洋室",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_3f0",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 3772,
+  "ptr": [
+   1008
+  ],
+  "message": 61,
+  "size": 22,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ねんどろの館・3階洋室",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_400",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 3794,
+  "ptr": [
+   1024
+  ],
+  "message": 62,
+  "size": 24,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ねんどろ神殿・笑顔の祭壇",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_410",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 3818,
+  "ptr": [
+   1040
+  ],
+  "message": 63,
+  "size": 22,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ねんどろ神殿・3号通路",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_420",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 3840,
+  "ptr": [
+   1056
+  ],
+  "message": 64,
+  "size": 22,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ねんどろ神殿・2号通路",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_430",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 3862,
+  "ptr": [
+   1072
+  ],
+  "message": 65,
+  "size": 22,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ねんどろ神殿・1号通路",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_440",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 3884,
+  "ptr": [
+   1088
+  ],
+  "message": 66,
+  "size": 28,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ねんどろ神殿・忘れられた祭壇",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_450",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 3912,
+  "ptr": [
+   1104
+  ],
+  "message": 67,
+  "size": 22,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ねんどろ神殿・4号通路",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_460",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 3934,
+  "ptr": [
+   1120
+  ],
+  "message": 68,
+  "size": 22,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ねんどろ神殿・6号通路",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_470",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 3956,
+  "ptr": [
+   1136
+  ],
+  "message": 69,
+  "size": 22,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ねんどろ神殿・5号通路",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_480",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 3978,
+  "ptr": [
+   1152
+  ],
+  "message": 70,
+  "size": 20,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ねんどろ神殿・西の間",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_490",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 3998,
+  "ptr": [
+   1168
+  ],
+  "message": 71,
+  "size": 22,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ねんどろ神殿・7号通路",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_4a0",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 4020,
+  "ptr": [
+   1184
+  ],
+  "message": 72,
+  "size": 20,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ねんどろ神殿・東の間",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_4b0",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 4040,
+  "ptr": [
+   1200
+  ],
+  "message": 73,
+  "size": 24,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ねんどろ神殿・ラセンの間",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_4c0",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 4064,
+  "ptr": [
+   1216
+  ],
+  "message": 74,
+  "size": 24,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ねんど広場背景エリア00",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_4d0",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 4088,
+  "ptr": [
+   1232
+  ],
+  "message": 75,
+  "size": 24,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ねんど広場背景エリア01",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_4e0",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 4112,
+  "ptr": [
+   1248
+  ],
+  "message": 76,
+  "size": 24,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ねんど到着背景エリア00",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_4f0",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 4136,
+  "ptr": [
+   1264
+  ],
+  "message": 77,
+  "size": 28,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ネガクライ城・第1層北西通路",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_500",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 4164,
+  "ptr": [
+   1280
+  ],
+  "message": 78,
+  "size": 28,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ネガクライ城・第1層中央広間",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_510",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 4192,
+  "ptr": [
+   1296
+  ],
+  "message": 79,
+  "size": 28,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ネガクライ城・第1層北東通路",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_520",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 4220,
+  "ptr": [
+   1312
+  ],
+  "message": 80,
+  "size": 28,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ネガクライ城・第1層南西通路",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_530",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 4248,
+  "ptr": [
+   1328
+  ],
+  "message": 81,
+  "size": 26,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ネガクライ城・エントランス",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_540",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 4274,
+  "ptr": [
+   1344
+  ],
+  "message": 82,
+  "size": 28,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ネガクライ城・第1層南東通路",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_550",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 4302,
+  "ptr": [
+   1360
+  ],
+  "message": 83,
+  "size": 28,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ネガクライ城・第2層北西通路",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_560",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 4330,
+  "ptr": [
+   1376
+  ],
+  "message": 84,
+  "size": 28,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ネガクライ城・第2層中央広間",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_570",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 4358,
+  "ptr": [
+   1392
+  ],
+  "message": 85,
+  "size": 28,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ネガクライ城・第2層北東通路",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_580",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 4386,
+  "ptr": [
+   1408
+  ],
+  "message": 86,
+  "size": 28,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ネガクライ城・第2層南西通路",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_590",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 4414,
+  "ptr": [
+   1424
+  ],
+  "message": 87,
+  "size": 28,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ネガクライ城・第2層玉座前室",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_5a0",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 4442,
+  "ptr": [
+   1440
+  ],
+  "message": 88,
+  "size": 28,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ネガクライ城・第2層南東通路",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_5b0",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 4470,
+  "ptr": [
+   1456
+  ],
+  "message": 89,
+  "size": 26,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ネガクライ城・失われた玉座",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_5c0",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 4496,
+  "ptr": [
+   1472
+  ],
+  "message": 90,
+  "size": 20,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ネガクライ迷宮・入口",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_5d0",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 4516,
+  "ptr": [
+   1488
+  ],
+  "message": 91,
+  "size": 26,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ネガクライ迷宮・中央通路A",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_5e0",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 4542,
+  "ptr": [
+   1504
+  ],
+  "message": 92,
+  "size": 24,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ネガクライ迷宮・合流地点",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_5f0",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 4566,
+  "ptr": [
+   1520
+  ],
+  "message": 93,
+  "size": 26,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ネガクライ迷宮・中央通路B",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_600",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 4592,
+  "ptr": [
+   1536
+  ],
+  "message": 94,
+  "size": 26,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ネガクライ迷宮・中央通路C",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_610",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 4618,
+  "ptr": [
+   1552
+  ],
+  "message": 95,
+  "size": 22,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ネガクライ迷宮・終着点",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_620",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 4640,
+  "ptr": [
+   1568
+  ],
+  "message": 96,
+  "size": 26,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ネガクライ迷宮・北西通路A",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_630",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 4666,
+  "ptr": [
+   1584
+  ],
+  "message": 97,
+  "size": 26,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ネガクライ迷宮・北西通路B",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_640",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 4692,
+  "ptr": [
+   1600
+  ],
+  "message": 98,
+  "size": 32,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ネガクライ迷宮・パワースポットC",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_650",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 4724,
+  "ptr": [
+   1616
+  ],
+  "message": 99,
+  "size": 26,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ネガクライ迷宮・北東通路A",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_660",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 4750,
+  "ptr": [
+   1632
+  ],
+  "message": 100,
+  "size": 26,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ネガクライ迷宮・北東通路B",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_670",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 4776,
+  "ptr": [
+   1648
+  ],
+  "message": 101,
+  "size": 32,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ネガクライ迷宮・パワースポットD",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_680",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 4808,
+  "ptr": [
+   1664
+  ],
+  "message": 102,
+  "size": 26,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ネガクライ迷宮・南西通路A",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_690",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 4834,
+  "ptr": [
+   1680
+  ],
+  "message": 103,
+  "size": 26,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ネガクライ迷宮・南西通路B",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_6a0",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 4860,
+  "ptr": [
+   1696
+  ],
+  "message": 104,
+  "size": 32,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ネガクライ迷宮・パワースポットA",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_6b0",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 4892,
+  "ptr": [
+   1712
+  ],
+  "message": 105,
+  "size": 26,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ネガクライ迷宮・南東通路A",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_6c0",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 4918,
+  "ptr": [
+   1728
+  ],
+  "message": 106,
+  "size": 26,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ネガクライ迷宮・南東通路B",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_6d0",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 4944,
+  "ptr": [
+   1744
+  ],
+  "message": 107,
+  "size": 32,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ネガクライ迷宮・パワースポットB",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_6e0",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 4976,
+  "ptr": [
+   1760
+  ],
+  "message": 108,
+  "size": 20,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ナゾの地下空洞・入口",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_6f0",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 4996,
+  "ptr": [
+   1776
+  ],
+  "message": 109,
+  "size": 26,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ナゾの地下空洞・地下10階",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_700",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 5022,
+  "ptr": [
+   1792
+  ],
+  "message": 110,
+  "size": 26,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ナゾの地下空洞・地下20階",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_710",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 5048,
+  "ptr": [
+   1808
+  ],
+  "message": 111,
+  "size": 26,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ナゾの地下空洞・地下30階",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_720",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 5074,
+  "ptr": [
+   1824
+  ],
+  "message": 112,
+  "size": 26,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ナゾの地下空洞・地下40階",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_730",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 5100,
+  "ptr": [
+   1840
+  ],
+  "message": 113,
+  "size": 26,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ナゾの地下空洞・地下50階",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_740",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 5126,
+  "ptr": [
+   1856
+  ],
+  "message": 114,
+  "size": 26,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ナゾの地下空洞・地下60階",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_750",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 5152,
+  "ptr": [
+   1872
+  ],
+  "message": 115,
+  "size": 26,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ナゾの地下空洞・地下70階",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_760",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 5178,
+  "ptr": [
+   1888
+  ],
+  "message": 116,
+  "size": 26,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ナゾの地下空洞・地下80階",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_770",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 5204,
+  "ptr": [
+   1904
+  ],
+  "message": 117,
+  "size": 26,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ナゾの地下空洞・地下90階",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_780",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 5230,
+  "ptr": [
+   1920
+  ],
+  "message": 118,
+  "size": 28,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ナゾの地下空洞・地下100階",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_790",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 5258,
+  "ptr": [
+   1936
+  ],
+  "message": 119,
+  "size": 34,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ランダムダンジョン背景エリア101",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_7a0",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 5292,
+  "ptr": [
+   1952
+  ],
+  "message": 120,
+  "size": 34,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ランダムダンジョン背景エリア102",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_7b0",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 5326,
+  "ptr": [
+   1968
+  ],
+  "message": 121,
+  "size": 34,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ランダムダンジョン背景エリア103",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_7c0",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 5360,
+  "ptr": [
+   1984
+  ],
+  "message": 122,
+  "size": 34,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ランダムダンジョン背景エリア104",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_7d0",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 5394,
+  "ptr": [
+   2000
+  ],
+  "message": 123,
+  "size": 34,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ランダムダンジョン背景エリア105",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_7e0",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 5428,
+  "ptr": [
+   2016
+  ],
+  "message": 124,
+  "size": 34,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ランダムダンジョン背景エリア106",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_7f0",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 5462,
+  "ptr": [
+   2032
+  ],
+  "message": 125,
+  "size": 34,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ランダムダンジョン背景エリア107",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_800",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 5496,
+  "ptr": [
+   2048
+  ],
+  "message": 126,
+  "size": 34,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ランダムダンジョン背景エリア108",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_810",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 5530,
+  "ptr": [
+   2064
+  ],
+  "message": 127,
+  "size": 34,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ランダムダンジョン背景エリア109",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_820",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 5564,
+  "ptr": [
+   2080
+  ],
+  "message": 128,
+  "size": 34,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ランダムダンジョン背景エリア110",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_830",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 5598,
+  "ptr": [
+   2096
+  ],
+  "message": 129,
+  "size": 34,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ランダムダンジョン背景エリア111",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_840",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 5632,
+  "ptr": [
+   2112
+  ],
+  "message": 130,
+  "size": 34,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ランダムダンジョン背景エリア112",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_850",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 5666,
+  "ptr": [
+   2128
+  ],
+  "message": 131,
+  "size": 34,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ランダムダンジョン背景エリア113",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_860",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 5700,
+  "ptr": [
+   2144
+  ],
+  "message": 132,
+  "size": 34,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ランダムダンジョン背景エリア114",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_870",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 5734,
+  "ptr": [
+   2160
+  ],
+  "message": 133,
+  "size": 34,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ランダムダンジョン背景エリア115",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_880",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 5768,
+  "ptr": [
+   2176
+  ],
+  "message": 134,
+  "size": 34,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ランダムダンジョン背景エリア116",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_890",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 5802,
+  "ptr": [
+   2192
+  ],
+  "message": 135,
+  "size": 34,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ランダムダンジョン背景エリア117",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_8a0",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 5836,
+  "ptr": [
+   2208
+  ],
+  "message": 136,
+  "size": 34,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ランダムダンジョン背景エリア118",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_8b0",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 5870,
+  "ptr": [
+   2224
+  ],
+  "message": 137,
+  "size": 34,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ランダムダンジョン背景エリア119",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_8c0",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 5904,
+  "ptr": [
+   2240
+  ],
+  "message": 138,
+  "size": 34,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ランダムダンジョン背景エリア120",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_8d0",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 5938,
+  "ptr": [
+   2256
+  ],
+  "message": 139,
+  "size": 34,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ランダムダンジョン背景エリア121",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_8e0",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 5972,
+  "ptr": [
+   2272
+  ],
+  "message": 140,
+  "size": 34,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ランダムダンジョン背景エリア122",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_8f0",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 6006,
+  "ptr": [
+   2288
+  ],
+  "message": 141,
+  "size": 34,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ランダムダンジョン背景エリア123",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_900",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 6040,
+  "ptr": [
+   2304
+  ],
+  "message": 142,
+  "size": 34,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ランダムダンジョン背景エリア124",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_910",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 6074,
+  "ptr": [
+   2320
+  ],
+  "message": 143,
+  "size": 34,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ランダムダンジョン背景エリア125",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_920",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 6108,
+  "ptr": [
+   2336
+  ],
+  "message": 144,
+  "size": 34,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ランダムダンジョン背景エリア126",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_930",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 6142,
+  "ptr": [
+   2352
+  ],
+  "message": 145,
+  "size": 34,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ランダムダンジョン背景エリア127",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_940",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 6176,
+  "ptr": [
+   2368
+  ],
+  "message": 146,
+  "size": 34,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ランダムダンジョン背景エリア128",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mea0a058d_950",
+  "source": "msg/msg_map_00.mwm",
+  "offset": 6210,
+  "ptr": [
+   2384
+  ],
+  "message": 147,
+  "size": 44,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ナゾの地下空洞・地下[NUM FLOOR]階",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ }
+]

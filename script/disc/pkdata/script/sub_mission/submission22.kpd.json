@@ -1,0 +1,3698 @@
+[
+ {
+  "id": "ld03d28cf_1c79",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s000.lbn",
+  "offset": 7289,
+  "ptr": [
+   7285
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld03d28cf_1cd5",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s000.lbn",
+  "offset": 7381,
+  "ptr": [
+   7377
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld03d28cf_1eb3",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s000.lbn",
+  "offset": 7859,
+  "ptr": [
+   7855
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld03d28cf_1f06",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s000.lbn",
+  "offset": 7942,
+  "ptr": [
+   7938
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld03d28cf_1f12",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s000.lbn",
+  "offset": 7954,
+  "ptr": [
+   7950
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld03d28cf_43a8",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s000.lbn",
+  "offset": 17320,
+  "ptr": [
+   17316
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld03d28cf_4873",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s000.lbn",
+  "offset": 18547,
+  "ptr": [
+   18543
+  ],
+  "size": 61,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "開かない…。\nカギがかかっているみたいだ。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld03d28cf_49fc",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s000.lbn",
+  "offset": 18940,
+  "ptr": [
+   18936
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "エントランスに戻りますか?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld03d28cf_4a66",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s000.lbn",
+  "offset": 19046,
+  "ptr": [
+   19042
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld03d28cf_4a72",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s000.lbn",
+  "offset": 19058,
+  "ptr": [
+   19054
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld03d28cf_4c38",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s000.lbn",
+  "offset": 19512,
+  "ptr": [
+   19508
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "地下空洞の奥に進みますか?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld03d28cf_4ca2",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s000.lbn",
+  "offset": 19618,
+  "ptr": [
+   19614
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld03d28cf_4cae",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s000.lbn",
+  "offset": 19630,
+  "ptr": [
+   19626
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld03d28cf_5a01",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s000.lbn",
+  "offset": 23041,
+  "ptr": [
+   23037
+  ],
+  "size": 90,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒]こんにちは!\n[COL SYS_NAM]ねんどろ学園[COL SYS_DEF]にようこそ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld03d28cf_5b54",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s000.lbn",
+  "offset": 23380,
+  "ptr": [
+   23376
+  ],
+  "size": 49,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒]今日はお客さんが多いなぁ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld03d28cf_5c7e",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s000.lbn",
+  "offset": 23678,
+  "ptr": [
+   23674
+  ],
+  "size": 99,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒]あなたの衣装、素敵ですね!\nわたしもそんな服きてみたいなー。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld03d28cf_5dda",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s000.lbn",
+  "offset": 24026,
+  "ptr": [
+   24022
+  ],
+  "size": 83,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒]今回のテスト…だめだった…。\n自信あったのにー。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld03d28cf_5f26",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s000.lbn",
+  "offset": 24358,
+  "ptr": [
+   24354
+  ],
+  "size": 171,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒]剣道の先生が、\n「強い攻撃を出すにはとにかく[COL SYS_NAM]力[COL SYS_DEF]が必要だ!!!」\nって言ってたよ。　ほんとかなー?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l2c65734c_1bb9",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s001.lbn",
+  "offset": 7097,
+  "ptr": [
+   7093
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l2c65734c_1c15",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s001.lbn",
+  "offset": 7189,
+  "ptr": [
+   7185
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l2c65734c_1df3",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s001.lbn",
+  "offset": 7667,
+  "ptr": [
+   7663
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l2c65734c_1e46",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s001.lbn",
+  "offset": 7750,
+  "ptr": [
+   7746
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l2c65734c_1e52",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s001.lbn",
+  "offset": 7762,
+  "ptr": [
+   7758
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l2c65734c_42e8",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s001.lbn",
+  "offset": 17128,
+  "ptr": [
+   17124
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l2c65734c_4de8",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s001.lbn",
+  "offset": 19944,
+  "ptr": [
+   19940
+  ],
+  "size": 77,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒]なにか落書きしよっかなー♪\n何描こうかなー♪",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l2c65734c_4f3e",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s001.lbn",
+  "offset": 20286,
+  "ptr": [
+   20282
+  ],
+  "size": 83,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒]せんせーい。\n黒板に落書きしている人がいまーす。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l2c65734c_4fa7",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s001.lbn",
+  "offset": 20391,
+  "ptr": [
+   20387
+  ],
+  "size": 63,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒]あれ?先生じゃなかった。\nごめんね。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc188bc00_1bb5",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s002.lbn",
+  "offset": 7093,
+  "ptr": [
+   7089
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc188bc00_1c11",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s002.lbn",
+  "offset": 7185,
+  "ptr": [
+   7181
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc188bc00_1def",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s002.lbn",
+  "offset": 7663,
+  "ptr": [
+   7659
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc188bc00_1e42",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s002.lbn",
+  "offset": 7746,
+  "ptr": [
+   7742
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc188bc00_1e4e",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s002.lbn",
+  "offset": 7758,
+  "ptr": [
+   7754
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc188bc00_42e4",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s002.lbn",
+  "offset": 17124,
+  "ptr": [
+   17120
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc188bc00_4b62",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s002.lbn",
+  "offset": 19298,
+  "ptr": [
+   19294
+  ],
+  "size": 101,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒]ふわぁ…。気持ちよく寝てたのに…。\nなんだか騒がしいですね。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc188bc00_4fcc",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s002.lbn",
+  "offset": 20428,
+  "ptr": [
+   20424
+  ],
+  "size": 36,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒]ん?　ナースさん?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc188bc00_5003",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s002.lbn",
+  "offset": 20483,
+  "ptr": [
+   20479
+  ],
+  "size": 80,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒]ナースさんなら確か\n屋上へ行くって言っていたよ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l1b34da54_1b77",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s003.lbn",
+  "offset": 7031,
+  "ptr": [
+   7027
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l1b34da54_1bd3",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s003.lbn",
+  "offset": 7123,
+  "ptr": [
+   7119
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l1b34da54_1db1",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s003.lbn",
+  "offset": 7601,
+  "ptr": [
+   7597
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l1b34da54_1e04",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s003.lbn",
+  "offset": 7684,
+  "ptr": [
+   7680
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l1b34da54_1e10",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s003.lbn",
+  "offset": 7696,
+  "ptr": [
+   7692
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l1b34da54_42a6",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s003.lbn",
+  "offset": 17062,
+  "ptr": [
+   17058
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l2334166f_1c79",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s004.lbn",
+  "offset": 7289,
+  "ptr": [
+   7285
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l2334166f_1cd5",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s004.lbn",
+  "offset": 7381,
+  "ptr": [
+   7377
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l2334166f_1eb3",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s004.lbn",
+  "offset": 7859,
+  "ptr": [
+   7855
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l2334166f_1f06",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s004.lbn",
+  "offset": 7942,
+  "ptr": [
+   7938
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l2334166f_1f12",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s004.lbn",
+  "offset": 7954,
+  "ptr": [
+   7950
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l2334166f_43a8",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s004.lbn",
+  "offset": 17320,
+  "ptr": [
+   17316
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l2334166f_4873",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s004.lbn",
+  "offset": 18547,
+  "ptr": [
+   18543
+  ],
+  "size": 61,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "開かない…。\nカギがかかっているみたいだ。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l2334166f_49fc",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s004.lbn",
+  "offset": 18940,
+  "ptr": [
+   18936
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "エントランスに戻りますか?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l2334166f_4a66",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s004.lbn",
+  "offset": 19046,
+  "ptr": [
+   19042
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l2334166f_4a72",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s004.lbn",
+  "offset": 19058,
+  "ptr": [
+   19054
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l2334166f_4c38",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s004.lbn",
+  "offset": 19512,
+  "ptr": [
+   19508
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "地下空洞の奥に進みますか?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l2334166f_4ca2",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s004.lbn",
+  "offset": 19618,
+  "ptr": [
+   19614
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l2334166f_4cae",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s004.lbn",
+  "offset": 19630,
+  "ptr": [
+   19626
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l2334166f_59c7",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s004.lbn",
+  "offset": 22983,
+  "ptr": [
+   22979
+  ],
+  "size": 101,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒]今日はなにしようかなー。\n勉強もいいけど、運動もしたいなー。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l2334166f_5b22",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s004.lbn",
+  "offset": 23330,
+  "ptr": [
+   23326
+  ],
+  "size": 108,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒]なにかおもしろい事おこらないかなー。\nたとえば、怪しい事件とか…!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l2334166f_5c97",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s004.lbn",
+  "offset": 23703,
+  "ptr": [
+   23699
+  ],
+  "size": 129,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒]気持ちが高ぶると、身体にそれが表れるよね!\nなんかこう…。力があふれてくる感じ!!!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l2334166f_5d2e",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s004.lbn",
+  "offset": 23854,
+  "ptr": [
+   23850
+  ],
+  "size": 119,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒]え?　言ってる意味がわかんない?\n要するに、気持ちで強くなれるってことだよ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l2334166f_5e9e",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s004.lbn",
+  "offset": 24222,
+  "ptr": [
+   24218
+  ],
+  "size": 155,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒]よいこは定規を振りまわしたらいけないんだよ?\nなんだか…そんな人がいるけど…。\n危ないんだからねっ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l2334166f_6032",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s004.lbn",
+  "offset": 24626,
+  "ptr": [
+   24622
+  ],
+  "size": 260,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒][COL SYS_NAM]魅力[COL SYS_DEF]が高ければ高いほど、\n[COL SYS_NAM]パフォーマンス技[COL SYS_DEF]の威力が強くなるんだってー。\n[COL SYS_NAM]ぱふぉーまー[COL SYS_DEF]にとって、すごく大事な能力だね!!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l8de6d19b_1b77",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s005.lbn",
+  "offset": 7031,
+  "ptr": [
+   7027
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l8de6d19b_1bd3",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s005.lbn",
+  "offset": 7123,
+  "ptr": [
+   7119
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l8de6d19b_1db1",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s005.lbn",
+  "offset": 7601,
+  "ptr": [
+   7597
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l8de6d19b_1e04",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s005.lbn",
+  "offset": 7684,
+  "ptr": [
+   7680
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l8de6d19b_1e10",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s005.lbn",
+  "offset": 7696,
+  "ptr": [
+   7692
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l8de6d19b_42a6",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s005.lbn",
+  "offset": 17062,
+  "ptr": [
+   17058
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l8f915610_1bb9",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s006.lbn",
+  "offset": 7097,
+  "ptr": [
+   7093
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l8f915610_1c15",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s006.lbn",
+  "offset": 7189,
+  "ptr": [
+   7185
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l8f915610_1df3",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s006.lbn",
+  "offset": 7667,
+  "ptr": [
+   7663
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l8f915610_1e46",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s006.lbn",
+  "offset": 7750,
+  "ptr": [
+   7746
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l8f915610_1e52",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s006.lbn",
+  "offset": 7762,
+  "ptr": [
+   7758
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l8f915610_42e8",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s006.lbn",
+  "offset": 17128,
+  "ptr": [
+   17124
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l8f915610_4cad",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s006.lbn",
+  "offset": 19629,
+  "ptr": [
+   19625
+  ],
+  "size": 95,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒]今日の運勢は最悪って\nわたしの第六感がささやいてるわ…！",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l8f915610_4e02",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s006.lbn",
+  "offset": 19970,
+  "ptr": [
+   19966
+  ],
+  "size": 134,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒]この子、さっき階段でコケちゃったんだって。\n運が悪いというより、ドジなだけじゃ…。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l8d1ea887_1b77",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s007.lbn",
+  "offset": 7031,
+  "ptr": [
+   7027
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l8d1ea887_1bd3",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s007.lbn",
+  "offset": 7123,
+  "ptr": [
+   7119
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l8d1ea887_1db1",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s007.lbn",
+  "offset": 7601,
+  "ptr": [
+   7597
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l8d1ea887_1e04",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s007.lbn",
+  "offset": 7684,
+  "ptr": [
+   7680
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l8d1ea887_1e10",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s007.lbn",
+  "offset": 7696,
+  "ptr": [
+   7692
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l8d1ea887_42a6",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s007.lbn",
+  "offset": 17062,
+  "ptr": [
+   17058
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf8cbfd17_1b77",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s008.lbn",
+  "offset": 7031,
+  "ptr": [
+   7027
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf8cbfd17_1bd3",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s008.lbn",
+  "offset": 7123,
+  "ptr": [
+   7119
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf8cbfd17_1db1",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s008.lbn",
+  "offset": 7601,
+  "ptr": [
+   7597
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf8cbfd17_1e04",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s008.lbn",
+  "offset": 7684,
+  "ptr": [
+   7680
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf8cbfd17_1e10",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s008.lbn",
+  "offset": 7696,
+  "ptr": [
+   7692
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf8cbfd17_42a6",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s008.lbn",
+  "offset": 17062,
+  "ptr": [
+   17058
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc54acd5b_1c93",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s009.lbn",
+  "offset": 7315,
+  "ptr": [
+   7311
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc54acd5b_1cef",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s009.lbn",
+  "offset": 7407,
+  "ptr": [
+   7403
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc54acd5b_1ecd",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s009.lbn",
+  "offset": 7885,
+  "ptr": [
+   7881
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc54acd5b_1f20",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s009.lbn",
+  "offset": 7968,
+  "ptr": [
+   7964
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc54acd5b_1f2c",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s009.lbn",
+  "offset": 7980,
+  "ptr": [
+   7976
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc54acd5b_43c2",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s009.lbn",
+  "offset": 17346,
+  "ptr": [
+   17342
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc54acd5b_488d",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s009.lbn",
+  "offset": 18573,
+  "ptr": [
+   18569
+  ],
+  "size": 61,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "開かない…。\nカギがかかっているみたいだ。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc54acd5b_4a16",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s009.lbn",
+  "offset": 18966,
+  "ptr": [
+   18962
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "エントランスに戻りますか?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc54acd5b_4a80",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s009.lbn",
+  "offset": 19072,
+  "ptr": [
+   19068
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc54acd5b_4a8c",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s009.lbn",
+  "offset": 19084,
+  "ptr": [
+   19080
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc54acd5b_4c52",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s009.lbn",
+  "offset": 19538,
+  "ptr": [
+   19534
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "地下空洞の奥に進みますか?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc54acd5b_4cbc",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s009.lbn",
+  "offset": 19644,
+  "ptr": [
+   19640
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc54acd5b_4cc8",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s009.lbn",
+  "offset": 19656,
+  "ptr": [
+   19652
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc54acd5b_5be2",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s009.lbn",
+  "offset": 23522,
+  "ptr": [
+   23518
+  ],
+  "size": 187,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒][COL SYS_NAM]ハートクッキー[COL SYS_DEF]を食べると、幸せな気持ちになれるよね♪\n元気がなくなったときはこれって決めてるんだぁ。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc54acd5b_5d95",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s009.lbn",
+  "offset": 23957,
+  "ptr": [
+   23953
+  ],
+  "size": 286,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒]「[COL SYS_NAM]パフォーマンス技[COL SYS_DEF]で受ける、[COL SYS_NAM]精神ダメージ[COL SYS_DEF]は、\n　[COL SYS_NAM]心[COL SYS_DEF]を成長させると減らす事ができる…。」\n教室で落ちてた紙に書かれてたけど…何の事だろ?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc54acd5b_5fa9",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s009.lbn",
+  "offset": 24489,
+  "ptr": [
+   24485
+  ],
+  "size": 152,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒][COL SYS_NAM]元気カプセル[COL SYS_DEF]って知ってる?\n疲れている時にこれを使うと、体力が回復するんだよ。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc54acd5b_6137",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s009.lbn",
+  "offset": 24887,
+  "ptr": [
+   24883
+  ],
+  "size": 153,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒]この学校は不思議な事が\nしょっちゅう起こることで有名なんだよ♪\n毎日違う刺激があって、楽しいよ。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc54acd5b_62c6",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s009.lbn",
+  "offset": 25286,
+  "ptr": [
+   25282
+  ],
+  "size": 104,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒]セーラー服もカワイイけど、\nわたしは動きやすい服が好きだなー。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l29fa9c55_1b98",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s010.lbn",
+  "offset": 7064,
+  "ptr": [
+   7060
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l29fa9c55_1bf4",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s010.lbn",
+  "offset": 7156,
+  "ptr": [
+   7152
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l29fa9c55_1dd2",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s010.lbn",
+  "offset": 7634,
+  "ptr": [
+   7630
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l29fa9c55_1e25",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s010.lbn",
+  "offset": 7717,
+  "ptr": [
+   7713
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l29fa9c55_1e31",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s010.lbn",
+  "offset": 7729,
+  "ptr": [
+   7725
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l29fa9c55_42c7",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s010.lbn",
+  "offset": 17095,
+  "ptr": [
+   17091
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l29fa9c55_4ace",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s010.lbn",
+  "offset": 19150,
+  "ptr": [
+   19146
+  ],
+  "size": 95,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒]ダンスの練習をしているんだけど。\nうまく踊れているかな？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l70b1c0f5_1b77",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s011.lbn",
+  "offset": 7031,
+  "ptr": [
+   7027
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l70b1c0f5_1bd3",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s011.lbn",
+  "offset": 7123,
+  "ptr": [
+   7119
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l70b1c0f5_1db1",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s011.lbn",
+  "offset": 7601,
+  "ptr": [
+   7597
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l70b1c0f5_1e04",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s011.lbn",
+  "offset": 7684,
+  "ptr": [
+   7680
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l70b1c0f5_1e10",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s011.lbn",
+  "offset": 7696,
+  "ptr": [
+   7692
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l70b1c0f5_42a6",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s011.lbn",
+  "offset": 17062,
+  "ptr": [
+   17058
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l05eadb34_1bda",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s012.lbn",
+  "offset": 7130,
+  "ptr": [
+   7126
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l05eadb34_1c36",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s012.lbn",
+  "offset": 7222,
+  "ptr": [
+   7218
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l05eadb34_1e14",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s012.lbn",
+  "offset": 7700,
+  "ptr": [
+   7696
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l05eadb34_1e67",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s012.lbn",
+  "offset": 7783,
+  "ptr": [
+   7779
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l05eadb34_1e73",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s012.lbn",
+  "offset": 7795,
+  "ptr": [
+   7791
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l05eadb34_4309",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s012.lbn",
+  "offset": 17161,
+  "ptr": [
+   17157
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l05eadb34_4d14",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s012.lbn",
+  "offset": 19732,
+  "ptr": [
+   19728
+  ],
+  "size": 119,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒]天気がいい日は屋上でご飯を食べるんだよ。\nこれがすごく気持ちいいんだー。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l05eadb34_4e81",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s012.lbn",
+  "offset": 20097,
+  "ptr": [
+   20093
+  ],
+  "size": 94,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒][COL SYS_NAM]笑顔の像[COL SYS_DEF]は生徒達の元気のもとなんだよ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l05eadb34_4fd5",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s012.lbn",
+  "offset": 20437,
+  "ptr": [
+   20433
+  ],
+  "size": 130,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒][COL SYS_NAM]素早さ[COL SYS_DEF]が高い人ほど、\nバトルで早く行動する事ができるんだよー。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l992178f0_1b77",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s013.lbn",
+  "offset": 7031,
+  "ptr": [
+   7027
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l992178f0_1bd3",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s013.lbn",
+  "offset": 7123,
+  "ptr": [
+   7119
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l992178f0_1db1",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s013.lbn",
+  "offset": 7601,
+  "ptr": [
+   7597
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l992178f0_1e04",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s013.lbn",
+  "offset": 7684,
+  "ptr": [
+   7680
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l992178f0_1e10",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s013.lbn",
+  "offset": 7696,
+  "ptr": [
+   7692
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l992178f0_42a6",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s013.lbn",
+  "offset": 17062,
+  "ptr": [
+   17058
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld8c507f1_1ba4",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s014.lbn",
+  "offset": 7076,
+  "ptr": [
+   7072
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld8c507f1_1c00",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s014.lbn",
+  "offset": 7168,
+  "ptr": [
+   7164
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld8c507f1_1dde",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s014.lbn",
+  "offset": 7646,
+  "ptr": [
+   7642
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld8c507f1_1e31",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s014.lbn",
+  "offset": 7729,
+  "ptr": [
+   7725
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld8c507f1_1e3d",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s014.lbn",
+  "offset": 7741,
+  "ptr": [
+   7737
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld8c507f1_42d3",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s014.lbn",
+  "offset": 17107,
+  "ptr": [
+   17103
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld8c507f1_4feb",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s014.lbn",
+  "offset": 20459,
+  "ptr": [
+   20455
+  ],
+  "size": 38,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ナース",
+  "jp": "[TALK ナース]あら?　何かしら",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld8c507f1_5024",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s014.lbn",
+  "offset": 20516,
+  "ptr": [
+   20512
+  ],
+  "size": 92,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ナース",
+  "jp": "[TALK ナース]まあ、わざわざ伝言を伝えに来てくれたのね\nありがとう",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld8c507f1_5093",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st00_s014.lbn",
+  "offset": 20627,
+  "ptr": [
+   20623
+  ],
+  "size": 83,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ナース",
+  "jp": "[TALK ナース]薬草のストックがなくなりかけてたから\n助かるわ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld51852b0_1b98",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s000.lbn",
+  "offset": 7064,
+  "ptr": [
+   7060
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld51852b0_1bf4",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s000.lbn",
+  "offset": 7156,
+  "ptr": [
+   7152
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld51852b0_1dd2",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s000.lbn",
+  "offset": 7634,
+  "ptr": [
+   7630
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld51852b0_1e25",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s000.lbn",
+  "offset": 7717,
+  "ptr": [
+   7713
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld51852b0_1e31",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s000.lbn",
+  "offset": 7729,
+  "ptr": [
+   7725
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld51852b0_42c7",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s000.lbn",
+  "offset": 17095,
+  "ptr": [
+   17091
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld51852b0_4d77",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s000.lbn",
+  "offset": 19831,
+  "ptr": [
+   19827
+  ],
+  "size": 84,
+  "max": null,
+  "box": "lbn",
+  "speaker": "森の住人",
+  "jp": "[TALK 森の住人]道に迷っちゃったかな…。\nどこが出口だっけ…?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf338f7c6_1bb9",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s001.lbn",
+  "offset": 7097,
+  "ptr": [
+   7093
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf338f7c6_1c15",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s001.lbn",
+  "offset": 7189,
+  "ptr": [
+   7185
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf338f7c6_1df3",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s001.lbn",
+  "offset": 7667,
+  "ptr": [
+   7663
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf338f7c6_1e46",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s001.lbn",
+  "offset": 7750,
+  "ptr": [
+   7746
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf338f7c6_1e52",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s001.lbn",
+  "offset": 7762,
+  "ptr": [
+   7758
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf338f7c6_42e8",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s001.lbn",
+  "offset": 17128,
+  "ptr": [
+   17124
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf338f7c6_4bcf",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s001.lbn",
+  "offset": 19407,
+  "ptr": [
+   19403
+  ],
+  "size": 284,
+  "max": null,
+  "box": "lbn",
+  "speaker": "森の住人",
+  "jp": "[TALK 森の住人][COL SYS_NAM]運[COL SYS_DEF]って軽視しがちじゃない?\nでも、攻撃の[COL SYS_NAM]命中率[COL SYS_DEF]、[COL SYS_NAM]回避率[COL SYS_DEF]、[COL SYS_NAM]クリティカル率[COL SYS_DEF]に影響するんだ。\nこれは軽視できないよね!!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf338f7c6_4e46",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s001.lbn",
+  "offset": 20038,
+  "ptr": [
+   20034
+  ],
+  "size": 129,
+  "max": null,
+  "box": "lbn",
+  "speaker": "森の住人",
+  "jp": "[TALK 森の住人]ここに橋があったんだけど、\n今は修理中なんだよ。\n早く修理終わらないかなー。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf338f7c6_4f06",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s001.lbn",
+  "offset": 20230,
+  "ptr": [
+   20226
+  ],
+  "size": 96,
+  "max": null,
+  "box": "lbn",
+  "speaker": "森の住人",
+  "jp": "[TALK 森の住人]橋の修理が終わったよ!\nこれで楽に向こう岸に行けるね。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l9bd67968_1b77",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s002.lbn",
+  "offset": 7031,
+  "ptr": [
+   7027
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l9bd67968_1bd3",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s002.lbn",
+  "offset": 7123,
+  "ptr": [
+   7119
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l9bd67968_1db1",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s002.lbn",
+  "offset": 7601,
+  "ptr": [
+   7597
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l9bd67968_1e04",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s002.lbn",
+  "offset": 7684,
+  "ptr": [
+   7680
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l9bd67968_1e10",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s002.lbn",
+  "offset": 7696,
+  "ptr": [
+   7692
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l9bd67968_42a6",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s002.lbn",
+  "offset": 17062,
+  "ptr": [
+   17058
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "leaf9a258_2f6b",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s003.lbn",
+  "offset": 12139,
+  "ptr": [
+   12135
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "leaf9a258_2fc7",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s003.lbn",
+  "offset": 12231,
+  "ptr": [
+   12227
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "leaf9a258_31a5",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s003.lbn",
+  "offset": 12709,
+  "ptr": [
+   12705
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "leaf9a258_31f8",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s003.lbn",
+  "offset": 12792,
+  "ptr": [
+   12788
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "leaf9a258_3204",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s003.lbn",
+  "offset": 12804,
+  "ptr": [
+   12800
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "leaf9a258_569a",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s003.lbn",
+  "offset": 22170,
+  "ptr": [
+   22166
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "leaf9a258_5c78",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s003.lbn",
+  "offset": 23672,
+  "ptr": [
+   23668
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "leaf9a258_5cd4",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s003.lbn",
+  "offset": 23764,
+  "ptr": [
+   23760
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "leaf9a258_5eb2",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s003.lbn",
+  "offset": 24242,
+  "ptr": [
+   24238
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "leaf9a258_5f05",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s003.lbn",
+  "offset": 24325,
+  "ptr": [
+   24321
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "leaf9a258_5f11",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s003.lbn",
+  "offset": 24337,
+  "ptr": [
+   24333
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "leaf9a258_83a7",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s003.lbn",
+  "offset": 33703,
+  "ptr": [
+   33699
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l22218c08_1bb9",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s004.lbn",
+  "offset": 7097,
+  "ptr": [
+   7093
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l22218c08_1c15",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s004.lbn",
+  "offset": 7189,
+  "ptr": [
+   7185
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l22218c08_1df3",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s004.lbn",
+  "offset": 7667,
+  "ptr": [
+   7663
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l22218c08_1e46",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s004.lbn",
+  "offset": 7750,
+  "ptr": [
+   7746
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l22218c08_1e52",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s004.lbn",
+  "offset": 7762,
+  "ptr": [
+   7758
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l22218c08_42e8",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s004.lbn",
+  "offset": 17128,
+  "ptr": [
+   17124
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l22218c08_4ce5",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s004.lbn",
+  "offset": 19685,
+  "ptr": [
+   19681
+  ],
+  "size": 56,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒]天気が良くて気持ちいいですね!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l22218c08_4e13",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s004.lbn",
+  "offset": 19987,
+  "ptr": [
+   19983
+  ],
+  "size": 116,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒]友達とハイキングに来てるの。\nこの森の景色はキレイだから、癒されるね。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "la52574b6_1b77",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s005.lbn",
+  "offset": 7031,
+  "ptr": [
+   7027
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "la52574b6_1bd3",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s005.lbn",
+  "offset": 7123,
+  "ptr": [
+   7119
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "la52574b6_1db1",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s005.lbn",
+  "offset": 7601,
+  "ptr": [
+   7597
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "la52574b6_1e04",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s005.lbn",
+  "offset": 7684,
+  "ptr": [
+   7680
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "la52574b6_1e10",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s005.lbn",
+  "offset": 7696,
+  "ptr": [
+   7692
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "la52574b6_42a6",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s005.lbn",
+  "offset": 17062,
+  "ptr": [
+   17058
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb5e0c7e2_1b98",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s006.lbn",
+  "offset": 7064,
+  "ptr": [
+   7060
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb5e0c7e2_1bf4",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s006.lbn",
+  "offset": 7156,
+  "ptr": [
+   7152
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb5e0c7e2_1dd2",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s006.lbn",
+  "offset": 7634,
+  "ptr": [
+   7630
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb5e0c7e2_1e25",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s006.lbn",
+  "offset": 7717,
+  "ptr": [
+   7713
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb5e0c7e2_1e31",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s006.lbn",
+  "offset": 7729,
+  "ptr": [
+   7725
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb5e0c7e2_42c7",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s006.lbn",
+  "offset": 17095,
+  "ptr": [
+   17091
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb5e0c7e2_4d0b",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s006.lbn",
+  "offset": 19723,
+  "ptr": [
+   19719
+  ],
+  "size": 196,
+  "max": null,
+  "box": "lbn",
+  "speaker": "森の住人",
+  "jp": "[TALK 森の住人][COL SYS_NAM]頑丈さ[COL SYS_DEF]ってすごく大事なんですよ。\n敵から受ける[COL SYS_NAM]物理ダメージ[COL SYS_DEF]を減らす効果があるんです。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc74246c0_1b77",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s007.lbn",
+  "offset": 7031,
+  "ptr": [
+   7027
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc74246c0_1bd3",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s007.lbn",
+  "offset": 7123,
+  "ptr": [
+   7119
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc74246c0_1db1",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s007.lbn",
+  "offset": 7601,
+  "ptr": [
+   7597
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc74246c0_1e04",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s007.lbn",
+  "offset": 7684,
+  "ptr": [
+   7680
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc74246c0_1e10",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s007.lbn",
+  "offset": 7696,
+  "ptr": [
+   7692
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc74246c0_42a6",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s007.lbn",
+  "offset": 17062,
+  "ptr": [
+   17058
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l4d36b837_1b94",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s008.lbn",
+  "offset": 7060,
+  "ptr": [
+   7056
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l4d36b837_1bf0",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s008.lbn",
+  "offset": 7152,
+  "ptr": [
+   7148
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l4d36b837_1dce",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s008.lbn",
+  "offset": 7630,
+  "ptr": [
+   7626
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l4d36b837_1e21",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s008.lbn",
+  "offset": 7713,
+  "ptr": [
+   7709
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l4d36b837_1e2d",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s008.lbn",
+  "offset": 7725,
+  "ptr": [
+   7721
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l4d36b837_42c3",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s008.lbn",
+  "offset": 17091,
+  "ptr": [
+   17087
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l4d36b837_4c87",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s008.lbn",
+  "offset": 19591,
+  "ptr": [
+   19587
+  ],
+  "size": 116,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒]ナース…?\nああ、確か[COL SYS_NAM]ねんどろ学園[COL SYS_DEF]に行くとか言ってたよ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb697ee0b_1bb5",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s009.lbn",
+  "offset": 7093,
+  "ptr": [
+   7089
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb697ee0b_1c11",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s009.lbn",
+  "offset": 7185,
+  "ptr": [
+   7181
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb697ee0b_1def",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s009.lbn",
+  "offset": 7663,
+  "ptr": [
+   7659
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb697ee0b_1e42",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s009.lbn",
+  "offset": 7746,
+  "ptr": [
+   7742
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb697ee0b_1e4e",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s009.lbn",
+  "offset": 7758,
+  "ptr": [
+   7754
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb697ee0b_42e4",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s009.lbn",
+  "offset": 17124,
+  "ptr": [
+   17120
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb697ee0b_4ae2",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s009.lbn",
+  "offset": 19170,
+  "ptr": [
+   19166
+  ],
+  "size": 100,
+  "max": null,
+  "box": "lbn",
+  "speaker": "森の住人",
+  "jp": "[TALK 森の住人]こんにちは。\nここは[COL SYS_NAM]ねんどろの森[COL SYS_DEF]です。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb697ee0b_4ef3",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s009.lbn",
+  "offset": 20211,
+  "ptr": [
+   20207
+  ],
+  "size": 129,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒]ナースさんを探して\n「薬に必要な薬草は、明日届けに行きます」って\n伝えてほしいの",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb697ee0b_4f87",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s009.lbn",
+  "offset": 20359,
+  "ptr": [
+   20355
+  ],
+  "size": 138,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒]森の中にまだいるかはわからないけど…\n誰かがナースさんの行方を\n知ってるかもしれないわ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l203bdd1a_1b77",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s010.lbn",
+  "offset": 7031,
+  "ptr": [
+   7027
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l203bdd1a_1bd3",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s010.lbn",
+  "offset": 7123,
+  "ptr": [
+   7119
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l203bdd1a_1db1",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s010.lbn",
+  "offset": 7601,
+  "ptr": [
+   7597
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l203bdd1a_1e04",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s010.lbn",
+  "offset": 7684,
+  "ptr": [
+   7680
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l203bdd1a_1e10",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s010.lbn",
+  "offset": 7696,
+  "ptr": [
+   7692
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l203bdd1a_42a6",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s010.lbn",
+  "offset": 17062,
+  "ptr": [
+   17058
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lcaf00bef_1b77",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s011.lbn",
+  "offset": 7031,
+  "ptr": [
+   7027
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lcaf00bef_1bd3",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s011.lbn",
+  "offset": 7123,
+  "ptr": [
+   7119
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lcaf00bef_1db1",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s011.lbn",
+  "offset": 7601,
+  "ptr": [
+   7597
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lcaf00bef_1e04",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s011.lbn",
+  "offset": 7684,
+  "ptr": [
+   7680
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lcaf00bef_1e10",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s011.lbn",
+  "offset": 7696,
+  "ptr": [
+   7692
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lcaf00bef_42a6",
+  "source": "pkdata/script/sub_mission/submission22.kpd::submission22/st06_s011.lbn",
+  "offset": 17062,
+  "ptr": [
+   17058
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ }
+]

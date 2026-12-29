@@ -1,0 +1,2562 @@
+[
+ {
+  "id": "l99d68e07_1af9",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/after_clear.lbn",
+  "offset": 6905,
+  "ptr": [
+   6901
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l99d68e07_1b55",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/after_clear.lbn",
+  "offset": 6997,
+  "ptr": [
+   6993
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l99d68e07_1d33",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/after_clear.lbn",
+  "offset": 7475,
+  "ptr": [
+   7471
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l99d68e07_1d86",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/after_clear.lbn",
+  "offset": 7558,
+  "ptr": [
+   7554
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l99d68e07_1d92",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/after_clear.lbn",
+  "offset": 7570,
+  "ptr": [
+   7566
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l99d68e07_4228",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/after_clear.lbn",
+  "offset": 16936,
+  "ptr": [
+   16932
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l99d68e07_4a26",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/after_clear.lbn",
+  "offset": 18982,
+  "ptr": [
+   18978
+  ],
+  "size": 46,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "ここまでのお話をセーブしますか?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l99d68e07_4a71",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/after_clear.lbn",
+  "offset": 19057,
+  "ptr": [
+   19053
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l99d68e07_4a7d",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/after_clear.lbn",
+  "offset": 19069,
+  "ptr": [
+   19065
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l0c55820b_1b98",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s000.lbn",
+  "offset": 7064,
+  "ptr": [
+   7060
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l0c55820b_1bf4",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s000.lbn",
+  "offset": 7156,
+  "ptr": [
+   7152
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l0c55820b_1dd2",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s000.lbn",
+  "offset": 7634,
+  "ptr": [
+   7630
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l0c55820b_1e25",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s000.lbn",
+  "offset": 7717,
+  "ptr": [
+   7713
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l0c55820b_1e31",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s000.lbn",
+  "offset": 7729,
+  "ptr": [
+   7725
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l0c55820b_42c7",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s000.lbn",
+  "offset": 17095,
+  "ptr": [
+   17091
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l0c55820b_4d77",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s000.lbn",
+  "offset": 19831,
+  "ptr": [
+   19827
+  ],
+  "size": 84,
+  "max": null,
+  "box": "lbn",
+  "speaker": "森の住人",
+  "jp": "[TALK 森の住人]道に迷っちゃったかな…。\nどこが出口だっけ…?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l0c55820b_6d1f",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s000.lbn",
+  "offset": 27935,
+  "ptr": [
+   27931
+  ],
+  "size": 61,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ミルヒ",
+  "jp": "[TALK ミルヒ]勝ちましたわ!\n私たちの優勝です!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l0c55820b_6d8f",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s000.lbn",
+  "offset": 28047,
+  "ptr": [
+   28043
+  ],
+  "size": 143,
+  "max": null,
+  "box": "lbn",
+  "speaker": "なのは",
+  "jp": "[TALK なのは]今度こそ本当にやったね!\n[COL SYS_CHR]ミルヒ[COL SYS_DEF]ちゃん、[COL SYS_CHR]ルイズ[COL SYS_DEF]ちゃん!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l0c55820b_6e55",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s000.lbn",
+  "offset": 28245,
+  "ptr": [
+   28241
+  ],
+  "size": 98,
+  "max": null,
+  "box": "lbn",
+  "speaker": "イリヤ",
+  "jp": "[TALK イリヤ]くっ……!\nこれほどの強さとは……、\n少し侮っていたわ……!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l0c55820b_6fb4",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s000.lbn",
+  "offset": 28596,
+  "ptr": [
+   28592
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "???",
+  "jp": "[TALK ???]チクショーッ!!!\n覚えてなさいよ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l0c55820b_703f",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s000.lbn",
+  "offset": 28735,
+  "ptr": [
+   28731
+  ],
+  "size": 78,
+  "max": null,
+  "box": "lbn",
+  "speaker": "???",
+  "jp": "[TALK ???]今度会ったときは、\n絶対に泣かしてやるんだから!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l0c55820b_70a0",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s000.lbn",
+  "offset": 28832,
+  "ptr": [
+   28828
+  ],
+  "size": 114,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ルイズ",
+  "jp": "[TALK ルイズ]イリヤから、何かが出てきたわよ!?\nちょっと、これ、どういうことなの!?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l0c55820b_712e",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s000.lbn",
+  "offset": 28974,
+  "ptr": [
+   28970
+  ],
+  "size": 98,
+  "max": null,
+  "box": "lbn",
+  "speaker": "なのは",
+  "jp": "[TALK なのは]お、おばけ!?\nどうしよう、[COL SYS_CHR]ミルヒ[COL SYS_DEF]ちゃん!?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l0c55820b_71ac",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s000.lbn",
+  "offset": 29100,
+  "ptr": [
+   29096
+  ],
+  "size": 82,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ミルヒ",
+  "jp": "[TALK ミルヒ]え!?\nど、どうしたらいいんでしょう!\nお祓いとか?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l0c55820b_7235",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s000.lbn",
+  "offset": 29237,
+  "ptr": [
+   29233
+  ],
+  "size": 107,
+  "max": null,
+  "box": "lbn",
+  "speaker": "???",
+  "jp": "[TALK ???]誰がおばけよ!!!\nわたしはエネルギー生命体!\n超常現象と一緒にしないで!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l0c55820b_72e0",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s000.lbn",
+  "offset": 29408,
+  "ptr": [
+   29404
+  ],
+  "size": 128,
+  "max": null,
+  "box": "lbn",
+  "speaker": "イリヤ",
+  "jp": "[TALK イリヤ]ま……、待ちな、さい……。\nわたしの体を、弄んで……!\n許さないん、だから……!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l0c55820b_73a9",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s000.lbn",
+  "offset": 29609,
+  "ptr": [
+   29605
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "なのは",
+  "jp": "[TALK なのは][COL SYS_CHR]イリヤ[COL SYS_DEF]ちゃん!\n大丈夫!?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l0c55820b_7405",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s000.lbn",
+  "offset": 29701,
+  "ptr": [
+   29697
+  ],
+  "size": 74,
+  "max": null,
+  "box": "lbn",
+  "speaker": "イリヤ",
+  "jp": "[TALK イリヤ]あいつを……、\n逃さない……、で…………",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l0c55820b_7462",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s000.lbn",
+  "offset": 29794,
+  "ptr": [
+   29790
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ミルヒ",
+  "jp": "[TALK ミルヒ][COL SYS_CHR]イリヤ[COL SYS_DEF]さん、しっかり!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l0c55820b_74d0",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s000.lbn",
+  "offset": 29904,
+  "ptr": [
+   29900
+  ],
+  "size": 49,
+  "max": null,
+  "box": "lbn",
+  "speaker": "???",
+  "jp": "[TALK ???]それじゃーねー!\nバイバ～イ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l0c55820b_7526",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s000.lbn",
+  "offset": 29990,
+  "ptr": [
+   29986
+  ],
+  "size": 93,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ルイズ",
+  "jp": "[TALK ルイズ]ちょっと!?\n何が起こってるのよ!\n誰か説明しなさいよー!!!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l9de9731a_1bb9",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s001.lbn",
+  "offset": 7097,
+  "ptr": [
+   7093
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l9de9731a_1c15",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s001.lbn",
+  "offset": 7189,
+  "ptr": [
+   7185
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l9de9731a_1df3",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s001.lbn",
+  "offset": 7667,
+  "ptr": [
+   7663
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l9de9731a_1e46",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s001.lbn",
+  "offset": 7750,
+  "ptr": [
+   7746
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l9de9731a_1e52",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s001.lbn",
+  "offset": 7762,
+  "ptr": [
+   7758
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l9de9731a_42e8",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s001.lbn",
+  "offset": 17128,
+  "ptr": [
+   17124
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l9de9731a_4bcf",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s001.lbn",
+  "offset": 19407,
+  "ptr": [
+   19403
+  ],
+  "size": 284,
+  "max": null,
+  "box": "lbn",
+  "speaker": "森の住人",
+  "jp": "[TALK 森の住人][COL SYS_NAM]運[COL SYS_DEF]って軽視しがちじゃない?\nでも、攻撃の[COL SYS_NAM]命中率[COL SYS_DEF]、[COL SYS_NAM]回避率[COL SYS_DEF]、[COL SYS_NAM]クリティカル率[COL SYS_DEF]に影響するんだ。\nこれは軽視できないよね!!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l9de9731a_4e46",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s001.lbn",
+  "offset": 20038,
+  "ptr": [
+   20034
+  ],
+  "size": 129,
+  "max": null,
+  "box": "lbn",
+  "speaker": "森の住人",
+  "jp": "[TALK 森の住人]ここに橋があったんだけど、\n今は修理中なんだよ。\n早く修理終わらないかなー。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l9de9731a_4f06",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s001.lbn",
+  "offset": 20230,
+  "ptr": [
+   20226
+  ],
+  "size": 96,
+  "max": null,
+  "box": "lbn",
+  "speaker": "森の住人",
+  "jp": "[TALK 森の住人]橋の修理が終わったよ!\nこれで楽に向こう岸に行けるね。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l9de9731a_5cd9",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s001.lbn",
+  "offset": 23769,
+  "ptr": [
+   23765
+  ],
+  "size": 59,
+  "max": null,
+  "box": "lbn",
+  "speaker": "レミリア",
+  "jp": "[TALK レミリア]貴方たち、勘違いしてるわね?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l9de9731a_5e92",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s001.lbn",
+  "offset": 24210,
+  "ptr": [
+   24206
+  ],
+  "size": 56,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ミルヒ",
+  "jp": "[TALK ミルヒ]えっと……。何のお話ですか?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l9de9731a_5ee6",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s001.lbn",
+  "offset": 24294,
+  "ptr": [
+   24290
+  ],
+  "size": 157,
+  "max": null,
+  "box": "lbn",
+  "speaker": "レミリア",
+  "jp": "[TALK レミリア]高貴なる私が、楽しげな雰囲気に惹かれて\nついゲーム大会に参加してしまった、\nと思ってるでしょう?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l9de9731a_5fa8",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s001.lbn",
+  "offset": 24488,
+  "ptr": [
+   24484
+  ],
+  "size": 40,
+  "max": null,
+  "box": "lbn",
+  "speaker": "なのは",
+  "jp": "[TALK なのは]思ってないけど。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l9de9731a_6001",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s001.lbn",
+  "offset": 24577,
+  "ptr": [
+   24573
+  ],
+  "size": 98,
+  "max": null,
+  "box": "lbn",
+  "speaker": "レミリア",
+  "jp": "[TALK レミリア]その誤解を解くためには、\n戦わなくちゃならないようね。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l9de9731a_6076",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s001.lbn",
+  "offset": 24694,
+  "ptr": [
+   24690
+  ],
+  "size": 45,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ルイズ",
+  "jp": "[TALK ルイズ]どうしてそうなるの!?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l9de9731a_61e9",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s001.lbn",
+  "offset": 25065,
+  "ptr": [
+   25061
+  ],
+  "size": 49,
+  "max": null,
+  "box": "lbn",
+  "speaker": "レミリア",
+  "jp": "[TALK レミリア]多少はできるようね。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l9de9731a_6239",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s001.lbn",
+  "offset": 25145,
+  "ptr": [
+   25141
+  ],
+  "size": 147,
+  "max": null,
+  "box": "lbn",
+  "speaker": "レミリア",
+  "jp": "[TALK レミリア]でも、勘違いしないで。\n私がここで遊んでいたら、\n貴方たちがゲーム大会を始めたんだから。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l9de9731a_62e8",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s001.lbn",
+  "offset": 25320,
+  "ptr": [
+   25316
+  ],
+  "size": 38,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ミルヒ",
+  "jp": "[TALK ミルヒ]そうなんですか?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l9de9731a_633e",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s001.lbn",
+  "offset": 25406,
+  "ptr": [
+   25402
+  ],
+  "size": 95,
+  "max": null,
+  "box": "lbn",
+  "speaker": "レミリア",
+  "jp": "[TALK レミリア]今回は許してあげるけど、\n今度は他所で遊びなさいよ。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l9de9731a_647c",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s001.lbn",
+  "offset": 25724,
+  "ptr": [
+   25720
+  ],
+  "size": 50,
+  "max": null,
+  "box": "lbn",
+  "speaker": "なのは",
+  "jp": "[TALK なのは]い、行っちゃったね……?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l9de9731a_64c1",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s001.lbn",
+  "offset": 25793,
+  "ptr": [
+   25789
+  ],
+  "size": 48,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ルイズ",
+  "jp": "[TALK ルイズ]なんだったのよ、今の!?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l04e736b3_1b77",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s002.lbn",
+  "offset": 7031,
+  "ptr": [
+   7027
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l04e736b3_1bd3",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s002.lbn",
+  "offset": 7123,
+  "ptr": [
+   7119
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l04e736b3_1db1",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s002.lbn",
+  "offset": 7601,
+  "ptr": [
+   7597
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l04e736b3_1e04",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s002.lbn",
+  "offset": 7684,
+  "ptr": [
+   7680
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l04e736b3_1e10",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s002.lbn",
+  "offset": 7696,
+  "ptr": [
+   7692
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l04e736b3_42a6",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s002.lbn",
+  "offset": 17062,
+  "ptr": [
+   17058
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb04d2a58_2f6b",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s003.lbn",
+  "offset": 12139,
+  "ptr": [
+   12135
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb04d2a58_2fc7",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s003.lbn",
+  "offset": 12231,
+  "ptr": [
+   12227
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb04d2a58_31a5",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s003.lbn",
+  "offset": 12709,
+  "ptr": [
+   12705
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb04d2a58_31f8",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s003.lbn",
+  "offset": 12792,
+  "ptr": [
+   12788
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb04d2a58_3204",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s003.lbn",
+  "offset": 12804,
+  "ptr": [
+   12800
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb04d2a58_569a",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s003.lbn",
+  "offset": 22170,
+  "ptr": [
+   22166
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb04d2a58_5c78",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s003.lbn",
+  "offset": 23672,
+  "ptr": [
+   23668
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb04d2a58_5cd4",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s003.lbn",
+  "offset": 23764,
+  "ptr": [
+   23760
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb04d2a58_5eb2",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s003.lbn",
+  "offset": 24242,
+  "ptr": [
+   24238
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb04d2a58_5f05",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s003.lbn",
+  "offset": 24325,
+  "ptr": [
+   24321
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb04d2a58_5f11",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s003.lbn",
+  "offset": 24337,
+  "ptr": [
+   24333
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb04d2a58_83a7",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s003.lbn",
+  "offset": 33703,
+  "ptr": [
+   33699
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld33ca6ab_1bb9",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s004.lbn",
+  "offset": 7097,
+  "ptr": [
+   7093
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld33ca6ab_1c15",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s004.lbn",
+  "offset": 7189,
+  "ptr": [
+   7185
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld33ca6ab_1df3",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s004.lbn",
+  "offset": 7667,
+  "ptr": [
+   7663
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld33ca6ab_1e46",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s004.lbn",
+  "offset": 7750,
+  "ptr": [
+   7746
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld33ca6ab_1e52",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s004.lbn",
+  "offset": 7762,
+  "ptr": [
+   7758
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld33ca6ab_42e8",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s004.lbn",
+  "offset": 17128,
+  "ptr": [
+   17124
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld33ca6ab_4ce5",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s004.lbn",
+  "offset": 19685,
+  "ptr": [
+   19681
+  ],
+  "size": 56,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒]天気が良くて気持ちいいですね!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld33ca6ab_4e13",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s004.lbn",
+  "offset": 19987,
+  "ptr": [
+   19983
+  ],
+  "size": 116,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒]友達とハイキングに来てるの。\nこの森の景色はキレイだから、癒されるね。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l166ae858_1b77",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s005.lbn",
+  "offset": 7031,
+  "ptr": [
+   7027
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l166ae858_1bd3",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s005.lbn",
+  "offset": 7123,
+  "ptr": [
+   7119
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l166ae858_1db1",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s005.lbn",
+  "offset": 7601,
+  "ptr": [
+   7597
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l166ae858_1e04",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s005.lbn",
+  "offset": 7684,
+  "ptr": [
+   7680
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l166ae858_1e10",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s005.lbn",
+  "offset": 7696,
+  "ptr": [
+   7692
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l166ae858_42a6",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s005.lbn",
+  "offset": 17062,
+  "ptr": [
+   17058
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l280fb30d_1b98",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s006.lbn",
+  "offset": 7064,
+  "ptr": [
+   7060
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l280fb30d_1bf4",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s006.lbn",
+  "offset": 7156,
+  "ptr": [
+   7152
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l280fb30d_1dd2",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s006.lbn",
+  "offset": 7634,
+  "ptr": [
+   7630
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l280fb30d_1e25",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s006.lbn",
+  "offset": 7717,
+  "ptr": [
+   7713
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l280fb30d_1e31",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s006.lbn",
+  "offset": 7729,
+  "ptr": [
+   7725
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l280fb30d_42c7",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s006.lbn",
+  "offset": 17095,
+  "ptr": [
+   17091
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l280fb30d_4d0b",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s006.lbn",
+  "offset": 19723,
+  "ptr": [
+   19719
+  ],
+  "size": 196,
+  "max": null,
+  "box": "lbn",
+  "speaker": "森の住人",
+  "jp": "[TALK 森の住人][COL SYS_NAM]頑丈さ[COL SYS_DEF]ってすごく大事なんですよ。\n敵から受ける[COL SYS_NAM]物理ダメージ[COL SYS_DEF]を減らす効果があるんです。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l33c33933_1b77",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s007.lbn",
+  "offset": 7031,
+  "ptr": [
+   7027
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l33c33933_1bd3",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s007.lbn",
+  "offset": 7123,
+  "ptr": [
+   7119
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l33c33933_1db1",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s007.lbn",
+  "offset": 7601,
+  "ptr": [
+   7597
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l33c33933_1e04",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s007.lbn",
+  "offset": 7684,
+  "ptr": [
+   7680
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l33c33933_1e10",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s007.lbn",
+  "offset": 7696,
+  "ptr": [
+   7692
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l33c33933_42a6",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s007.lbn",
+  "offset": 17062,
+  "ptr": [
+   17058
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l1d5f9798_1b77",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s008.lbn",
+  "offset": 7031,
+  "ptr": [
+   7027
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l1d5f9798_1bd3",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s008.lbn",
+  "offset": 7123,
+  "ptr": [
+   7119
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l1d5f9798_1db1",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s008.lbn",
+  "offset": 7601,
+  "ptr": [
+   7597
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l1d5f9798_1e04",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s008.lbn",
+  "offset": 7684,
+  "ptr": [
+   7680
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l1d5f9798_1e10",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s008.lbn",
+  "offset": 7696,
+  "ptr": [
+   7692
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l1d5f9798_42a6",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s008.lbn",
+  "offset": 17062,
+  "ptr": [
+   17058
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l0e039f0c_1b98",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s009.lbn",
+  "offset": 7064,
+  "ptr": [
+   7060
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l0e039f0c_1bf4",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s009.lbn",
+  "offset": 7156,
+  "ptr": [
+   7152
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l0e039f0c_1dd2",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s009.lbn",
+  "offset": 7634,
+  "ptr": [
+   7630
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l0e039f0c_1e25",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s009.lbn",
+  "offset": 7717,
+  "ptr": [
+   7713
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l0e039f0c_1e31",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s009.lbn",
+  "offset": 7729,
+  "ptr": [
+   7725
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l0e039f0c_42c7",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s009.lbn",
+  "offset": 17095,
+  "ptr": [
+   17091
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l0e039f0c_4ac5",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s009.lbn",
+  "offset": 19141,
+  "ptr": [
+   19137
+  ],
+  "size": 100,
+  "max": null,
+  "box": "lbn",
+  "speaker": "森の住人",
+  "jp": "[TALK 森の住人]こんにちは。\nここは[COL SYS_NAM]ねんどろの森[COL SYS_DEF]です。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "la1d5dc93_1b77",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s010.lbn",
+  "offset": 7031,
+  "ptr": [
+   7027
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "la1d5dc93_1bd3",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s010.lbn",
+  "offset": 7123,
+  "ptr": [
+   7119
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "la1d5dc93_1db1",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s010.lbn",
+  "offset": 7601,
+  "ptr": [
+   7597
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "la1d5dc93_1e04",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s010.lbn",
+  "offset": 7684,
+  "ptr": [
+   7680
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "la1d5dc93_1e10",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s010.lbn",
+  "offset": 7696,
+  "ptr": [
+   7692
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "la1d5dc93_42a6",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s010.lbn",
+  "offset": 17062,
+  "ptr": [
+   17058
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld5d9c51b_1b77",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s011.lbn",
+  "offset": 7031,
+  "ptr": [
+   7027
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld5d9c51b_1bd3",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s011.lbn",
+  "offset": 7123,
+  "ptr": [
+   7119
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld5d9c51b_1db1",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s011.lbn",
+  "offset": 7601,
+  "ptr": [
+   7597
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld5d9c51b_1e04",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s011.lbn",
+  "offset": 7684,
+  "ptr": [
+   7680
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld5d9c51b_1e10",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s011.lbn",
+  "offset": 7696,
+  "ptr": [
+   7692
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld5d9c51b_42a6",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/st06_s011.lbn",
+  "offset": 17062,
+  "ptr": [
+   17058
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf56e07db_1af5",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/talk_00.lbn",
+  "offset": 6901,
+  "ptr": [
+   6897
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf56e07db_1b51",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/talk_00.lbn",
+  "offset": 6993,
+  "ptr": [
+   6989
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf56e07db_1d2f",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/talk_00.lbn",
+  "offset": 7471,
+  "ptr": [
+   7467
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf56e07db_1d82",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/talk_00.lbn",
+  "offset": 7554,
+  "ptr": [
+   7550
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf56e07db_1d8e",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/talk_00.lbn",
+  "offset": 7566,
+  "ptr": [
+   7562
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf56e07db_4224",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/talk_00.lbn",
+  "offset": 16932,
+  "ptr": [
+   16928
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf56e07db_58b8",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/talk_00.lbn",
+  "offset": 22712,
+  "ptr": [
+   22708
+  ],
+  "size": 134,
+  "max": null,
+  "box": "lbn",
+  "speaker": "イリヤ",
+  "jp": "[TALK_L イリヤ]おめでとう!\nここがゴールよ。\n3人揃って辿りつけたのは、\nあなたたちが初めてだわ。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf56e07db_59b5",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/talk_00.lbn",
+  "offset": 22965,
+  "ptr": [
+   22961
+  ],
+  "size": 83,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ミルヒ",
+  "jp": "[TALK_R ミルヒ]ということは、\n私たちが一番ということですか!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf56e07db_5a24",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/talk_00.lbn",
+  "offset": 23076,
+  "ptr": [
+   23072
+  ],
+  "size": 125,
+  "max": null,
+  "box": "lbn",
+  "speaker": "なのは",
+  "jp": "[TALK_R なのは]やったね、[COL SYS_CHR]ミルヒ[COL SYS_DEF]ちゃん、[COL SYS_CHR]ルイズ[COL SYS_DEF]ちゃん!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf56e07db_5aed",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/talk_00.lbn",
+  "offset": 23277,
+  "ptr": [
+   23273
+  ],
+  "size": 162,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ルイズ",
+  "jp": "[TALK_R ルイズ]わたしがいるんだし、当然よ!\n…じゃなくて、[COL SYS_CHR]イリヤ[COL SYS_DEF]に聞きたいことが\nあったんでしょ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf56e07db_5ba2",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/talk_00.lbn",
+  "offset": 23458,
+  "ptr": [
+   23454
+  ],
+  "size": 113,
+  "max": null,
+  "box": "lbn",
+  "speaker": "なのは",
+  "jp": "[TALK_R なのは]そうだった!\nあのね、[COL SYS_CHR]イリヤ[COL SYS_DEF]ちゃん……。\n実は……",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf56e07db_5c54",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/talk_00.lbn",
+  "offset": 23636,
+  "ptr": [
+   23632
+  ],
+  "size": 100,
+  "max": null,
+  "box": "lbn",
+  "speaker": "イリヤ",
+  "jp": "[TALK_L イリヤ]喜ぶのはまだ早いわ……。\nゲームはまだ終わってないもの。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf56e07db_5cd4",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/talk_00.lbn",
+  "offset": 23764,
+  "ptr": [
+   23760
+  ],
+  "size": 69,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ミルヒ",
+  "jp": "[TALK_R ミルヒ]え!?\n先ほど、ここがゴールだと……。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf56e07db_5d3e",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/talk_00.lbn",
+  "offset": 23870,
+  "ptr": [
+   23866
+  ],
+  "size": 141,
+  "max": null,
+  "box": "lbn",
+  "speaker": "イリヤ",
+  "jp": "[TALK_L イリヤ]そう。ここがゴールよ。\nでも、ゴールをくぐることができるのは、\n3人のうちひとりだけ。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf56e07db_5de7",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/talk_00.lbn",
+  "offset": 24039,
+  "ptr": [
+   24035
+  ],
+  "size": 76,
+  "max": null,
+  "box": "lbn",
+  "speaker": "なのは",
+  "jp": "[TALK_R なのは]ひとりだけ!?\nそんなルール、聞いてないよ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf56e07db_5e46",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/talk_00.lbn",
+  "offset": 24134,
+  "ptr": [
+   24130
+  ],
+  "size": 201,
+  "max": null,
+  "box": "lbn",
+  "speaker": "イリヤ",
+  "jp": "[TALK_L イリヤ]そうよね。話してないもの。\nでも、ここにたどり着くまでの試練は全て、\nあなたたちの中から勝ち抜くひとりを\n選び出すものだった。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf56e07db_5f22",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/talk_00.lbn",
+  "offset": 24354,
+  "ptr": [
+   24350
+  ],
+  "size": 193,
+  "max": null,
+  "box": "lbn",
+  "speaker": "イリヤ",
+  "jp": "[TALK_L イリヤ]それなのに、あなたたちは\n全ての試練を退け、\n3人でここにたどり着いてしまった……。\nじゃあ、ここで選ぶしかないじゃない。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf56e07db_5ff6",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/talk_00.lbn",
+  "offset": 24566,
+  "ptr": [
+   24562
+  ],
+  "size": 48,
+  "max": null,
+  "box": "lbn",
+  "speaker": "イリヤ",
+  "jp": "[TALK_L イリヤ]勝ち残る、ひとりを。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf56e07db_6042",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/talk_00.lbn",
+  "offset": 24642,
+  "ptr": [
+   24638
+  ],
+  "size": 100,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ルイズ",
+  "jp": "[TALK_R ルイズ]勝ち残るって、何よ!?\nまたくだらないクイズでも出すつもり?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf56e07db_60b9",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/talk_00.lbn",
+  "offset": 24761,
+  "ptr": [
+   24757
+  ],
+  "size": 91,
+  "max": null,
+  "box": "lbn",
+  "speaker": "イリヤ",
+  "jp": "[TALK_L イリヤ]もうゴール地点なんだし、\n単刀直入に言ってあげる。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf56e07db_6127",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/talk_00.lbn",
+  "offset": 24871,
+  "ptr": [
+   24867
+  ],
+  "size": 85,
+  "max": null,
+  "box": "lbn",
+  "speaker": "イリヤ",
+  "jp": "[TALK_L イリヤ]あなたたち、ここで戦いなさい!\n仲間同士、3人で!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf56e07db_618f",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/talk_00.lbn",
+  "offset": 24975,
+  "ptr": [
+   24971
+  ],
+  "size": 47,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ミルヒ",
+  "jp": "[TALK_R ミルヒ]戦う!?\nわたしたちが!?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf56e07db_61d1",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/talk_00.lbn",
+  "offset": 25041,
+  "ptr": [
+   25037
+  ],
+  "size": 106,
+  "max": null,
+  "box": "lbn",
+  "speaker": "イリヤ",
+  "jp": "[TALK_L イリヤ]そうよ!\nそして、勝ち残ったひとりを\n優勝だって認めてあげるわ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf56e07db_624e",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/talk_00.lbn",
+  "offset": 25166,
+  "ptr": [
+   25162
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ルイズ",
+  "jp": "[TALK_R ルイズ]優勝って、何?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf56e07db_6286",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/talk_00.lbn",
+  "offset": 25222,
+  "ptr": [
+   25218
+  ],
+  "size": 184,
+  "max": null,
+  "box": "lbn",
+  "speaker": "なのは",
+  "jp": "[TALK_R なのは]どうして!?\n3人チームで登録したゲームなのに、\nどうして戦わなきゃならないの!?\nどうしてひとりを決めなきゃならないの!?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf56e07db_6351",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/talk_00.lbn",
+  "offset": 25425,
+  "ptr": [
+   25421
+  ],
+  "size": 105,
+  "max": null,
+  "box": "lbn",
+  "speaker": "イリヤ",
+  "jp": "[TALK_L イリヤ]どうして……?\nそんなの、決まってるじゃない。\n見たいからよ。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf56e07db_63cd",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/talk_00.lbn",
+  "offset": 25549,
+  "ptr": [
+   25545
+  ],
+  "size": 51,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ミルヒ",
+  "jp": "[TALK_R ミルヒ]見たい?\n何をですか……?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf56e07db_6413",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/talk_00.lbn",
+  "offset": 25619,
+  "ptr": [
+   25615
+  ],
+  "size": 163,
+  "max": null,
+  "box": "lbn",
+  "speaker": "イリヤ",
+  "jp": "[TALK_L イリヤ]仲良しぶって3人そろってここまで来た\nあなたたちが、争いあって、傷つけあって、\n悲しむ姿が見たいのよ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf56e07db_64c9",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/talk_00.lbn",
+  "offset": 25801,
+  "ptr": [
+   25797
+  ],
+  "size": 57,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ミルヒ",
+  "jp": "[TALK_R ミルヒ]そ、そんな……!\nヒドイ……!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf56e07db_6515",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/talk_00.lbn",
+  "offset": 25877,
+  "ptr": [
+   25873
+  ],
+  "size": 134,
+  "max": null,
+  "box": "lbn",
+  "speaker": "イリヤ",
+  "jp": "[TALK_L イリヤ]そうそう。\nそんな顔がもっと見たいの。\nさあ、戦いなさい!\n最後のひとりになるまで!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf56e07db_65ae",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/talk_00.lbn",
+  "offset": 26030,
+  "ptr": [
+   26026
+  ],
+  "size": 113,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ルイズ",
+  "jp": "[TALK_R ルイズ]お断りよ!\n折角ここまで3人で来たのに、\n誰が戦ったりするもんですか!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf56e07db_6632",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/talk_00.lbn",
+  "offset": 26162,
+  "ptr": [
+   26158
+  ],
+  "size": 122,
+  "max": null,
+  "box": "lbn",
+  "speaker": "なのは",
+  "jp": "[TALK_R なのは]そうだね。\nゲーム大会は、みんなが笑顔になるために\n開かれるものだもの。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf56e07db_66bf",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/talk_00.lbn",
+  "offset": 26303,
+  "ptr": [
+   26299
+  ],
+  "size": 144,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ミルヒ",
+  "jp": "[TALK_R ミルヒ]それなのに、私たちが悲しむ姿が\n見たいだなんて……。\nイリヤさん。あなたは間違ってます!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf56e07db_6762",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/talk_00.lbn",
+  "offset": 26466,
+  "ptr": [
+   26462
+  ],
+  "size": 163,
+  "max": null,
+  "box": "lbn",
+  "speaker": "イリヤ",
+  "jp": "[TALK_L イリヤ]どこが?\nあなたたちの悲しむ顔をみて、\nわたしが笑顔になれるんだもの。\nとっても素敵なゲームじゃない。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf56e07db_6851",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/talk_00.lbn",
+  "offset": 26705,
+  "ptr": [
+   26701
+  ],
+  "size": 91,
+  "max": null,
+  "box": "lbn",
+  "speaker": "イリヤ",
+  "jp": "[TALK_L イリヤ]文句があるなら、\nチカラずくで戦ってもらうまでよ。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf56e07db_68bf",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/talk_00.lbn",
+  "offset": 26815,
+  "ptr": [
+   26811
+  ],
+  "size": 139,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ルイズ",
+  "jp": "[TALK_R ルイズ]望むところよ。\nあんたを倒して、わたしたち3人で\nこのゲーム大会をクリアしてみせるわ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf56e07db_695d",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/talk_00.lbn",
+  "offset": 26973,
+  "ptr": [
+   26969
+  ],
+  "size": 115,
+  "max": null,
+  "box": "lbn",
+  "speaker": "イリヤ",
+  "jp": "[TALK_L イリヤ]面白い!\nその鼻っ柱をへし折ったら、\nどんな顔をするのか、見ものだわ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf56e07db_69e3",
+  "source": "pkdata/script/main_scenario/ch01_mori02_main02.kpd::ch01_mori02_main02/talk_00.lbn",
+  "offset": 27107,
+  "ptr": [
+   27103
+  ],
+  "size": 61,
+  "max": null,
+  "box": "lbn",
+  "speaker": "なのは",
+  "jp": "[TALK_R なのは]わたしたちは、絶対に負けない!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ }
+]

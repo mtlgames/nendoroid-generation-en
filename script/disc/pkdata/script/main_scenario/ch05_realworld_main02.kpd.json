@@ -1,0 +1,2402 @@
+[
+ {
+  "id": "lc5fe06c7_1bbe",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s000.lbn",
+  "offset": 7102,
+  "ptr": [
+   7098
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc5fe06c7_1c1a",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s000.lbn",
+  "offset": 7194,
+  "ptr": [
+   7190
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc5fe06c7_1df8",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s000.lbn",
+  "offset": 7672,
+  "ptr": [
+   7668
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc5fe06c7_1e4b",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s000.lbn",
+  "offset": 7755,
+  "ptr": [
+   7751
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc5fe06c7_1e57",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s000.lbn",
+  "offset": 7767,
+  "ptr": [
+   7763
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc5fe06c7_42ed",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s000.lbn",
+  "offset": 17133,
+  "ptr": [
+   17129
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc8074ff3_1b77",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s001.lbn",
+  "offset": 7031,
+  "ptr": [
+   7027
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc8074ff3_1bd3",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s001.lbn",
+  "offset": 7123,
+  "ptr": [
+   7119
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc8074ff3_1db1",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s001.lbn",
+  "offset": 7601,
+  "ptr": [
+   7597
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc8074ff3_1e04",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s001.lbn",
+  "offset": 7684,
+  "ptr": [
+   7680
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc8074ff3_1e10",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s001.lbn",
+  "offset": 7696,
+  "ptr": [
+   7692
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc8074ff3_42a6",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s001.lbn",
+  "offset": 17062,
+  "ptr": [
+   17058
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lff4f1cbf_1b77",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s002.lbn",
+  "offset": 7031,
+  "ptr": [
+   7027
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lff4f1cbf_1bd3",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s002.lbn",
+  "offset": 7123,
+  "ptr": [
+   7119
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lff4f1cbf_1db1",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s002.lbn",
+  "offset": 7601,
+  "ptr": [
+   7597
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lff4f1cbf_1e04",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s002.lbn",
+  "offset": 7684,
+  "ptr": [
+   7680
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lff4f1cbf_1e10",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s002.lbn",
+  "offset": 7696,
+  "ptr": [
+   7692
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lff4f1cbf_42a6",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s002.lbn",
+  "offset": 17062,
+  "ptr": [
+   17058
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l790a42ac_2f6b",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s003.lbn",
+  "offset": 12139,
+  "ptr": [
+   12135
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l790a42ac_2fc7",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s003.lbn",
+  "offset": 12231,
+  "ptr": [
+   12227
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l790a42ac_31a5",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s003.lbn",
+  "offset": 12709,
+  "ptr": [
+   12705
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l790a42ac_31f8",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s003.lbn",
+  "offset": 12792,
+  "ptr": [
+   12788
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l790a42ac_3204",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s003.lbn",
+  "offset": 12804,
+  "ptr": [
+   12800
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l790a42ac_569a",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s003.lbn",
+  "offset": 22170,
+  "ptr": [
+   22166
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l790a42ac_5c78",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s003.lbn",
+  "offset": 23672,
+  "ptr": [
+   23668
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l790a42ac_5cd4",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s003.lbn",
+  "offset": 23764,
+  "ptr": [
+   23760
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l790a42ac_5eb2",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s003.lbn",
+  "offset": 24242,
+  "ptr": [
+   24238
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l790a42ac_5f05",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s003.lbn",
+  "offset": 24325,
+  "ptr": [
+   24321
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l790a42ac_5f11",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s003.lbn",
+  "offset": 24337,
+  "ptr": [
+   24333
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l790a42ac_83a7",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s003.lbn",
+  "offset": 33703,
+  "ptr": [
+   33699
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l3f1a7656_1b92",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s004.lbn",
+  "offset": 7058,
+  "ptr": [
+   7054
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l3f1a7656_1bee",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s004.lbn",
+  "offset": 7150,
+  "ptr": [
+   7146
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l3f1a7656_1dcc",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s004.lbn",
+  "offset": 7628,
+  "ptr": [
+   7624
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l3f1a7656_1e1f",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s004.lbn",
+  "offset": 7711,
+  "ptr": [
+   7707
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l3f1a7656_1e2b",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s004.lbn",
+  "offset": 7723,
+  "ptr": [
+   7719
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l3f1a7656_42c1",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s004.lbn",
+  "offset": 17089,
+  "ptr": [
+   17085
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l53094162_1b77",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s005.lbn",
+  "offset": 7031,
+  "ptr": [
+   7027
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l53094162_1bd3",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s005.lbn",
+  "offset": 7123,
+  "ptr": [
+   7119
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l53094162_1db1",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s005.lbn",
+  "offset": 7601,
+  "ptr": [
+   7597
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l53094162_1e04",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s005.lbn",
+  "offset": 7684,
+  "ptr": [
+   7680
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l53094162_1e10",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s005.lbn",
+  "offset": 7696,
+  "ptr": [
+   7692
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l53094162_42a6",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s005.lbn",
+  "offset": 17062,
+  "ptr": [
+   17058
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l33a403f9_1b77",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s006.lbn",
+  "offset": 7031,
+  "ptr": [
+   7027
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l33a403f9_1bd3",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s006.lbn",
+  "offset": 7123,
+  "ptr": [
+   7119
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l33a403f9_1db1",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s006.lbn",
+  "offset": 7601,
+  "ptr": [
+   7597
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l33a403f9_1e04",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s006.lbn",
+  "offset": 7684,
+  "ptr": [
+   7680
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l33a403f9_1e10",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s006.lbn",
+  "offset": 7696,
+  "ptr": [
+   7692
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l33a403f9_42a6",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s006.lbn",
+  "offset": 17062,
+  "ptr": [
+   17058
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "le1b9a378_1b77",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s007.lbn",
+  "offset": 7031,
+  "ptr": [
+   7027
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "le1b9a378_1bd3",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s007.lbn",
+  "offset": 7123,
+  "ptr": [
+   7119
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "le1b9a378_1db1",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s007.lbn",
+  "offset": 7601,
+  "ptr": [
+   7597
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "le1b9a378_1e04",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s007.lbn",
+  "offset": 7684,
+  "ptr": [
+   7680
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "le1b9a378_1e10",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s007.lbn",
+  "offset": 7696,
+  "ptr": [
+   7692
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "le1b9a378_42a6",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s007.lbn",
+  "offset": 17062,
+  "ptr": [
+   17058
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "le13cf79a_1b77",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s008.lbn",
+  "offset": 7031,
+  "ptr": [
+   7027
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "le13cf79a_1bd3",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s008.lbn",
+  "offset": 7123,
+  "ptr": [
+   7119
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "le13cf79a_1db1",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s008.lbn",
+  "offset": 7601,
+  "ptr": [
+   7597
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "le13cf79a_1e04",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s008.lbn",
+  "offset": 7684,
+  "ptr": [
+   7680
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "le13cf79a_1e10",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s008.lbn",
+  "offset": 7696,
+  "ptr": [
+   7692
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "le13cf79a_42a6",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s008.lbn",
+  "offset": 17062,
+  "ptr": [
+   17058
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l591c0381_1b77",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s009.lbn",
+  "offset": 7031,
+  "ptr": [
+   7027
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l591c0381_1bd3",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s009.lbn",
+  "offset": 7123,
+  "ptr": [
+   7119
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l591c0381_1db1",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s009.lbn",
+  "offset": 7601,
+  "ptr": [
+   7597
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l591c0381_1e04",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s009.lbn",
+  "offset": 7684,
+  "ptr": [
+   7680
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l591c0381_1e10",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s009.lbn",
+  "offset": 7696,
+  "ptr": [
+   7692
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l591c0381_42a6",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s009.lbn",
+  "offset": 17062,
+  "ptr": [
+   17058
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l44e779fe_1b77",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s010.lbn",
+  "offset": 7031,
+  "ptr": [
+   7027
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l44e779fe_1bd3",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s010.lbn",
+  "offset": 7123,
+  "ptr": [
+   7119
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l44e779fe_1db1",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s010.lbn",
+  "offset": 7601,
+  "ptr": [
+   7597
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l44e779fe_1e04",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s010.lbn",
+  "offset": 7684,
+  "ptr": [
+   7680
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l44e779fe_1e10",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s010.lbn",
+  "offset": 7696,
+  "ptr": [
+   7692
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l44e779fe_42a6",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s010.lbn",
+  "offset": 17062,
+  "ptr": [
+   17058
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l1bc30b96_1b77",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s011.lbn",
+  "offset": 7031,
+  "ptr": [
+   7027
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l1bc30b96_1bd3",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s011.lbn",
+  "offset": 7123,
+  "ptr": [
+   7119
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l1bc30b96_1db1",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s011.lbn",
+  "offset": 7601,
+  "ptr": [
+   7597
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l1bc30b96_1e04",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s011.lbn",
+  "offset": 7684,
+  "ptr": [
+   7680
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l1bc30b96_1e10",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s011.lbn",
+  "offset": 7696,
+  "ptr": [
+   7692
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l1bc30b96_42a6",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s011.lbn",
+  "offset": 17062,
+  "ptr": [
+   17058
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l1bc30b96_6431",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s011.lbn",
+  "offset": 25649,
+  "ptr": [
+   25645
+  ],
+  "size": 87,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ビステリー",
+  "jp": "[TALK ビステリー]自分と同じ姿の相手なのに、\n容赦ないわね……!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l1bc30b96_661b",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s011.lbn",
+  "offset": 26139,
+  "ptr": [
+   26135
+  ],
+  "size": 171,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "倒れたまま動かなくなった[COL SYS_CHR]偽フェイト[COL SYS_DEF]。\n集まった皆を前に、\n[COL SYS_CHR]フェイト[COL SYS_DEF]は語りだした……",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l1bc30b96_6823",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s011.lbn",
+  "offset": 26659,
+  "ptr": [
+   26655
+  ],
+  "size": 32,
+  "max": null,
+  "box": "lbn",
+  "speaker": "フェイト",
+  "jp": "[TALK フェイト]くっ……!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l1bc30b96_68a9",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s011.lbn",
+  "offset": 26793,
+  "ptr": [
+   26789
+  ],
+  "size": 62,
+  "max": null,
+  "box": "lbn",
+  "speaker": "みくる",
+  "jp": "[TALK みくる]ふえぇっ!?\nだだだ大丈夫ですか～?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l1bc30b96_68fa",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s011.lbn",
+  "offset": 26874,
+  "ptr": [
+   26870
+  ],
+  "size": 132,
+  "max": null,
+  "box": "lbn",
+  "speaker": "アルフ",
+  "jp": "[TALK アルフ]ネガクライ軍団との戦いで\n疲れてるのかもしれないね。\n少し休んでいた方がいいよ。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l1bc30b96_69a3",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s011.lbn",
+  "offset": 27043,
+  "ptr": [
+   27039
+  ],
+  "size": 65,
+  "max": null,
+  "box": "lbn",
+  "speaker": "フェイト",
+  "jp": "[TALK フェイト]大丈夫……。\nなんともないから。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l1bc30b96_6a00",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s011.lbn",
+  "offset": 27136,
+  "ptr": [
+   27132
+  ],
+  "size": 138,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ブラックゴールドソー",
+  "jp": "[TALK ブラックゴールドソー]無理をして足手まといになる方が\n迷惑なんだから。\nおとなしくしてなよ。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l1bc30b96_6ad3",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s011.lbn",
+  "offset": 27347,
+  "ptr": [
+   27343
+  ],
+  "size": 97,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ブラック★ロックシューター",
+  "jp": "[TALK ブラック★ロックシューター]そんな言い方はないんじゃないかな。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l1bc30b96_6b47",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s011.lbn",
+  "offset": 27463,
+  "ptr": [
+   27459
+  ],
+  "size": 99,
+  "max": null,
+  "box": "lbn",
+  "speaker": "フェイト",
+  "jp": "[TALK フェイト]いいえ……。\n彼女の言うとおりだ。\n少し休むことにする。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l1bc30b96_6bd5",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s011.lbn",
+  "offset": 27605,
+  "ptr": [
+   27601
+  ],
+  "size": 105,
+  "max": null,
+  "box": "lbn",
+  "speaker": "魔理沙",
+  "jp": "[TALK 魔理沙]ゆっくりしてな!\nわたしがいりゃあ、問題なしだぜ!\nてことで出発!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l1bc30b96_6cf7",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s011.lbn",
+  "offset": 27895,
+  "ptr": [
+   27891
+  ],
+  "size": 50,
+  "max": null,
+  "box": "lbn",
+  "speaker": "霊夢",
+  "jp": "[TALK 霊夢]彼女、本当に疲れかしらね?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l1bc30b96_6d45",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s011.lbn",
+  "offset": 27973,
+  "ptr": [
+   27969
+  ],
+  "size": 56,
+  "max": null,
+  "box": "lbn",
+  "speaker": "レミリア",
+  "jp": "[TALK レミリア]他に理由があるって言うの?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l1bc30b96_6d90",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s011.lbn",
+  "offset": 28048,
+  "ptr": [
+   28044
+  ],
+  "size": 81,
+  "max": null,
+  "box": "lbn",
+  "speaker": "霊夢",
+  "jp": "[TALK 霊夢]さあ。どうかしら。\nそのうちわかるんじゃないの?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l1bc30b96_6df4",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/st01_s011.lbn",
+  "offset": 28148,
+  "ptr": [
+   28144
+  ],
+  "size": 77,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_CHR]フェイト[COL SYS_DEF]がねんどろわーるどへ戻った",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l1922192a_1af5",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/talk_00.lbn",
+  "offset": 6901,
+  "ptr": [
+   6897
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l1922192a_1b51",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/talk_00.lbn",
+  "offset": 6993,
+  "ptr": [
+   6989
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l1922192a_1d2f",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/talk_00.lbn",
+  "offset": 7471,
+  "ptr": [
+   7467
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l1922192a_1d82",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/talk_00.lbn",
+  "offset": 7554,
+  "ptr": [
+   7550
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l1922192a_1d8e",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/talk_00.lbn",
+  "offset": 7566,
+  "ptr": [
+   7562
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l1922192a_4224",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/talk_00.lbn",
+  "offset": 16932,
+  "ptr": [
+   16928
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l1922192a_4b1a",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/talk_00.lbn",
+  "offset": 19226,
+  "ptr": [
+   19222
+  ],
+  "size": 65,
+  "max": null,
+  "box": "lbn",
+  "speaker": "フェイト",
+  "jp": "[TALK_R フェイト]見つけた。\n覚悟しなさい、偽物!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l1922192a_4bcd",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/talk_00.lbn",
+  "offset": 19405,
+  "ptr": [
+   19401
+  ],
+  "size": 113,
+  "max": null,
+  "box": "lbn",
+  "speaker": "偽フェイト",
+  "jp": "[TALK_L 偽フェイト]面倒くさい相手に見つかった……。\nでも、偽物はないんじゃない?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l1922192a_4c7e",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/talk_00.lbn",
+  "offset": 19582,
+  "ptr": [
+   19578
+  ],
+  "size": 115,
+  "max": null,
+  "box": "lbn",
+  "speaker": "偽フェイト",
+  "jp": "[TALK_L 偽フェイト]この体の方が本物……、いいえ、\nあなたの本体かもしれないのに。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l1922192a_4d54",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/talk_00.lbn",
+  "offset": 19796,
+  "ptr": [
+   19792
+  ],
+  "size": 84,
+  "max": null,
+  "box": "lbn",
+  "speaker": "フェイト",
+  "jp": "[TALK_R フェイト]わけのわからないことを……!\n正体を見せてっ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6c5f1a3c_1af5",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/talk_01.lbn",
+  "offset": 6901,
+  "ptr": [
+   6897
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6c5f1a3c_1b51",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/talk_01.lbn",
+  "offset": 6993,
+  "ptr": [
+   6989
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6c5f1a3c_1d2f",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/talk_01.lbn",
+  "offset": 7471,
+  "ptr": [
+   7467
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6c5f1a3c_1d82",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/talk_01.lbn",
+  "offset": 7554,
+  "ptr": [
+   7550
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6c5f1a3c_1d8e",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/talk_01.lbn",
+  "offset": 7566,
+  "ptr": [
+   7562
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6c5f1a3c_4224",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/talk_01.lbn",
+  "offset": 16932,
+  "ptr": [
+   16928
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6c5f1a3c_4e8c",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/talk_01.lbn",
+  "offset": 20108,
+  "ptr": [
+   20104
+  ],
+  "size": 46,
+  "max": null,
+  "box": "lbn",
+  "speaker": "フェイト",
+  "jp": "[TALK_R フェイト]この子は何者なの?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6c5f1a3c_4f23",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/talk_01.lbn",
+  "offset": 20259,
+  "ptr": [
+   20255
+  ],
+  "size": 153,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ビステリー",
+  "jp": "[TALK_L ビステリー]さあね。\nでも、最初からその姿だったわよ。\nどうしてあんたと同じ姿なのかは\nわからないわ。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6c5f1a3c_4ffa",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/talk_01.lbn",
+  "offset": 20474,
+  "ptr": [
+   20470
+  ],
+  "size": 130,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ビステリー",
+  "jp": "[TALK_L ビステリー]別の世界なのに全く同じ姿でいるなんて、\nどう考えても変だと思うわよねぇ。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6c5f1a3c_50b1",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/talk_01.lbn",
+  "offset": 20657,
+  "ptr": [
+   20653
+  ],
+  "size": 103,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ビステリー",
+  "jp": "[TALK_L ビステリー]だから言ったのよ。\nその子の方が本体かもしれないって。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6c5f1a3c_5156",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/talk_01.lbn",
+  "offset": 20822,
+  "ptr": [
+   20818
+  ],
+  "size": 96,
+  "max": null,
+  "box": "lbn",
+  "speaker": "フェイト",
+  "jp": "[TALK_R フェイト]そんなバカなことが……!\nちょっと、しっかりして……!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6c5f1a3c_51ef",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/talk_01.lbn",
+  "offset": 20975,
+  "ptr": [
+   20971
+  ],
+  "size": 60,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ぐま子",
+  "jp": "[TALK_R ぐま子]どうしたぐま?\n動かないぐまか?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6c5f1a3c_5247",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/talk_01.lbn",
+  "offset": 21063,
+  "ptr": [
+   21059
+  ],
+  "size": 109,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ビステリー",
+  "jp": "[TALK_L ビステリー]ウフフ。動かないわよ。\nそのままそこで、永久におネンネね。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6c5f1a3c_52c7",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/talk_01.lbn",
+  "offset": 21191,
+  "ptr": [
+   21187
+  ],
+  "size": 94,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ビステリー",
+  "jp": "[TALK_L ビステリー]でも平気。\n代わりなら、いくらでもあるんだから。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6c5f1a3c_5338",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/talk_01.lbn",
+  "offset": 21304,
+  "ptr": [
+   21300
+  ],
+  "size": 55,
+  "max": null,
+  "box": "lbn",
+  "speaker": "フェイト",
+  "jp": "[TALK_R フェイト]ま、まさか、この子……!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6c5f1a3c_538b",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/talk_01.lbn",
+  "offset": 21387,
+  "ptr": [
+   21383
+  ],
+  "size": 74,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ぐま子",
+  "jp": "[TALK_R ぐま子]し……!?\n死んじゃってるぐまーーーー!!!!!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6c5f1a3c_53e8",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/talk_01.lbn",
+  "offset": 21480,
+  "ptr": [
+   21476
+  ],
+  "size": 92,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ビステリー",
+  "jp": "[TALK_L ビステリー]ウフフフ!\nアハハハハハハ!!!\nじゃ～あねぇ～ん!!!!!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l12b8fc45_1af5",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/talk_02.lbn",
+  "offset": 6901,
+  "ptr": [
+   6897
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l12b8fc45_1b51",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/talk_02.lbn",
+  "offset": 6993,
+  "ptr": [
+   6989
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l12b8fc45_1d2f",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/talk_02.lbn",
+  "offset": 7471,
+  "ptr": [
+   7467
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l12b8fc45_1d82",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/talk_02.lbn",
+  "offset": 7554,
+  "ptr": [
+   7550
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l12b8fc45_1d8e",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/talk_02.lbn",
+  "offset": 7566,
+  "ptr": [
+   7562
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l12b8fc45_4224",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/talk_02.lbn",
+  "offset": 16932,
+  "ptr": [
+   16928
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l12b8fc45_50fc",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/talk_02.lbn",
+  "offset": 20732,
+  "ptr": [
+   20728
+  ],
+  "size": 42,
+  "max": null,
+  "box": "lbn",
+  "speaker": "フェイト",
+  "jp": "[TALK_R フェイト]これは人形よ。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l12b8fc45_519a",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/talk_02.lbn",
+  "offset": 20890,
+  "ptr": [
+   20886
+  ],
+  "size": 129,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ぐま子",
+  "jp": "[TALK_L ぐま子]えーっ!?\n人形だったぐまか!\nよかったぐまー。\n死んじゃったかと思ったぐまー……",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l12b8fc45_5250",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/talk_02.lbn",
+  "offset": 21072,
+  "ptr": [
+   21068
+  ],
+  "size": 146,
+  "max": null,
+  "box": "lbn",
+  "speaker": "フェイト",
+  "jp": "[TALK_R フェイト]私にそっくりな外見をしているけど、\n自分では動くことも喋ることもできない\nただの人形。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l12b8fc45_52fe",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/talk_02.lbn",
+  "offset": 21246,
+  "ptr": [
+   21242
+  ],
+  "size": 156,
+  "max": null,
+  "box": "lbn",
+  "speaker": "フェイト",
+  "jp": "[TALK_R フェイト]そして、\n代わりはいくらでもあると言っていた。\nその言葉の意味するところは、\nおそらく――――",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l12b8fc45_53bf",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/talk_02.lbn",
+  "offset": 21439,
+  "ptr": [
+   21435
+  ],
+  "size": 106,
+  "max": null,
+  "box": "lbn",
+  "speaker": "桜",
+  "jp": "[TALK_L 桜]他にもまだ、わたしたちにそっくりな\n人形があるってことですか……",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l12b8fc45_5458",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/talk_02.lbn",
+  "offset": 21592,
+  "ptr": [
+   21588
+  ],
+  "size": 116,
+  "max": null,
+  "box": "lbn",
+  "speaker": "デッドマスター",
+  "jp": "[TALK_L デッドマスター]でも、この世界の人たちが、\nどうして私たちの人形なんて……?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l12b8fc45_54e8",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/talk_02.lbn",
+  "offset": 21736,
+  "ptr": [
+   21732
+  ],
+  "size": 152,
+  "max": null,
+  "box": "lbn",
+  "speaker": "紅莉栖",
+  "jp": "[TALK_L 紅莉栖]この場合、この世界に人形があったから、\n私たちが生まれたと考えるのが\n妥当かもしれないわよ。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l12b8fc45_559c",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/talk_02.lbn",
+  "offset": 21916,
+  "ptr": [
+   21912
+  ],
+  "size": 61,
+  "max": null,
+  "box": "lbn",
+  "speaker": "フェイト",
+  "jp": "[TALK_R フェイト]あなたまでそんなことを……!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l12b8fc45_55fe",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/talk_02.lbn",
+  "offset": 22014,
+  "ptr": [
+   22010
+  ],
+  "size": 161,
+  "max": null,
+  "box": "lbn",
+  "speaker": "イリヤ",
+  "jp": "[TALK_L イリヤ]落ち着きなさい。わたしたちの世界は、\n外部からの笑顔のチカラで創りだされたって\n言われたじゃない。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l12b8fc45_56b2",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/talk_02.lbn",
+  "offset": 22194,
+  "ptr": [
+   22190
+  ],
+  "size": 135,
+  "max": null,
+  "box": "lbn",
+  "speaker": "イリヤ",
+  "jp": "[TALK_L イリヤ]それが本当なら、わたしたちも\n笑顔のチカラから生まれたものって\nことになるでしょ?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l12b8fc45_5755",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/talk_02.lbn",
+  "offset": 22357,
+  "ptr": [
+   22353
+  ],
+  "size": 213,
+  "max": null,
+  "box": "lbn",
+  "speaker": "凛",
+  "jp": "[TALK_L 凛]笑顔のチカラがこの世界から流れ込んでいる\nとすると、この人形に向けられた笑顔が、\nわたしたちを形作ったと考えても\nおかしくないってことね。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l12b8fc45_583d",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/talk_02.lbn",
+  "offset": 22589,
+  "ptr": [
+   22585
+  ],
+  "size": 51,
+  "max": null,
+  "box": "lbn",
+  "speaker": "フェイト",
+  "jp": "[TALK_R フェイト]そう、言われると……",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l12b8fc45_5883",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/talk_02.lbn",
+  "offset": 22659,
+  "ptr": [
+   22655
+  ],
+  "size": 125,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ぐま子",
+  "jp": "[TALK_R ぐま子]この世界の人たちの笑顔のチカラで\nぐま子たちが生まれたなんて、素敵ぐま～!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l12b8fc45_5935",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/talk_02.lbn",
+  "offset": 22837,
+  "ptr": [
+   22833
+  ],
+  "size": 86,
+  "max": null,
+  "box": "lbn",
+  "speaker": "まゆり",
+  "jp": "[TALK_L まゆり]本当に神様って感じだね。\nまゆしぃも感激だよ～!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld9a95c4c_1af5",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/talk_03.lbn",
+  "offset": 6901,
+  "ptr": [
+   6897
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld9a95c4c_1b51",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/talk_03.lbn",
+  "offset": 6993,
+  "ptr": [
+   6989
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld9a95c4c_1d2f",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/talk_03.lbn",
+  "offset": 7471,
+  "ptr": [
+   7467
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld9a95c4c_1d82",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/talk_03.lbn",
+  "offset": 7554,
+  "ptr": [
+   7550
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld9a95c4c_1d8e",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/talk_03.lbn",
+  "offset": 7566,
+  "ptr": [
+   7562
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld9a95c4c_4224",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/talk_03.lbn",
+  "offset": 16932,
+  "ptr": [
+   16928
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld9a95c4c_4c3a",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/talk_03.lbn",
+  "offset": 19514,
+  "ptr": [
+   19510
+  ],
+  "size": 159,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ハルヒ",
+  "jp": "[TALK_R ハルヒ]…ってことは、この世界には\nあたしたち全員分の人形が\nあるってことか……。\n聞き捨てならない話ね。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld9a95c4c_4d2a",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/talk_03.lbn",
+  "offset": 19754,
+  "ptr": [
+   19750
+  ],
+  "size": 184,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ミルヒ",
+  "jp": "[TALK_L ミルヒ]そして、[COL SYS_NAM]ネガクライ軍団[COL SYS_DEF]に利用されて、\n悪いことをしている……。\nいいえ、させられているんですね。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld9a95c4c_4dfe",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/talk_03.lbn",
+  "offset": 19966,
+  "ptr": [
+   19962
+  ],
+  "size": 168,
+  "max": null,
+  "box": "lbn",
+  "speaker": "なのは",
+  "jp": "[TALK_R なのは]お人形さんは、自分では動けないし、\n話せないかもしれないけど、\nきっと辛いと思う……。\n悲しいと思う……",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld9a95c4c_4ec2",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/talk_03.lbn",
+  "offset": 20162,
+  "ptr": [
+   20158
+  ],
+  "size": 116,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ルイズ",
+  "jp": "[TALK_L ルイズ]そうよね。\nこれ以上、わたしたちの分身に\n辛いことはさせられないわ。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld9a95c4c_4f86",
+  "source": "pkdata/script/main_scenario/ch05_realworld_main02.kpd::ch05_realworld_main02/talk_03.lbn",
+  "offset": 20358,
+  "ptr": [
+   20354
+  ],
+  "size": 59,
+  "max": null,
+  "box": "lbn",
+  "speaker": "セイバー",
+  "jp": "[TALK_R セイバー]いきましょう。\n皆を助けに!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ }
+]

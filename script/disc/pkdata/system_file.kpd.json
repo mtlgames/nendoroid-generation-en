@@ -1,0 +1,189 @@
+[
+ {
+  "id": "mf0e22a9c_20",
+  "source": "pkdata/system_file.kpd::msg/msg_systemmessage_00.mwm",
+  "offset": 196,
+  "ptr": [
+   32
+  ],
+  "message": 0,
+  "size": 4,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mf0e22a9c_30",
+  "source": "pkdata/system_file.kpd::msg/msg_systemmessage_00.mwm",
+  "offset": 200,
+  "ptr": [
+   48
+  ],
+  "message": 1,
+  "size": 6,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mf0e22a9c_40",
+  "source": "pkdata/system_file.kpd::msg/msg_systemmessage_00.mwm",
+  "offset": 206,
+  "ptr": [
+   64
+  ],
+  "message": 2,
+  "size": 20,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "オートロード中です。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mf0e22a9c_50",
+  "source": "pkdata/system_file.kpd::msg/msg_systemmessage_00.mwm",
+  "offset": 226,
+  "ptr": [
+   80
+  ],
+  "message": 3,
+  "size": 32,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "データの読み込みに失敗しました。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mf0e22a9c_60",
+  "source": "pkdata/system_file.kpd::msg/msg_systemmessage_00.mwm",
+  "offset": 258,
+  "ptr": [
+   96
+  ],
+  "message": 4,
+  "size": 310,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "1234567890123456789012345\n1234567890123456789012345\n1234567890123456789012345\n1234567890123456789012345\n1234567890123456789012345\n1234567890123456789012345",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mf0e22a9c_70",
+  "source": "pkdata/system_file.kpd::msg/msg_systemmessage_00.mwm",
+  "offset": 568,
+  "ptr": [
+   112
+  ],
+  "message": 5,
+  "size": 34,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "記録メディアをチェックしています。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mf0e22a9c_80",
+  "source": "pkdata/system_file.kpd::msg/msg_systemmessage_00.mwm",
+  "offset": 602,
+  "ptr": [
+   128
+  ],
+  "message": 6,
+  "size": 58,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "システムデータを作成しています。\nしばらくお待ちください。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mf0e22a9c_90",
+  "source": "pkdata/system_file.kpd::msg/msg_systemmessage_00.mwm",
+  "offset": 660,
+  "ptr": [
+   144
+  ],
+  "message": 7,
+  "size": 36,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "システムデータをチェックしています。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mf0e22a9c_a0",
+  "source": "pkdata/system_file.kpd::msg/msg_systemmessage_00.mwm",
+  "offset": 696,
+  "ptr": [
+   160
+  ],
+  "message": 8,
+  "size": 32,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "システムデータの更新を行います。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mf0e22a9c_b0",
+  "source": "pkdata/system_file.kpd::msg/msg_systemmessage_00.mwm",
+  "offset": 728,
+  "ptr": [
+   176
+  ],
+  "message": 9,
+  "size": 58,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "システムデータを保存しています。\nしばらくお待ちください。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mf0e22a9c_c0",
+  "source": "pkdata/system_file.kpd::msg/msg_systemmessage_00.mwm",
+  "offset": 786,
+  "ptr": [
+   192
+  ],
+  "message": 10,
+  "size": 86,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "データインストールを中止しますか?\n\n※中止すると、インストールデータは機能しません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ }
+]

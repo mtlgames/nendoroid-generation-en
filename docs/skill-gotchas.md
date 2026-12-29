@@ -2,6 +2,9 @@
 
 One line each: the reference file it belongs in, then the fact.
 
+- `references/pipeline.md` (Extract) — a Lua Unicode filter misses `[TALK ???]!` and a kana/kanji filter also misses `[TALK ???]……`. Include ASCII markup when classifying dialogue constants.
+- `references/platform-psp.md` (MWMS) — use the index record address for line IDs. A zero-length entry can share offset zero with a live entry. The second word of a DLC record is the pack number.
+
 - `references/platform-psp.md` (DPLK archives) — read alignment and TOC offset separately in each archive. The disc and DLC packs use 2048/2048, their nested KPDs use 16/64, and directory headers are always 2048 bytes.
 - `references/setup.md` (selfcheck): a game that opens on a Yes/No dialog fails `emu.py --selfcheck`: Start does nothing there, and Circle on "No" reopens the same dialog, so the frames match. `--mash-key left` moves the cursor and passes.
 - `references/platform-psp.md` (`scripts/gim.py`): docstring line 2 lists `to_rgba(img,data)` but the actual signature is `to_rgba(d, img)` (bytes first, `Img` second); also `1x1` swizzled `idx4` dummy placeholder GIMs raise `IndexError` in `to_rgba` / `roundtrip` because `unswizzle` expects a full 8-row padded block.

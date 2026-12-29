@@ -37,7 +37,7 @@ Known issues: <none known / see [Issues](../../issues)>.
 
 ## Build your own patched ROM
 
-Needs Python 3.12+ and your own dump of the Japanese game.
+Needs Python 3.12+ and your own dump of the Japanese game. Install the test and extraction dependencies with `python -m pip install pytest pyeboot==0.3.0`.
 
 ```sh
 git clone https://github.com/mtlgames/nendoroid-generation-en
@@ -45,7 +45,8 @@ cd nendoroid-generation-en
 # copy your dump to: rom/Nendoroid_Generation_JPN_PSP-Caravan.iso
 #   (816513024 bytes, SHA-1 bd436139bc9cbf149759f6d7ba99ccebf5802d19; the build refuses any other dump, see rom.sha1)
 python -X utf8 tools/build.py                          # -> build/nendoroid_generation_en.iso
-python -X utf8 tools/check.py                          # tests + text lint
+python -X utf8 tools/extract.py --check                # compare script/ with the original dump
+python -X utf8 tools/check.py                          # tests including text coverage
 ```
 
 ## Support

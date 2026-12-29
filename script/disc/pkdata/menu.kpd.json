@@ -1,0 +1,2756 @@
+[
+ {
+  "id": "mff3a8f60_20",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 1412,
+  "ptr": [
+   32
+  ],
+  "message": 0,
+  "size": 4,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "戻る",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_30",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 1416,
+  "ptr": [
+   48
+  ],
+  "message": 1,
+  "size": 4,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "決定",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_40",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 1420,
+  "ptr": [
+   64
+  ],
+  "message": 2,
+  "size": 10,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "キャラ選択",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_50",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 1430,
+  "ptr": [
+   80
+  ],
+  "message": 3,
+  "size": 12,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "キャラクター",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_60",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 1442,
+  "ptr": [
+   96
+  ],
+  "message": 4,
+  "size": 8,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "アイテム",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_70",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 1450,
+  "ptr": [
+   112
+  ],
+  "message": 5,
+  "size": 10,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ミッション",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_80",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 1460,
+  "ptr": [
+   128
+  ],
+  "message": 6,
+  "size": 10,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "オプション",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_90",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 1470,
+  "ptr": [
+   144
+  ],
+  "message": 7,
+  "size": 56,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "TIME [STR HOUR]:[STR MINUTE]",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_a0",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 1526,
+  "ptr": [
+   160
+  ],
+  "message": 8,
+  "size": 24,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "[STR MONEY]G",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_b0",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 1550,
+  "ptr": [
+   176
+  ],
+  "message": 9,
+  "size": 4,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "LV",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_c0",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 1554,
+  "ptr": [
+   192
+  ],
+  "message": 10,
+  "size": 12,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "次のLVまで",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_d0",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 1566,
+  "ptr": [
+   208
+  ],
+  "message": 11,
+  "size": 4,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "HP",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_e0",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 1570,
+  "ptr": [
+   224
+  ],
+  "message": 12,
+  "size": 18,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "Performer",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_f0",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 1588,
+  "ptr": [
+   240
+  ],
+  "message": 13,
+  "size": 6,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "攻撃力",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_100",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 1594,
+  "ptr": [
+   256
+  ],
+  "message": 14,
+  "size": 4,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "魅力",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_110",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 1598,
+  "ptr": [
+   272
+  ],
+  "message": 15,
+  "size": 6,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "防御力",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_120",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 1604,
+  "ptr": [
+   288
+  ],
+  "message": 16,
+  "size": 2,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "力",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_130",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 1606,
+  "ptr": [
+   304
+  ],
+  "message": 17,
+  "size": 6,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "可愛さ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_140",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 1612,
+  "ptr": [
+   320
+  ],
+  "message": 18,
+  "size": 6,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "頑丈さ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_150",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 1618,
+  "ptr": [
+   336
+  ],
+  "message": 19,
+  "size": 6,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "素早さ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_160",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 1624,
+  "ptr": [
+   352
+  ],
+  "message": 20,
+  "size": 2,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "心",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_170",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 1626,
+  "ptr": [
+   368
+  ],
+  "message": 21,
+  "size": 2,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "運",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_180",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 1628,
+  "ptr": [
+   384
+  ],
+  "message": 22,
+  "size": 106,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "キャラクタースキル　[COL SYS_GRE][STR TALENT_NAME][COL SYS_DEF]",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_190",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 1734,
+  "ptr": [
+   400
+  ],
+  "message": 23,
+  "size": 50,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "現在パーティーにいるキャラクターのパラメータです。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_1a0",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 1784,
+  "ptr": [
+   416
+  ],
+  "message": 24,
+  "size": 50,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "現在仲間になっているキャラクターのパラメータです。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_1b0",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 1834,
+  "ptr": [
+   432
+  ],
+  "message": 25,
+  "size": 4,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "武器",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_1c0",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 1838,
+  "ptr": [
+   448
+  ],
+  "message": 26,
+  "size": 8,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "トップス",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_1d0",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 1846,
+  "ptr": [
+   464
+  ],
+  "message": 27,
+  "size": 8,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ボトムス",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_1e0",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 1854,
+  "ptr": [
+   480
+  ],
+  "message": 28,
+  "size": 10,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "上下セット",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_1f0",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 1864,
+  "ptr": [
+   496
+  ],
+  "message": 29,
+  "size": 12,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "アクセサリ1",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_200",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 1876,
+  "ptr": [
+   512
+  ],
+  "message": 30,
+  "size": 12,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "アクセサリ2",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_210",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 1888,
+  "ptr": [
+   528
+  ],
+  "message": 31,
+  "size": 10,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "装備スキル",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_220",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 1898,
+  "ptr": [
+   544
+  ],
+  "message": 32,
+  "size": 4,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "装備",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_230",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 1902,
+  "ptr": [
+   560
+  ],
+  "message": 33,
+  "size": 6,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "基本技",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_240",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 1908,
+  "ptr": [
+   576
+  ],
+  "message": 34,
+  "size": 6,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "固有技",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_250",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 1914,
+  "ptr": [
+   592
+  ],
+  "message": 35,
+  "size": 6,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "合体技",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_260",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 1920,
+  "ptr": [
+   608
+  ],
+  "message": 36,
+  "size": 22,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "アイテム選択/装備一覧",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_270",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 1942,
+  "ptr": [
+   624
+  ],
+  "message": 37,
+  "size": 26,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "アイテムを持っていません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_280",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 1968,
+  "ptr": [
+   640
+  ],
+  "message": 38,
+  "size": 4,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "全員",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_290",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 1972,
+  "ptr": [
+   656
+  ],
+  "message": 39,
+  "size": 24,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "アイテムを使用しました。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_2a0",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 1996,
+  "ptr": [
+   672
+  ],
+  "message": 40,
+  "size": 8,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "装備変更",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_2b0",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 2004,
+  "ptr": [
+   688
+  ],
+  "message": 41,
+  "size": 12,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "メンバー変更",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_2c0",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 2016,
+  "ptr": [
+   704
+  ],
+  "message": 42,
+  "size": 10,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "モデル回転",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_2d0",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 2026,
+  "ptr": [
+   720
+  ],
+  "message": 43,
+  "size": 6,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ソート",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_2e0",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 2032,
+  "ptr": [
+   736
+  ],
+  "message": 44,
+  "size": 8,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "装備一覧",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_2f0",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 2040,
+  "ptr": [
+   752
+  ],
+  "message": 45,
+  "size": 10,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "スキル一覧",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_300",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 2050,
+  "ptr": [
+   768
+  ],
+  "message": 46,
+  "size": 14,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "(装備を外す)",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_310",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 2064,
+  "ptr": [
+   784
+  ],
+  "message": 47,
+  "size": 46,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "装備を変更するキャラクターを選択してください。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_320",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 2110,
+  "ptr": [
+   800
+  ],
+  "message": 48,
+  "size": 42,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "装備を変更するカテゴリを選択してください。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_330",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 2152,
+  "ptr": [
+   816
+  ],
+  "message": 49,
+  "size": 34,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "装備する装備品を選択してください。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_340",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 2186,
+  "ptr": [
+   832
+  ],
+  "message": 50,
+  "size": 28,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "現在発動中の装備スキルです。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_350",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 2214,
+  "ptr": [
+   848
+  ],
+  "message": 51,
+  "size": 10,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "アクセサリ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_360",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 2224,
+  "ptr": [
+   864
+  ],
+  "message": 52,
+  "size": 10,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ならべかえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_370",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 2234,
+  "ptr": [
+   880
+  ],
+  "message": 53,
+  "size": 10,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ステータス",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_380",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 2244,
+  "ptr": [
+   896
+  ],
+  "message": 54,
+  "size": 16,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "(キャラを外す)",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_390",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 2260,
+  "ptr": [
+   912
+  ],
+  "message": 55,
+  "size": 18,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "パーティーメンバー",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_3a0",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 2278,
+  "ptr": [
+   928
+  ],
+  "message": 56,
+  "size": 42,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "入れかえるキャラクターを選択してください。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_3b0",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 2320,
+  "ptr": [
+   944
+  ],
+  "message": 57,
+  "size": 50,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "パーティーに加えるキャラクターを選択してください。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_3c0",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 2370,
+  "ptr": [
+   960
+  ],
+  "message": 58,
+  "size": 44,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ならびかえるキャラクターを選択してください。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_3d0",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 2414,
+  "ptr": [
+   976
+  ],
+  "message": 59,
+  "size": 4,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "なし",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_3e0",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 2418,
+  "ptr": [
+   992
+  ],
+  "message": 60,
+  "size": 4,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_3f0",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 2422,
+  "ptr": [
+   1008
+  ],
+  "message": 61,
+  "size": 6,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_400",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 2428,
+  "ptr": [
+   1024
+  ],
+  "message": 62,
+  "size": 60,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "所持[NUM ITEM_NUM]([NUM EQ_NUM])",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_410",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 2488,
+  "ptr": [
+   1040
+  ],
+  "message": 63,
+  "size": 2,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "剣",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_420",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 2490,
+  "ptr": [
+   1056
+  ],
+  "message": 64,
+  "size": 2,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "銃",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_430",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 2492,
+  "ptr": [
+   1072
+  ],
+  "message": 65,
+  "size": 4,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "格闘",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_440",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 2496,
+  "ptr": [
+   1088
+  ],
+  "message": 66,
+  "size": 4,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "長物",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_450",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 2500,
+  "ptr": [
+   1104
+  ],
+  "message": 67,
+  "size": 2,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "杖",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_460",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 2502,
+  "ptr": [
+   1120
+  ],
+  "message": 68,
+  "size": 26,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "使う相手を選んでください。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_470",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 2528,
+  "ptr": [
+   1136
+  ],
+  "message": 69,
+  "size": 40,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "体力が[NUM UP_NUM]上がった!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_480",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 2568,
+  "ptr": [
+   1152
+  ],
+  "message": 70,
+  "size": 38,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "力が[NUM UP_NUM]上がった!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_490",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 2606,
+  "ptr": [
+   1168
+  ],
+  "message": 71,
+  "size": 42,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "可愛さが[NUM UP_NUM]上がった!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_4a0",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 2648,
+  "ptr": [
+   1184
+  ],
+  "message": 72,
+  "size": 42,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "頑丈さが[NUM UP_NUM]上がった!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_4b0",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 2690,
+  "ptr": [
+   1200
+  ],
+  "message": 73,
+  "size": 42,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "素早さが[NUM UP_NUM]上がった!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_4c0",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 2732,
+  "ptr": [
+   1216
+  ],
+  "message": 74,
+  "size": 38,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "心が[NUM UP_NUM]上がった!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_4d0",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 2770,
+  "ptr": [
+   1232
+  ],
+  "message": 75,
+  "size": 38,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "運が[NUM UP_NUM]上がった!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_4e0",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 2808,
+  "ptr": [
+   1248
+  ],
+  "message": 76,
+  "size": 50,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "クリスタルが[NUM REC_NUM]つ回復した!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_4f0",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 2858,
+  "ptr": [
+   1264
+  ],
+  "message": 77,
+  "size": 22,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ゴキゲン度が上がった!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_500",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 2880,
+  "ptr": [
+   1280
+  ],
+  "message": 78,
+  "size": 32,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "少しの間、敵と遭遇しなくなった!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_510",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 2912,
+  "ptr": [
+   1296
+  ],
+  "message": 79,
+  "size": 34,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "少しの間、敵と遭遇しやすくなった!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_520",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 2946,
+  "ptr": [
+   1312
+  ],
+  "message": 80,
+  "size": 28,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ダンジョンの入口へ戻ります!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_530",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 2974,
+  "ptr": [
+   1328
+  ],
+  "message": 81,
+  "size": 4,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "使う",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_540",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 2978,
+  "ptr": [
+   1344
+  ],
+  "message": 82,
+  "size": 58,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "[STR SKILL_NAME](Lv.[NUM LV])",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_550",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 3036,
+  "ptr": [
+   1360
+  ],
+  "message": 83,
+  "size": 96,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "※参加メンバー([STR CHARA_NAME_1])、([STR CHARA_NAME_2])",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_560",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 3132,
+  "ptr": [
+   1376
+  ],
+  "message": 84,
+  "size": 138,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "※参加メンバー([STR CHARA_NAME_1])、([STR CHARA_NAME_2])、([STR CHARA_NAME_3])",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_570",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 3270,
+  "ptr": [
+   1392
+  ],
+  "message": 85,
+  "size": 180,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "※参加メンバー([STR CHARA_NAME_1])、([STR CHARA_NAME_2])、([STR CHARA_NAME_3])、([STR CHARA_NAME_4])",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mff3a8f60_580",
+  "source": "pkdata/menu.kpd::msg/msg_mainmenu_00.mwm",
+  "offset": 3450,
+  "ptr": [
+   1408
+  ],
+  "message": 86,
+  "size": 14,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "装備スキル一覧",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m49152664_20",
+  "source": "pkdata/menu.kpd::msg/msg_missionmenu_00.mwm",
+  "offset": 484,
+  "ptr": [
+   32
+  ],
+  "message": 0,
+  "size": 10,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ミッション",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m49152664_30",
+  "source": "pkdata/menu.kpd::msg/msg_missionmenu_00.mwm",
+  "offset": 494,
+  "ptr": [
+   48
+  ],
+  "message": 1,
+  "size": 4,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "戻る",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m49152664_40",
+  "source": "pkdata/menu.kpd::msg/msg_missionmenu_00.mwm",
+  "offset": 498,
+  "ptr": [
+   64
+  ],
+  "message": 2,
+  "size": 4,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "決定",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m49152664_50",
+  "source": "pkdata/menu.kpd::msg/msg_missionmenu_00.mwm",
+  "offset": 502,
+  "ptr": [
+   80
+  ],
+  "message": 3,
+  "size": 8,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "依頼内容",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m49152664_60",
+  "source": "pkdata/menu.kpd::msg/msg_missionmenu_00.mwm",
+  "offset": 510,
+  "ptr": [
+   96
+  ],
+  "message": 4,
+  "size": 6,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "依頼人",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m49152664_70",
+  "source": "pkdata/menu.kpd::msg/msg_missionmenu_00.mwm",
+  "offset": 516,
+  "ptr": [
+   112
+  ],
+  "message": 5,
+  "size": 6,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "報酬:",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m49152664_80",
+  "source": "pkdata/menu.kpd::msg/msg_missionmenu_00.mwm",
+  "offset": 522,
+  "ptr": [
+   128
+  ],
+  "message": 6,
+  "size": 6,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "場所:",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m49152664_90",
+  "source": "pkdata/menu.kpd::msg/msg_missionmenu_00.mwm",
+  "offset": 528,
+  "ptr": [
+   144
+  ],
+  "message": 7,
+  "size": 6,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "条件:",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m49152664_a0",
+  "source": "pkdata/menu.kpd::msg/msg_missionmenu_00.mwm",
+  "offset": 534,
+  "ptr": [
+   160
+  ],
+  "message": 8,
+  "size": 6,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "対象:",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m49152664_b0",
+  "source": "pkdata/menu.kpd::msg/msg_missionmenu_00.mwm",
+  "offset": 540,
+  "ptr": [
+   176
+  ],
+  "message": 9,
+  "size": 4,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m49152664_c0",
+  "source": "pkdata/menu.kpd::msg/msg_missionmenu_00.mwm",
+  "offset": 544,
+  "ptr": [
+   192
+  ],
+  "message": 10,
+  "size": 6,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m49152664_d0",
+  "source": "pkdata/menu.kpd::msg/msg_missionmenu_00.mwm",
+  "offset": 550,
+  "ptr": [
+   208
+  ],
+  "message": 11,
+  "size": 38,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "[NUM REWARD_MONEY]G",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m49152664_e0",
+  "source": "pkdata/menu.kpd::msg/msg_missionmenu_00.mwm",
+  "offset": 588,
+  "ptr": [
+   224
+  ],
+  "message": 12,
+  "size": 36,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "[STR CHARA_NAME]必須",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m49152664_f0",
+  "source": "pkdata/menu.kpd::msg/msg_missionmenu_00.mwm",
+  "offset": 624,
+  "ptr": [
+   240
+  ],
+  "message": 13,
+  "size": 40,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "[STR CHARA_NAME]参加不可",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m49152664_100",
+  "source": "pkdata/menu.kpd::msg/msg_missionmenu_00.mwm",
+  "offset": 664,
+  "ptr": [
+   256
+  ],
+  "message": 14,
+  "size": 44,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "パーティ[NUM PARTY_MIN]人以上",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m49152664_110",
+  "source": "pkdata/menu.kpd::msg/msg_missionmenu_00.mwm",
+  "offset": 708,
+  "ptr": [
+   272
+  ],
+  "message": 15,
+  "size": 44,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "パーティ[NUM PARTY_MAX]人以下",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m49152664_120",
+  "source": "pkdata/menu.kpd::msg/msg_missionmenu_00.mwm",
+  "offset": 752,
+  "ptr": [
+   288
+  ],
+  "message": 16,
+  "size": 72,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "パーティ[NUM PARTY_MIN]～[NUM PARTY_MAX]人",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m49152664_130",
+  "source": "pkdata/menu.kpd::msg/msg_missionmenu_00.mwm",
+  "offset": 824,
+  "ptr": [
+   304
+  ],
+  "message": 17,
+  "size": 42,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "依頼を受けるミッションを選択してください。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m49152664_140",
+  "source": "pkdata/menu.kpd::msg/msg_missionmenu_00.mwm",
+  "offset": 866,
+  "ptr": [
+   320
+  ],
+  "message": 18,
+  "size": 28,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "このミッションを受けますか?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m49152664_150",
+  "source": "pkdata/menu.kpd::msg/msg_missionmenu_00.mwm",
+  "offset": 894,
+  "ptr": [
+   336
+  ],
+  "message": 19,
+  "size": 34,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "このミッションをリタイアしますか?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m49152664_160",
+  "source": "pkdata/menu.kpd::msg/msg_missionmenu_00.mwm",
+  "offset": 928,
+  "ptr": [
+   352
+  ],
+  "message": 20,
+  "size": 4,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "なし",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m49152664_170",
+  "source": "pkdata/menu.kpd::msg/msg_missionmenu_00.mwm",
+  "offset": 932,
+  "ptr": [
+   368
+  ],
+  "message": 21,
+  "size": 4,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "不明",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m49152664_180",
+  "source": "pkdata/menu.kpd::msg/msg_missionmenu_00.mwm",
+  "offset": 936,
+  "ptr": [
+   384
+  ],
+  "message": 22,
+  "size": 8,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "◆報酬◆",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m49152664_190",
+  "source": "pkdata/menu.kpd::msg/msg_missionmenu_00.mwm",
+  "offset": 944,
+  "ptr": [
+   400
+  ],
+  "message": 23,
+  "size": 18,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "◆経験値ボーナス◆",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m49152664_1a0",
+  "source": "pkdata/menu.kpd::msg/msg_missionmenu_00.mwm",
+  "offset": 962,
+  "ptr": [
+   416
+  ],
+  "message": 24,
+  "size": 64,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "[STR ITEM_NAME] ×[NUM ITEM_NUM]個",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m49152664_1b0",
+  "source": "pkdata/menu.kpd::msg/msg_missionmenu_00.mwm",
+  "offset": 1026,
+  "ptr": [
+   432
+  ],
+  "message": 25,
+  "size": 30,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "お金 [NUM MONEY]G",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m49152664_1c0",
+  "source": "pkdata/menu.kpd::msg/msg_missionmenu_00.mwm",
+  "offset": 1056,
+  "ptr": [
+   448
+  ],
+  "message": 26,
+  "size": 28,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "+[NUM EXP]ポイント",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m49152664_1d0",
+  "source": "pkdata/menu.kpd::msg/msg_missionmenu_00.mwm",
+  "offset": 1084,
+  "ptr": [
+   464
+  ],
+  "message": 27,
+  "size": 38,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "現在受注しているミッションの情報です。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m49152664_1e0",
+  "source": "pkdata/menu.kpd::msg/msg_missionmenu_00.mwm",
+  "offset": 1122,
+  "ptr": [
+   480
+  ],
+  "message": 28,
+  "size": 96,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "[STR TARGET_NAME] [NUM NOW_NUM]/[NUM TARGET_NUM]",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m8a752dd3_20",
+  "source": "pkdata/menu.kpd::msg/msg_talent_00.mwm",
+  "offset": 756,
+  "ptr": [
+   32
+  ],
+  "message": 0,
+  "size": 10,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "フェンサー",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m8a752dd3_30",
+  "source": "pkdata/menu.kpd::msg/msg_talent_00.mwm",
+  "offset": 766,
+  "ptr": [
+   48
+  ],
+  "message": 1,
+  "size": 16,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "チェーンマスター",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m8a752dd3_40",
+  "source": "pkdata/menu.kpd::msg/msg_talent_00.mwm",
+  "offset": 782,
+  "ptr": [
+   64
+  ],
+  "message": 2,
+  "size": 14,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "さくっとおやつ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m8a752dd3_50",
+  "source": "pkdata/menu.kpd::msg/msg_talent_00.mwm",
+  "offset": 796,
+  "ptr": [
+   80
+  ],
+  "message": 3,
+  "size": 14,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "スピードスター",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m8a752dd3_60",
+  "source": "pkdata/menu.kpd::msg/msg_talent_00.mwm",
+  "offset": 810,
+  "ptr": [
+   96
+  ],
+  "message": 4,
+  "size": 4,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "遠見",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m8a752dd3_70",
+  "source": "pkdata/menu.kpd::msg/msg_talent_00.mwm",
+  "offset": 814,
+  "ptr": [
+   112
+  ],
+  "message": 5,
+  "size": 8,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "全力全開",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m8a752dd3_80",
+  "source": "pkdata/menu.kpd::msg/msg_talent_00.mwm",
+  "offset": 822,
+  "ptr": [
+   128
+  ],
+  "message": 6,
+  "size": 8,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "緊急回避",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m8a752dd3_90",
+  "source": "pkdata/menu.kpd::msg/msg_talent_00.mwm",
+  "offset": 830,
+  "ptr": [
+   144
+  ],
+  "message": 7,
+  "size": 16,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "アイアンフィスト",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m8a752dd3_a0",
+  "source": "pkdata/menu.kpd::msg/msg_talent_00.mwm",
+  "offset": 846,
+  "ptr": [
+   160
+  ],
+  "message": 8,
+  "size": 8,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ガンナー",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m8a752dd3_b0",
+  "source": "pkdata/menu.kpd::msg/msg_talent_00.mwm",
+  "offset": 854,
+  "ptr": [
+   176
+  ],
+  "message": 9,
+  "size": 14,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ハードヒッター",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m8a752dd3_c0",
+  "source": "pkdata/menu.kpd::msg/msg_talent_00.mwm",
+  "offset": 868,
+  "ptr": [
+   192
+  ],
+  "message": 10,
+  "size": 4,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "急襲",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m8a752dd3_d0",
+  "source": "pkdata/menu.kpd::msg/msg_talent_00.mwm",
+  "offset": 872,
+  "ptr": [
+   208
+  ],
+  "message": 11,
+  "size": 8,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "絶好調!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m8a752dd3_e0",
+  "source": "pkdata/menu.kpd::msg/msg_talent_00.mwm",
+  "offset": 880,
+  "ptr": [
+   224
+  ],
+  "message": 12,
+  "size": 14,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "団長のカリスマ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m8a752dd3_f0",
+  "source": "pkdata/menu.kpd::msg/msg_talent_00.mwm",
+  "offset": 894,
+  "ptr": [
+   240
+  ],
+  "message": 13,
+  "size": 10,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "経験値操作",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m8a752dd3_100",
+  "source": "pkdata/menu.kpd::msg/msg_talent_00.mwm",
+  "offset": 904,
+  "ptr": [
+   256
+  ],
+  "message": 14,
+  "size": 10,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "癒しオーラ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m8a752dd3_110",
+  "source": "pkdata/menu.kpd::msg/msg_talent_00.mwm",
+  "offset": 914,
+  "ptr": [
+   272
+  ],
+  "message": 15,
+  "size": 8,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "うどん力",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m8a752dd3_120",
+  "source": "pkdata/menu.kpd::msg/msg_talent_00.mwm",
+  "offset": 922,
+  "ptr": [
+   288
+  ],
+  "message": 16,
+  "size": 10,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "助手の分析",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m8a752dd3_130",
+  "source": "pkdata/menu.kpd::msg/msg_talent_00.mwm",
+  "offset": 932,
+  "ptr": [
+   304
+  ],
+  "message": 17,
+  "size": 16,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "トゥットゥルー♪",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m8a752dd3_140",
+  "source": "pkdata/menu.kpd::msg/msg_talent_00.mwm",
+  "offset": 948,
+  "ptr": [
+   320
+  ],
+  "message": 18,
+  "size": 12,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "賽銭取り立て",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m8a752dd3_150",
+  "source": "pkdata/menu.kpd::msg/msg_talent_00.mwm",
+  "offset": 960,
+  "ptr": [
+   336
+  ],
+  "message": 19,
+  "size": 16,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "マジックユーザー",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m8a752dd3_160",
+  "source": "pkdata/menu.kpd::msg/msg_talent_00.mwm",
+  "offset": 976,
+  "ptr": [
+   352
+  ],
+  "message": 20,
+  "size": 8,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "命運操作",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m8a752dd3_170",
+  "source": "pkdata/menu.kpd::msg/msg_talent_00.mwm",
+  "offset": 984,
+  "ptr": [
+   368
+  ],
+  "message": 21,
+  "size": 4,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "歌姫",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m8a752dd3_180",
+  "source": "pkdata/menu.kpd::msg/msg_talent_00.mwm",
+  "offset": 988,
+  "ptr": [
+   384
+  ],
+  "message": 22,
+  "size": 16,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "アイテムブースト",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m8a752dd3_190",
+  "source": "pkdata/menu.kpd::msg/msg_talent_00.mwm",
+  "offset": 1004,
+  "ptr": [
+   400
+  ],
+  "message": 23,
+  "size": 50,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "【剣】スキル技の\n【クリティカル率】がアップする。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m8a752dd3_1a0",
+  "source": "pkdata/menu.kpd::msg/msg_talent_00.mwm",
+  "offset": 1054,
+  "ptr": [
+   416
+  ],
+  "message": 24,
+  "size": 54,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "集中攻撃使用時の\nコスチュームGET確率がアップする。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m8a752dd3_1b0",
+  "source": "pkdata/menu.kpd::msg/msg_talent_00.mwm",
+  "offset": 1108,
+  "ptr": [
+   432
+  ],
+  "message": 25,
+  "size": 58,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "戦闘中のターン終了時に、\n味方全員のHPがすこし回復する。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m8a752dd3_1c0",
+  "source": "pkdata/menu.kpd::msg/msg_talent_00.mwm",
+  "offset": 1166,
+  "ptr": [
+   448
+  ],
+  "message": 26,
+  "size": 72,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "先制攻撃率がアップし不意打ちを無効化。\nさらに「逃げる」が必ず成功する。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m8a752dd3_1d0",
+  "source": "pkdata/menu.kpd::msg/msg_talent_00.mwm",
+  "offset": 1238,
+  "ptr": [
+   464
+  ],
+  "message": 27,
+  "size": 68,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "戦闘中、1ターン経過するたびに、\n味方全体の【命中率】がアップする。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m8a752dd3_1e0",
+  "source": "pkdata/menu.kpd::msg/msg_talent_00.mwm",
+  "offset": 1306,
+  "ptr": [
+   480
+  ],
+  "message": 28,
+  "size": 64,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "戦闘中、HPが少なくなると、\n攻撃で与えるダメージがアップする。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m8a752dd3_1f0",
+  "source": "pkdata/menu.kpd::msg/msg_talent_00.mwm",
+  "offset": 1370,
+  "ptr": [
+   496
+  ],
+  "message": 29,
+  "size": 54,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "戦闘中、HPが少なくなると、\n【素早さ】がアップする。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m8a752dd3_200",
+  "source": "pkdata/menu.kpd::msg/msg_talent_00.mwm",
+  "offset": 1424,
+  "ptr": [
+   512
+  ],
+  "message": 30,
+  "size": 52,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "【格闘】スキル技の\n【クリティカル率】がアップする。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m8a752dd3_210",
+  "source": "pkdata/menu.kpd::msg/msg_talent_00.mwm",
+  "offset": 1476,
+  "ptr": [
+   528
+  ],
+  "message": 31,
+  "size": 50,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "【銃】スキル技の\n【クリティカル率】がアップする。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m8a752dd3_220",
+  "source": "pkdata/menu.kpd::msg/msg_talent_00.mwm",
+  "offset": 1526,
+  "ptr": [
+   544
+  ],
+  "message": 32,
+  "size": 52,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "【長物】スキル技の\n【クリティカル率】がアップする。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m8a752dd3_230",
+  "source": "pkdata/menu.kpd::msg/msg_talent_00.mwm",
+  "offset": 1578,
+  "ptr": [
+   560
+  ],
+  "message": 33,
+  "size": 50,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "フルパワー!状態の時に、\n【素早さ】がアップする。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m8a752dd3_240",
+  "source": "pkdata/menu.kpd::msg/msg_talent_00.mwm",
+  "offset": 1628,
+  "ptr": [
+   576
+  ],
+  "message": 34,
+  "size": 58,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "フルパワー!状態の時、\n攻撃で与えるダメージがアップする。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m8a752dd3_250",
+  "source": "pkdata/menu.kpd::msg/msg_talent_00.mwm",
+  "offset": 1686,
+  "ptr": [
+   592
+  ],
+  "message": 35,
+  "size": 72,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "戦闘中、味方全員の能力がアップする。\nハルヒのゴキゲン度で数値は変わる。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m8a752dd3_260",
+  "source": "pkdata/menu.kpd::msg/msg_talent_00.mwm",
+  "offset": 1758,
+  "ptr": [
+   608
+  ],
+  "message": 36,
+  "size": 32,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "戦闘後にもらえる経験値が増える。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m8a752dd3_270",
+  "source": "pkdata/menu.kpd::msg/msg_talent_00.mwm",
+  "offset": 1790,
+  "ptr": [
+   624
+  ],
+  "message": 37,
+  "size": 50,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "戦闘中、味方全員の\nクリスタル回復値がアップする。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m8a752dd3_280",
+  "source": "pkdata/menu.kpd::msg/msg_talent_00.mwm",
+  "offset": 1840,
+  "ptr": [
+   640
+  ],
+  "message": 38,
+  "size": 62,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "戦闘中、HPが少なくなると\n敵から受けるダメージが少なくなる。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m8a752dd3_290",
+  "source": "pkdata/menu.kpd::msg/msg_talent_00.mwm",
+  "offset": 1902,
+  "ptr": [
+   656
+  ],
+  "message": 39,
+  "size": 74,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "戦闘中、1ターン経過するたびに\n味方全体の【クリティカル率】がアップする。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m8a752dd3_2a0",
+  "source": "pkdata/menu.kpd::msg/msg_talent_00.mwm",
+  "offset": 1976,
+  "ptr": [
+   672
+  ],
+  "message": 40,
+  "size": 46,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "戦闘終了後、\nアイテムを入手する確率が上がる。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m8a752dd3_2b0",
+  "source": "pkdata/menu.kpd::msg/msg_talent_00.mwm",
+  "offset": 2022,
+  "ptr": [
+   688
+  ],
+  "message": 41,
+  "size": 34,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "戦闘終了後にもらえるお金が増える。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m8a752dd3_2c0",
+  "source": "pkdata/menu.kpd::msg/msg_talent_00.mwm",
+  "offset": 2056,
+  "ptr": [
+   704
+  ],
+  "message": 42,
+  "size": 50,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "【杖】スキル技の\n【クリティカル率】がアップする。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m8a752dd3_2d0",
+  "source": "pkdata/menu.kpd::msg/msg_talent_00.mwm",
+  "offset": 2106,
+  "ptr": [
+   720
+  ],
+  "message": 43,
+  "size": 76,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "戦闘中、味方全員の【運】をアップする。\nレミリアのゴキゲン度で数値が変わる。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m8a752dd3_2e0",
+  "source": "pkdata/menu.kpd::msg/msg_talent_00.mwm",
+  "offset": 2182,
+  "ptr": [
+   736
+  ],
+  "message": 44,
+  "size": 38,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "テンションゲージの増加量がアップする。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m8a752dd3_2f0",
+  "source": "pkdata/menu.kpd::msg/msg_talent_00.mwm",
+  "offset": 2220,
+  "ptr": [
+   752
+  ],
+  "message": 45,
+  "size": 54,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "戦闘中に使用した、\n回復アイテムの回復量がアップする。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ }
+]

@@ -1,0 +1,658 @@
+[
+ {
+  "id": "ld46d21d4_1bc5",
+  "source": "pkdata/script/sub_mission/submission42.kpd::submission42/st05_s000.lbn",
+  "offset": 7109,
+  "ptr": [
+   7105
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld46d21d4_1c21",
+  "source": "pkdata/script/sub_mission/submission42.kpd::submission42/st05_s000.lbn",
+  "offset": 7201,
+  "ptr": [
+   7197
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld46d21d4_1dff",
+  "source": "pkdata/script/sub_mission/submission42.kpd::submission42/st05_s000.lbn",
+  "offset": 7679,
+  "ptr": [
+   7675
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld46d21d4_1e52",
+  "source": "pkdata/script/sub_mission/submission42.kpd::submission42/st05_s000.lbn",
+  "offset": 7762,
+  "ptr": [
+   7758
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld46d21d4_1e5e",
+  "source": "pkdata/script/sub_mission/submission42.kpd::submission42/st05_s000.lbn",
+  "offset": 7774,
+  "ptr": [
+   7770
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld46d21d4_42f4",
+  "source": "pkdata/script/sub_mission/submission42.kpd::submission42/st05_s000.lbn",
+  "offset": 17140,
+  "ptr": [
+   17136
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld46d21d4_4b48",
+  "source": "pkdata/script/sub_mission/submission42.kpd::submission42/st05_s000.lbn",
+  "offset": 19272,
+  "ptr": [
+   19268
+  ],
+  "size": 113,
+  "max": null,
+  "box": "lbn",
+  "speaker": "シスター",
+  "jp": "[TALK シスター]ここは[COL SYS_NAM]神殿[COL SYS_DEF]です。\nあなたもお祈りに来たのですか?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld46d21d4_54c7",
+  "source": "pkdata/script/sub_mission/submission42.kpd::submission42/st05_s000.lbn",
+  "offset": 21703,
+  "ptr": [
+   21699
+  ],
+  "size": 85,
+  "max": null,
+  "box": "lbn",
+  "speaker": "シスター",
+  "jp": "[TALK シスター]依頼を受けてくださり、ありがとうございます。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld46d21d4_554b",
+  "source": "pkdata/script/sub_mission/submission42.kpd::submission42/st05_s000.lbn",
+  "offset": 21835,
+  "ptr": [
+   21831
+  ],
+  "size": 128,
+  "max": null,
+  "box": "lbn",
+  "speaker": "シスター",
+  "jp": "[TALK シスター]実は、古代人が作ったと思われる\n古の装置が何かのひょうしに作動してしまい、",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld46d21d4_55de",
+  "source": "pkdata/script/sub_mission/submission42.kpd::submission42/st05_s000.lbn",
+  "offset": 21982,
+  "ptr": [
+   21978
+  ],
+  "size": 118,
+  "max": null,
+  "box": "lbn",
+  "speaker": "シスター",
+  "jp": "[TALK シスター][COL SYS_NAM]「無限回廊」[COL SYS_DEF]という\n時空のねじれが発生したんです。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld46d21d4_5687",
+  "source": "pkdata/script/sub_mission/submission42.kpd::submission42/st05_s000.lbn",
+  "offset": 22151,
+  "ptr": [
+   22147
+  ],
+  "size": 139,
+  "max": null,
+  "box": "lbn",
+  "speaker": "シスター",
+  "jp": "[TALK シスター][COL SYS_NAM]「無限回廊」[COL SYS_DEF]のせいで\n入口と出口がぐちゃぐちゃになってしまって…",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld46d21d4_572e",
+  "source": "pkdata/script/sub_mission/submission42.kpd::submission42/st05_s000.lbn",
+  "offset": 22318,
+  "ptr": [
+   22314
+  ],
+  "size": 131,
+  "max": null,
+  "box": "lbn",
+  "speaker": "シスター",
+  "jp": "[TALK シスター]古代人の残した伝承では、\n各エリアの出入口に立っているモンスターと戦った際、",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld46d21d4_57c4",
+  "source": "pkdata/script/sub_mission/submission42.kpd::submission42/st05_s000.lbn",
+  "offset": 22468,
+  "ptr": [
+   22464
+  ],
+  "size": 131,
+  "max": null,
+  "box": "lbn",
+  "speaker": "シスター",
+  "jp": "[TALK シスター]他のモンスターとは違う敵が出てきたら\nそこが正しいルートだと記されています。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld46d21d4_585a",
+  "source": "pkdata/script/sub_mission/submission42.kpd::submission42/st05_s000.lbn",
+  "offset": 22618,
+  "ptr": [
+   22614
+  ],
+  "size": 128,
+  "max": null,
+  "box": "lbn",
+  "speaker": "シスター",
+  "jp": "[TALK シスター]そして、そのルートをたどった先にいる\n敵を倒せば、わざわいは断たれる…と。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld46d21d4_58ed",
+  "source": "pkdata/script/sub_mission/submission42.kpd::submission42/st05_s000.lbn",
+  "offset": 22765,
+  "ptr": [
+   22761
+  ],
+  "size": 179,
+  "max": null,
+  "box": "lbn",
+  "speaker": "シスター",
+  "jp": "[TALK シスター]おねがいします。\n[COL SYS_NAM]「無限回廊」[COL SYS_DEF]発生の原因を断ち、\n[COL SYS_NAM]神殿[COL SYS_DEF]を元に戻してください!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld46d21d4_5b80",
+  "source": "pkdata/script/sub_mission/submission42.kpd::submission42/st05_s000.lbn",
+  "offset": 23424,
+  "ptr": [
+   23420
+  ],
+  "size": 183,
+  "max": null,
+  "box": "lbn",
+  "speaker": "シスター",
+  "jp": "[TALK シスター]わざわいの元となっている敵の元へ\nたどり着くには、敵と戦闘を行い、\n特殊な敵がいるルートを進むしかないようです。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld46d21d4_5c4d",
+  "source": "pkdata/script/sub_mission/submission42.kpd::submission42/st05_s000.lbn",
+  "offset": 23629,
+  "ptr": [
+   23625
+  ],
+  "size": 58,
+  "max": null,
+  "box": "lbn",
+  "speaker": "シスター",
+  "jp": "[TALK シスター]よろしくお願いいたします。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l3421aef0_1bf5",
+  "source": "pkdata/script/sub_mission/submission42.kpd::submission42/st05_s003.lbn",
+  "offset": 7157,
+  "ptr": [
+   7153
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l3421aef0_1c51",
+  "source": "pkdata/script/sub_mission/submission42.kpd::submission42/st05_s003.lbn",
+  "offset": 7249,
+  "ptr": [
+   7245
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l3421aef0_1e2f",
+  "source": "pkdata/script/sub_mission/submission42.kpd::submission42/st05_s003.lbn",
+  "offset": 7727,
+  "ptr": [
+   7723
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l3421aef0_1e82",
+  "source": "pkdata/script/sub_mission/submission42.kpd::submission42/st05_s003.lbn",
+  "offset": 7810,
+  "ptr": [
+   7806
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l3421aef0_1e8e",
+  "source": "pkdata/script/sub_mission/submission42.kpd::submission42/st05_s003.lbn",
+  "offset": 7822,
+  "ptr": [
+   7818
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l3421aef0_4324",
+  "source": "pkdata/script/sub_mission/submission42.kpd::submission42/st05_s003.lbn",
+  "offset": 17188,
+  "ptr": [
+   17184
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l91008f7c_1bd4",
+  "source": "pkdata/script/sub_mission/submission42.kpd::submission42/st05_s007.lbn",
+  "offset": 7124,
+  "ptr": [
+   7120
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l91008f7c_1c30",
+  "source": "pkdata/script/sub_mission/submission42.kpd::submission42/st05_s007.lbn",
+  "offset": 7216,
+  "ptr": [
+   7212
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l91008f7c_1e0e",
+  "source": "pkdata/script/sub_mission/submission42.kpd::submission42/st05_s007.lbn",
+  "offset": 7694,
+  "ptr": [
+   7690
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l91008f7c_1e61",
+  "source": "pkdata/script/sub_mission/submission42.kpd::submission42/st05_s007.lbn",
+  "offset": 7777,
+  "ptr": [
+   7773
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l91008f7c_1e6d",
+  "source": "pkdata/script/sub_mission/submission42.kpd::submission42/st05_s007.lbn",
+  "offset": 7789,
+  "ptr": [
+   7785
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l91008f7c_4303",
+  "source": "pkdata/script/sub_mission/submission42.kpd::submission42/st05_s007.lbn",
+  "offset": 17155,
+  "ptr": [
+   17151
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ladde479a_1b98",
+  "source": "pkdata/script/sub_mission/submission42.kpd::submission42/st05_s011.lbn",
+  "offset": 7064,
+  "ptr": [
+   7060
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ladde479a_1bf4",
+  "source": "pkdata/script/sub_mission/submission42.kpd::submission42/st05_s011.lbn",
+  "offset": 7156,
+  "ptr": [
+   7152
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ladde479a_1dd2",
+  "source": "pkdata/script/sub_mission/submission42.kpd::submission42/st05_s011.lbn",
+  "offset": 7634,
+  "ptr": [
+   7630
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ladde479a_1e25",
+  "source": "pkdata/script/sub_mission/submission42.kpd::submission42/st05_s011.lbn",
+  "offset": 7717,
+  "ptr": [
+   7713
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ladde479a_1e31",
+  "source": "pkdata/script/sub_mission/submission42.kpd::submission42/st05_s011.lbn",
+  "offset": 7729,
+  "ptr": [
+   7725
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ladde479a_42c7",
+  "source": "pkdata/script/sub_mission/submission42.kpd::submission42/st05_s011.lbn",
+  "offset": 17095,
+  "ptr": [
+   17091
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ladde479a_4f86",
+  "source": "pkdata/script/sub_mission/submission42.kpd::submission42/st05_s011.lbn",
+  "offset": 20358,
+  "ptr": [
+   20354
+  ],
+  "size": 133,
+  "max": null,
+  "box": "lbn",
+  "speaker": "シスター",
+  "jp": "[TALK シスター]許さない……!\nこの[COL SYS_NAM]神殿[COL SYS_DEF]は私のもの!!\n勝手に入ってこないで……!!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ladde479a_518c",
+  "source": "pkdata/script/sub_mission/submission42.kpd::submission42/st05_s011.lbn",
+  "offset": 20876,
+  "ptr": [
+   20872
+  ],
+  "size": 46,
+  "max": null,
+  "box": "lbn",
+  "speaker": "シスター",
+  "jp": "[TALK シスター]先ほどの方は……。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ladde479a_5201",
+  "source": "pkdata/script/sub_mission/submission42.kpd::submission42/st05_s011.lbn",
+  "offset": 20993,
+  "ptr": [
+   20989
+  ],
+  "size": 139,
+  "max": null,
+  "box": "lbn",
+  "speaker": "シスター",
+  "jp": "[TALK シスター]どうやら、はるか昔に\nこの[COL SYS_NAM]神殿[COL SYS_DEF]を守っていたシスターのようですね。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ladde479a_529f",
+  "source": "pkdata/script/sub_mission/submission42.kpd::submission42/st05_s011.lbn",
+  "offset": 21151,
+  "ptr": [
+   21147
+  ],
+  "size": 122,
+  "max": null,
+  "box": "lbn",
+  "speaker": "シスター",
+  "jp": "[TALK シスター]時空のねじれのせいで、\n彼女の思念のみ具現化してしまったんでしょう…。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ladde479a_532c",
+  "source": "pkdata/script/sub_mission/submission42.kpd::submission42/st05_s011.lbn",
+  "offset": 21292,
+  "ptr": [
+   21288
+  ],
+  "size": 112,
+  "max": null,
+  "box": "lbn",
+  "speaker": "シスター",
+  "jp": "[TALK シスター]ともかく、これで\n[COL SYS_NAM]神殿[COL SYS_DEF]の異変はおさまりました。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ladde479a_53af",
+  "source": "pkdata/script/sub_mission/submission42.kpd::submission42/st05_s011.lbn",
+  "offset": 21423,
+  "ptr": [
+   21419
+  ],
+  "size": 55,
+  "max": null,
+  "box": "lbn",
+  "speaker": "シスター",
+  "jp": "[TALK シスター]ありがとうございました。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ }
+]

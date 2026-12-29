@@ -7,11 +7,25 @@ All in-game text comes from **three** clean, uncompressed sources. No Japanese t
 | Source | Format | Encoding | Files (Disc) | Total Strings | Unique Strings | DLC Extras (`01`–`11`) |
 |---|---|---|---:|---:|---:|---|
 | `.mwm` (`MWMS`) | Indexed binary table | UTF-16LE | 144 | 5,416 | 3,315 | 22 strings (11 files) |
-| `.lbn` (Lua 5.1) | Compiled Lua chunk | UTF-8 | 1,681 | 15,169 | 3,139 | 545 strings (packs 07–11) |
-| `EBOOT.ELF` `.rodata` | NUL-terminated C strings | UTF-8 | 1 | 152 (incl. ~12 padding frags) | ~140 live | — |
+| `.lbn` (Lua 5.1) | Compiled Lua chunk | UTF-8 | 1,681 | 15,171 | 3,141 | 545 strings (65 files in packs 07–11) |
+| `EBOOT.ELF` `.rodata` | NUL-terminated C strings | UTF-8 | 1 | 149 | 149 | — |
 | `PARAM.SFO` | PSP SFO | UTF-8 | 1 | 1 (`TITLE`) | 1 | 1 (`PARAM.PBP` SFO) |
 
-Grand total on disc: **~6,600 unique strings**.
+The disc has **20,737 rows with 6,536 distinct source strings**. The 11 DLC packs and PARAM.PBP add 568 rows, bringing the combined total to 21,305 rows and 6,625 distinct strings including one empty record.
+
+### Reproducing extraction
+
+Run `python -X utf8 tools/extract.py --check` to compare every source row with the verified ISO and available DLC. It calls pyeboot 0.3.0 on a temporary copy of EBOOT.BIN. Without `--check` it creates missing blocks and verifies existing ones. It never overwrites translations. The default target field is `en` (`--lang` selects another). The script follows the DPLK member paths, using `::` at archive boundaries. Each DLC block identifies its own pack.
+
+- Each ID uses the extension initial, the first eight hex digits of SHA-1 of `scope/source` (scope is `disc`, `dlc01` through `dlc11`, or `dlc` for PARAM.PBP), then an underscore and the original hex address. MWMS uses the address of the relative-offset field. Other formats use the first payload byte. Collisions fail extraction. Repeated lines retain separate IDs for contextual edits.
+- `offset`, `ptr` and `size` use original file bytes, including the ELF header or the PBP wrapper where applicable. `offset` starts the payload, `size` excludes NULs and `ptr` lists MWMS offset fields, Lua length fields, ELF pointer words or SFO offset fields. Subtract 0xa0 from ELF file offsets for the segment-zero addresses in §4. `message` is the original MWMS ID.
+- `jp` preserves spaces, line breaks and markup. `speaker` is the first TALK name. `max` is a conservative byte capacity excluding the terminator for fixed slots and null for growable records. `box` initially names the source format pending in-game measurements. The check allows edits to the target, notes, and live rows' status and box.
+
+### Coverage verified in phase 4
+
+The checker consumes the full MWMS pool and every Lua prototype through EOF. It roundtrips both native encodings through separate Unicode tables in `tools/text_sources.py` using `tools/tbl.py`. All 431,867 Lua string constants are checked. The 416,151 excluded ASCII constants are internal names, paths and diagnostics. Non-ASCII text and bracket markup include the two punctuation lines `[TALK ???]……` and `[TALK ???]!` in chapter 2.
+
+The extra scan for kana runs in other archive members found developer comments in `im/script/im.luc` and GMO object/material labels (`マップ`, `オブジェクト`). These are excluded. A separate scan of non-MWMS, non-Lua-bytecode members found no UTF-8 or UTF-16LE copies of 207 extracted speaker, face and enemy names (NUL-padded search for names shorter than three characters). These checks cannot prove what the engine displays, detect text rendered as graphics, or verify the opaque PGD install copy. Use the marker build to check those paths.
 
 ## 2. Format A: `.mwm` (`MWMS` Message Tables)
 - **verified** (parsed all 144 disc + 11 DLC `.mwm` files; verified loader in `EBOOT.ELF` at `0x1fc880`):
@@ -23,7 +37,7 @@ Grand total on disc: **~6,600 unique strings**.
     - `0x10`: `u32` `stride` (`0x10` = 16 bytes)
   - **Pointer/Index Table (`table_off`, `count × 16` bytes):**
     - `0x00`: `u32` `id` (may be sparse, e.g. `msg_dlc_00.mwm` has IDs `0..10, 33`)
-    - `0x04`: `u32` `flags` (always `0` across all 5,416 entries)
+    - `0x04`: `u32` pack number (zero for all 5,416 disc entries and 1–11 for the DLCs)
     - `0x08`: `u32` `byte_len` (exact UTF-16LE byte length, no NUL terminator)
     - `0x0c`: `u32` `offset` (byte offset from `pool_off = table_off + count * stride`)
   - **Text Pool (`pool_off`..EOF):** Packed UTF-16LE strings, no padding or NULs required. Strings can grow arbitrarily as long as `byte_len` and `offset` are updated (and the containing `.kpd` file size is updated).
@@ -34,16 +48,16 @@ Grand total on disc: **~6,600 unique strings**.
     - `staffroll/msg/` & `pkdata/staffroll.kpd` (8 files × 2 copies, 364 entries each): full scrolling English-translatable credits (D3).
     - `pkdata/menu.kpd` (162 entries): main menu, mission menu, talents.
     - `dance/msg/` & `pkdata/dance.kpd` (3 files × 2 copies, 77 entries each): dance mode UI, BGM titles, stage names.
-    - `pkdata/shop.kpd` (46 entries), `pkdata/option.kpd` (25 entries), `pkdata/system_file.kpd` (11 entries).
+    - `pkdata/shop.kpd` (46 entries), `pkdata/option.kpd` (25 entries), `pkdata/system_file.kpd` (11 entries). Shop message 9 has size and offset zero. Keep its record intact and skip it as `status=data`.
 
 ## 3. Format B: `.lbn` (Compiled Lua 5.1 Script Bytecode)
 - **verified** (parsed all 1,681 disc `.lbn` files + DLC `.lbn` files with 0 parse errors; `im/script/im.luc` provides plain-text Lua reference source):
   - **Chunk Header (`12` bytes):** `1b 4c 75 61 51 00 01 04 04 04 08 00` (Lua 5.1, little-endian, 4-byte `int`, 4-byte `size_t`, 4-byte instruction, 8-byte IEEE `double` `lua_Number`, non-integral).
   - **String Storage:** Every dialogue line, choice, speaker tag, and event message is stored as a standard Lua `LUA_TSTRING` (`type = 4`) constant inside each function prototype's constant pool (`u32 len_incl_nul`, `bytes[len-1]`, `0x00`).
-  - **Encoding:** **UTF-8** (15,169 of 15,169 dialogue/event strings; converted to UTF-16LE at runtime by `0xd58d8`/`0xd5a64` into a 2048-byte / 1024-UTF-16-char buffer at `0x4940($s5)` — verified at `0xd2448`).
+  - **Encoding:** **UTF-8** (15,171 disc dialogue/event strings converted to UTF-16LE at runtime by `0xd58d8`/`0xd5a64` into a 2048-byte / 1024-UTF-16-char buffer at `0x4940($s5)` — verified at `0xd2448`).
   - **Patching strategy:** Edit `LUA_TSTRING` constants directly in the binary `.lbn` chunk (update `u32 len_incl_nul` + UTF-8 bytes + `0x00`), keeping bytecode instructions, lineinfo, and locals untouched. Guarantees 100% roundtrip exactness with zero Lua compiler dependency.
   - **Categories & deduplication:** Many `.lbn` files `#include` shared helper functions (e.g. `battle/*.lbn` shares 6 strings across 86 files; `sub_mission` shares treasure/exit templates across 62 KPDs):
-    - `pkdata/script/main_scenario/*.kpd` (33 KPDs): 6,450 total / **2,505 unique** strings.
+    - `pkdata/script/main_scenario/*.kpd` (33 KPDs): 6,452 total / **2,507 unique** strings.
     - `pkdata/script/sub_mission/*.kpd` (62 KPDs): 6,583 total / **468 unique** strings.
     - `pkdata/script/normal/*.kpd` (11 KPDs): 1,614 total / **281 unique** strings.
     - `battle/script/battle*.lbn` (86 files): 516 total / **6 unique** strings.
@@ -59,7 +73,7 @@ Grand total on disc: **~6,600 unique strings**.
     - `0x21b740..0x21dd60`: Data Install wizard text, save/autosave/system-data/replay dialogs.
     - `0x21c4a0..0x21c9xx`: **Save-file metadata strings** (`'%d章 第%d話「%s」'`, episode titles `'不思議な噂'`, `'学校の怪奇現象'`, etc. — easy to miss if only `.mwm`/`.lbn` are extracted!).
     - `0x2202a8..0x2204b8`: DLC load-failure dialogs.
-  - **Pointer & padding warning (verified at `0x20d364`, `0x20d3d0`):** `.rodata` contains ~12 tiny unreferenced 3–6 byte UTF-8 suffix fragments (`'。'`, `'ん。'`, `'い。'`, `'か？'`) sitting in unused padding after `R_MIPS_32` pointers. Phase 4 extraction MUST filter `.rodata` strings by actual references in `.rel.text` / `.rel.rodata` / `.rel.data`!
+  - **Pointer and padding check** — all 148 Japanese strings and the ASCII track title at `0x21cb00` have direct `R_MIPS_32` references. Two messages have two pointers each. The checker rejects interior direct pointers and compares an independent UTF-8 byte scan of the full ranges with the extracted spans. The only unmatched runs are 12 unreferenced suffixes and two binary sequences that resemble `濂` (see `RESIDUE` in `tools/text_sources.py`).
   - **printf format specifiers:** Preserve `%d`, `%s`, etc. in exact count and order.
 
 ## 5. Control Codes & Markup Tags

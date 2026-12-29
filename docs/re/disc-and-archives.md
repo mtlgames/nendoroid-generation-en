@@ -31,7 +31,7 @@ Separate DLC folder: `rom/ULJS00441/` (`DlcPack_01.EDAT`–`DlcPack_11.EDAT`, `P
     - `[1]` `PT_LOAD` `off=0x246a50`, `vaddr=0x246990`, `filesz=0x3814`, `memsz=0xad530` (`.cplinit`, `.linkonce.d`, `.bss` `size=0xa9d00`).
     - `[2]` `PT_LOPROC+0xa0` (relocations) `off=0x24a270`, `filesz=0xae350` (`.rel.text`, `.rel.rodata`, `.rel.data`, etc.; 8-byte `Elf32_Rel` entries: `u32 r_offset, u32 r_info` with standard PSP MIPS reloc types `R_MIPS_32=2`, `R_MIPS_26=4`, `R_MIPS_HI16=5`, `R_MIPS_LO16=6`).
   - **Free space / string slots:**
-    - All 152 Japanese strings in `.rodata` are UTF-8 (3 bytes/char in JP vs 1 byte/char in ASCII EN). Almost all fit comfortably inside their existing NUL-terminated + zero-padded slots (see `text.md`).
+    - The 148 referenced Japanese strings in `.rodata` use UTF-8. Phase 4 also includes one ASCII track title. The extractor budgets the original payload length and leaves any adjacent padding untouched (see `text.md`).
     - If any string or Phase 2 debug hook requires extra space in `EBOOT.ELF`, follow `platform-psp.md`: extend segment `[1]` (giving `.bss` file bytes + new blob), move segment `[2]` back, and extend both the last `.rel` section and the `0x700000a0` program header.
 
 ## 4. Compression

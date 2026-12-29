@@ -1,0 +1,1311 @@
+[
+ {
+  "id": "mc412a28f_20",
+  "source": "pkdata/dance.kpd::msg/msg_bgm_00.mwm",
+  "offset": 356,
+  "ptr": [
+   32
+  ],
+  "message": 0,
+  "size": 18,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "インターミッション",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mc412a28f_30",
+  "source": "pkdata/dance.kpd::msg/msg_bgm_00.mwm",
+  "offset": 374,
+  "ptr": [
+   48
+  ],
+  "message": 1,
+  "size": 8,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "マップA",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mc412a28f_40",
+  "source": "pkdata/dance.kpd::msg/msg_bgm_00.mwm",
+  "offset": 382,
+  "ptr": [
+   64
+  ],
+  "message": 2,
+  "size": 8,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "マップB",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mc412a28f_50",
+  "source": "pkdata/dance.kpd::msg/msg_bgm_00.mwm",
+  "offset": 390,
+  "ptr": [
+   80
+  ],
+  "message": 3,
+  "size": 10,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "戦闘・通常",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mc412a28f_60",
+  "source": "pkdata/dance.kpd::msg/msg_bgm_00.mwm",
+  "offset": 400,
+  "ptr": [
+   96
+  ],
+  "message": 4,
+  "size": 12,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "戦闘・中ボス",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mc412a28f_70",
+  "source": "pkdata/dance.kpd::msg/msg_bgm_00.mwm",
+  "offset": 412,
+  "ptr": [
+   112
+  ],
+  "message": 5,
+  "size": 18,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "イベント・シリアス",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mc412a28f_80",
+  "source": "pkdata/dance.kpd::msg/msg_bgm_00.mwm",
+  "offset": 430,
+  "ptr": [
+   128
+  ],
+  "message": 6,
+  "size": 14,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ME・シリアス",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mc412a28f_90",
+  "source": "pkdata/dance.kpd::msg/msg_bgm_00.mwm",
+  "offset": 444,
+  "ptr": [
+   144
+  ],
+  "message": 7,
+  "size": 24,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "NEN・DO・ROIDO",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mc412a28f_a0",
+  "source": "pkdata/dance.kpd::msg/msg_bgm_00.mwm",
+  "offset": 468,
+  "ptr": [
+   160
+  ],
+  "message": 8,
+  "size": 18,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ダンス曲60BPM",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mc412a28f_b0",
+  "source": "pkdata/dance.kpd::msg/msg_bgm_00.mwm",
+  "offset": 486,
+  "ptr": [
+   176
+  ],
+  "message": 9,
+  "size": 18,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ダンス曲90BPM",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mc412a28f_c0",
+  "source": "pkdata/dance.kpd::msg/msg_bgm_00.mwm",
+  "offset": 504,
+  "ptr": [
+   192
+  ],
+  "message": 10,
+  "size": 20,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ダンス曲120BPM",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mc412a28f_d0",
+  "source": "pkdata/dance.kpd::msg/msg_bgm_00.mwm",
+  "offset": 524,
+  "ptr": [
+   208
+  ],
+  "message": 11,
+  "size": 20,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ダンス曲150BPM",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mc412a28f_e0",
+  "source": "pkdata/dance.kpd::msg/msg_bgm_00.mwm",
+  "offset": 544,
+  "ptr": [
+   224
+  ],
+  "message": 12,
+  "size": 20,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ダンス曲180BPM",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mc412a28f_f0",
+  "source": "pkdata/dance.kpd::msg/msg_bgm_00.mwm",
+  "offset": 564,
+  "ptr": [
+   240
+  ],
+  "message": 13,
+  "size": 24,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "すてきなじぇねれ～しょん",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mc412a28f_100",
+  "source": "pkdata/dance.kpd::msg/msg_bgm_00.mwm",
+  "offset": 588,
+  "ptr": [
+   256
+  ],
+  "message": 14,
+  "size": 8,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "アネモネ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mc412a28f_110",
+  "source": "pkdata/dance.kpd::msg/msg_bgm_00.mwm",
+  "offset": 596,
+  "ptr": [
+   272
+  ],
+  "message": 15,
+  "size": 30,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "Beautiful World",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mc412a28f_120",
+  "source": "pkdata/dance.kpd::msg/msg_bgm_00.mwm",
+  "offset": 626,
+  "ptr": [
+   288
+  ],
+  "message": 16,
+  "size": 18,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "からふるシンセシス",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mc412a28f_130",
+  "source": "pkdata/dance.kpd::msg/msg_bgm_00.mwm",
+  "offset": 644,
+  "ptr": [
+   304
+  ],
+  "message": 17,
+  "size": 10,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "クロニクル",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mc412a28f_140",
+  "source": "pkdata/dance.kpd::msg/msg_bgm_00.mwm",
+  "offset": 654,
+  "ptr": [
+   320
+  ],
+  "message": 18,
+  "size": 14,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ミノリノワルツ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mc412a28f_150",
+  "source": "pkdata/dance.kpd::msg/msg_bgm_00.mwm",
+  "offset": 668,
+  "ptr": [
+   336
+  ],
+  "message": 19,
+  "size": 58,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "恋色マスタースパーク -\nGeneration Edit.",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mc412a28f_160",
+  "source": "pkdata/dance.kpd::msg/msg_bgm_00.mwm",
+  "offset": 726,
+  "ptr": [
+   352
+  ],
+  "message": 20,
+  "size": 48,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "少女綺想曲 -\nGeneration Edit.",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "me49f6828_20",
+  "source": "pkdata/dance.kpd::msg/msg_dancestage_00.mwm",
+  "offset": 100,
+  "ptr": [
+   32
+  ],
+  "message": 0,
+  "size": 12,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "星のスタジオ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "me49f6828_30",
+  "source": "pkdata/dance.kpd::msg/msg_dancestage_00.mwm",
+  "offset": 112,
+  "ptr": [
+   48
+  ],
+  "message": 1,
+  "size": 14,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "切り株ステージ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "me49f6828_40",
+  "source": "pkdata/dance.kpd::msg/msg_dancestage_00.mwm",
+  "offset": 126,
+  "ptr": [
+   64
+  ],
+  "message": 2,
+  "size": 12,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "民家ステージ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "me49f6828_50",
+  "source": "pkdata/dance.kpd::msg/msg_dancestage_00.mwm",
+  "offset": 138,
+  "ptr": [
+   80
+  ],
+  "message": 3,
+  "size": 12,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "虹のスタジオ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "me49f6828_60",
+  "source": "pkdata/dance.kpd::msg/msg_dancestage_00.mwm",
+  "offset": 150,
+  "ptr": [
+   96
+  ],
+  "message": 4,
+  "size": 12,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "公園ステージ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m1db09151_20",
+  "source": "pkdata/dance.kpd::msg/msg_dance_00.mwm",
+  "offset": 836,
+  "ptr": [
+   32
+  ],
+  "message": 0,
+  "size": 12,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "中断メニュー",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m1db09151_30",
+  "source": "pkdata/dance.kpd::msg/msg_dance_00.mwm",
+  "offset": 848,
+  "ptr": [
+   48
+  ],
+  "message": 1,
+  "size": 12,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ゲームに戻る",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m1db09151_40",
+  "source": "pkdata/dance.kpd::msg/msg_dance_00.mwm",
+  "offset": 860,
+  "ptr": [
+   64
+  ],
+  "message": 2,
+  "size": 14,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "リプレイに戻る",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m1db09151_50",
+  "source": "pkdata/dance.kpd::msg/msg_dance_00.mwm",
+  "offset": 874,
+  "ptr": [
+   80
+  ],
+  "message": 3,
+  "size": 10,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ダンス終了",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m1db09151_60",
+  "source": "pkdata/dance.kpd::msg/msg_dance_00.mwm",
+  "offset": 884,
+  "ptr": [
+   96
+  ],
+  "message": 4,
+  "size": 12,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "リプレイ終了",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m1db09151_70",
+  "source": "pkdata/dance.kpd::msg/msg_dance_00.mwm",
+  "offset": 896,
+  "ptr": [
+   112
+  ],
+  "message": 5,
+  "size": 4,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m1db09151_80",
+  "source": "pkdata/dance.kpd::msg/msg_dance_00.mwm",
+  "offset": 900,
+  "ptr": [
+   128
+  ],
+  "message": 6,
+  "size": 6,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m1db09151_90",
+  "source": "pkdata/dance.kpd::msg/msg_dance_00.mwm",
+  "offset": 906,
+  "ptr": [
+   144
+  ],
+  "message": 7,
+  "size": 22,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ダンスを終了しますか?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m1db09151_a0",
+  "source": "pkdata/dance.kpd::msg/msg_dance_00.mwm",
+  "offset": 928,
+  "ptr": [
+   160
+  ],
+  "message": 8,
+  "size": 24,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "リプレイを終了しますか?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m1db09151_b0",
+  "source": "pkdata/dance.kpd::msg/msg_dance_00.mwm",
+  "offset": 952,
+  "ptr": [
+   176
+  ],
+  "message": 9,
+  "size": 4,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "戻る",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m1db09151_c0",
+  "source": "pkdata/dance.kpd::msg/msg_dance_00.mwm",
+  "offset": 956,
+  "ptr": [
+   192
+  ],
+  "message": 10,
+  "size": 4,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "決定",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m1db09151_d0",
+  "source": "pkdata/dance.kpd::msg/msg_dance_00.mwm",
+  "offset": 960,
+  "ptr": [
+   208
+  ],
+  "message": 11,
+  "size": 22,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ダンスモード:設定選択",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m1db09151_e0",
+  "source": "pkdata/dance.kpd::msg/msg_dance_00.mwm",
+  "offset": 982,
+  "ptr": [
+   224
+  ],
+  "message": 12,
+  "size": 24,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ダンスモード:BGM選択",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m1db09151_f0",
+  "source": "pkdata/dance.kpd::msg/msg_dance_00.mwm",
+  "offset": 1006,
+  "ptr": [
+   240
+  ],
+  "message": 13,
+  "size": 26,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ダンスモード:ステージ選択",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m1db09151_100",
+  "source": "pkdata/dance.kpd::msg/msg_dance_00.mwm",
+  "offset": 1032,
+  "ptr": [
+   256
+  ],
+  "message": 14,
+  "size": 22,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ダンスモード:成績発表",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m1db09151_110",
+  "source": "pkdata/dance.kpd::msg/msg_dance_00.mwm",
+  "offset": 1054,
+  "ptr": [
+   272
+  ],
+  "message": 15,
+  "size": 10,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "BGM選択",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m1db09151_120",
+  "source": "pkdata/dance.kpd::msg/msg_dance_00.mwm",
+  "offset": 1064,
+  "ptr": [
+   288
+  ],
+  "message": 16,
+  "size": 12,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ステージ選択",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m1db09151_130",
+  "source": "pkdata/dance.kpd::msg/msg_dance_00.mwm",
+  "offset": 1076,
+  "ptr": [
+   304
+  ],
+  "message": 17,
+  "size": 12,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "リプレイ観賞",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m1db09151_140",
+  "source": "pkdata/dance.kpd::msg/msg_dance_00.mwm",
+  "offset": 1088,
+  "ptr": [
+   320
+  ],
+  "message": 18,
+  "size": 14,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ダンススタート",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m1db09151_150",
+  "source": "pkdata/dance.kpd::msg/msg_dance_00.mwm",
+  "offset": 1102,
+  "ptr": [
+   336
+  ],
+  "message": 19,
+  "size": 30,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "♪[STR BGM_NAME]",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m1db09151_160",
+  "source": "pkdata/dance.kpd::msg/msg_dance_00.mwm",
+  "offset": 1132,
+  "ptr": [
+   352
+  ],
+  "message": 20,
+  "size": 10,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ハイスコア",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m1db09151_170",
+  "source": "pkdata/dance.kpd::msg/msg_dance_00.mwm",
+  "offset": 1142,
+  "ptr": [
+   368
+  ],
+  "message": 21,
+  "size": 24,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "[NUM SCORE]P",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m1db09151_180",
+  "source": "pkdata/dance.kpd::msg/msg_dance_00.mwm",
+  "offset": 1166,
+  "ptr": [
+   384
+  ],
+  "message": 22,
+  "size": 12,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "リプレイ再生",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m1db09151_190",
+  "source": "pkdata/dance.kpd::msg/msg_dance_00.mwm",
+  "offset": 1178,
+  "ptr": [
+   400
+  ],
+  "message": 23,
+  "size": 12,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "リプレイ保存",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m1db09151_1a0",
+  "source": "pkdata/dance.kpd::msg/msg_dance_00.mwm",
+  "offset": 1190,
+  "ptr": [
+   416
+  ],
+  "message": 24,
+  "size": 8,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "リトライ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m1db09151_1b0",
+  "source": "pkdata/dance.kpd::msg/msg_dance_00.mwm",
+  "offset": 1198,
+  "ptr": [
+   432
+  ],
+  "message": 25,
+  "size": 4,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "成績",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m1db09151_1c0",
+  "source": "pkdata/dance.kpd::msg/msg_dance_00.mwm",
+  "offset": 1202,
+  "ptr": [
+   448
+  ],
+  "message": 26,
+  "size": 98,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR ITEM_NAME][COL SYS_DEF]を入手しました。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m1db09151_1d0",
+  "source": "pkdata/dance.kpd::msg/msg_dance_00.mwm",
+  "offset": 1300,
+  "ptr": [
+   464
+  ],
+  "message": 27,
+  "size": 40,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "設定を決めてダンススタートしてください。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m1db09151_1e0",
+  "source": "pkdata/dance.kpd::msg/msg_dance_00.mwm",
+  "offset": 1340,
+  "ptr": [
+   480
+  ],
+  "message": 28,
+  "size": 36,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ダンスで使用するBGMを選択します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m1db09151_1f0",
+  "source": "pkdata/dance.kpd::msg/msg_dance_00.mwm",
+  "offset": 1376,
+  "ptr": [
+   496
+  ],
+  "message": 29,
+  "size": 38,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ダンスで使用するステージを選択します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m1db09151_200",
+  "source": "pkdata/dance.kpd::msg/msg_dance_00.mwm",
+  "offset": 1414,
+  "ptr": [
+   512
+  ],
+  "message": 30,
+  "size": 30,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "保存したリプレイを観賞します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m1db09151_210",
+  "source": "pkdata/dance.kpd::msg/msg_dance_00.mwm",
+  "offset": 1444,
+  "ptr": [
+   528
+  ],
+  "message": 31,
+  "size": 24,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ダンスをスタートします。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m1db09151_220",
+  "source": "pkdata/dance.kpd::msg/msg_dance_00.mwm",
+  "offset": 1468,
+  "ptr": [
+   544
+  ],
+  "message": 32,
+  "size": 24,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "BGMを選んでください。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m1db09151_230",
+  "source": "pkdata/dance.kpd::msg/msg_dance_00.mwm",
+  "offset": 1492,
+  "ptr": [
+   560
+  ],
+  "message": 33,
+  "size": 26,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ステージを選んでください。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m1db09151_240",
+  "source": "pkdata/dance.kpd::msg/msg_dance_00.mwm",
+  "offset": 1518,
+  "ptr": [
+   576
+  ],
+  "message": 34,
+  "size": 24,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "今回のダンスの成績です。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m1db09151_250",
+  "source": "pkdata/dance.kpd::msg/msg_dance_00.mwm",
+  "offset": 1542,
+  "ptr": [
+   592
+  ],
+  "message": 35,
+  "size": 42,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "今プレイしたダンスのリプレイを再生します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m1db09151_260",
+  "source": "pkdata/dance.kpd::msg/msg_dance_00.mwm",
+  "offset": 1584,
+  "ptr": [
+   608
+  ],
+  "message": 36,
+  "size": 42,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "今プレイしたダンスのリプレイを保存します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m1db09151_270",
+  "source": "pkdata/dance.kpd::msg/msg_dance_00.mwm",
+  "offset": 1626,
+  "ptr": [
+   624
+  ],
+  "message": 37,
+  "size": 30,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ダンスを最初からやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m1db09151_280",
+  "source": "pkdata/dance.kpd::msg/msg_dance_00.mwm",
+  "offset": 1656,
+  "ptr": [
+   640
+  ],
+  "message": 38,
+  "size": 20,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ダンスを終了します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m1db09151_290",
+  "source": "pkdata/dance.kpd::msg/msg_dance_00.mwm",
+  "offset": 1676,
+  "ptr": [
+   656
+  ],
+  "message": 39,
+  "size": 196,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "[COL SYS_CHR][STR CHARA_NAME][COL SYS_DEF]が\n固有技[COL SYS_NAM]『[STR SKILL_NAME]』[COL SYS_DEF]を覚えました。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m1db09151_2a0",
+  "source": "pkdata/dance.kpd::msg/msg_dance_00.mwm",
+  "offset": 1872,
+  "ptr": [
+   672
+  ],
+  "message": 40,
+  "size": 110,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "合体技[COL SYS_NAM]『[STR SKILL_NAME]』[COL SYS_DEF]を\n覚えました。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m1db09151_2b0",
+  "source": "pkdata/dance.kpd::msg/msg_dance_00.mwm",
+  "offset": 1982,
+  "ptr": [
+   688
+  ],
+  "message": 41,
+  "size": 30,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "がんばって踊れた・・・と思う!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m1db09151_2c0",
+  "source": "pkdata/dance.kpd::msg/msg_dance_00.mwm",
+  "offset": 2012,
+  "ptr": [
+   704
+  ],
+  "message": 42,
+  "size": 36,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ちょっとだけ上手く踊ることができた!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m1db09151_2d0",
+  "source": "pkdata/dance.kpd::msg/msg_dance_00.mwm",
+  "offset": 2048,
+  "ptr": [
+   720
+  ],
+  "message": 43,
+  "size": 32,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "まぁまぁ上手く踊ることができた!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m1db09151_2e0",
+  "source": "pkdata/dance.kpd::msg/msg_dance_00.mwm",
+  "offset": 2080,
+  "ptr": [
+   736
+  ],
+  "message": 44,
+  "size": 32,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "けっこう上手く踊ることができた!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m1db09151_2f0",
+  "source": "pkdata/dance.kpd::msg/msg_dance_00.mwm",
+  "offset": 2112,
+  "ptr": [
+   752
+  ],
+  "message": 45,
+  "size": 32,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "最後まで上手に踊ることができた!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m1db09151_300",
+  "source": "pkdata/dance.kpd::msg/msg_dance_00.mwm",
+  "offset": 2144,
+  "ptr": [
+   768
+  ],
+  "message": 46,
+  "size": 46,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ダンスモードでの\nダンス技術が少しアップした!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m1db09151_310",
+  "source": "pkdata/dance.kpd::msg/msg_dance_00.mwm",
+  "offset": 2190,
+  "ptr": [
+   784
+  ],
+  "message": 47,
+  "size": 26,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "新しい曲が追加されました。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m1db09151_320",
+  "source": "pkdata/dance.kpd::msg/msg_dance_00.mwm",
+  "offset": 2216,
+  "ptr": [
+   800
+  ],
+  "message": 48,
+  "size": 32,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "新しいステージが追加されました。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m1db09151_330",
+  "source": "pkdata/dance.kpd::msg/msg_dance_00.mwm",
+  "offset": 2248,
+  "ptr": [
+   816
+  ],
+  "message": 49,
+  "size": 24,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "リプレイを再生しますか?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m1db09151_340",
+  "source": "pkdata/dance.kpd::msg/msg_dance_00.mwm",
+  "offset": 2272,
+  "ptr": [
+   832
+  ],
+  "message": 50,
+  "size": 18,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "リトライしますか?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ }
+]

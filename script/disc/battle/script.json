@@ -1,0 +1,8258 @@
+[
+ {
+  "id": "l4d6f32f4_1d0a",
+  "source": "battle/script/battle0000.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l4d6f32f4_1d66",
+  "source": "battle/script/battle0000.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l4d6f32f4_1f44",
+  "source": "battle/script/battle0000.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l4d6f32f4_1f97",
+  "source": "battle/script/battle0000.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l4d6f32f4_1fa3",
+  "source": "battle/script/battle0000.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l4d6f32f4_4439",
+  "source": "battle/script/battle0000.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lfd3b9989_1d0a",
+  "source": "battle/script/battle1000.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lfd3b9989_1d66",
+  "source": "battle/script/battle1000.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lfd3b9989_1f44",
+  "source": "battle/script/battle1000.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lfd3b9989_1f97",
+  "source": "battle/script/battle1000.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lfd3b9989_1fa3",
+  "source": "battle/script/battle1000.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lfd3b9989_4439",
+  "source": "battle/script/battle1000.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l8dea5c26_1d0a",
+  "source": "battle/script/battle1001.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l8dea5c26_1d66",
+  "source": "battle/script/battle1001.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l8dea5c26_1f44",
+  "source": "battle/script/battle1001.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l8dea5c26_1f97",
+  "source": "battle/script/battle1001.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l8dea5c26_1fa3",
+  "source": "battle/script/battle1001.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l8dea5c26_4439",
+  "source": "battle/script/battle1001.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l4fe202d5_1d0a",
+  "source": "battle/script/battle1002.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l4fe202d5_1d66",
+  "source": "battle/script/battle1002.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l4fe202d5_1f44",
+  "source": "battle/script/battle1002.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l4fe202d5_1f97",
+  "source": "battle/script/battle1002.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l4fe202d5_1fa3",
+  "source": "battle/script/battle1002.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l4fe202d5_4439",
+  "source": "battle/script/battle1002.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l396e511e_1d0a",
+  "source": "battle/script/battle1003.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l396e511e_1d66",
+  "source": "battle/script/battle1003.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l396e511e_1f44",
+  "source": "battle/script/battle1003.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l396e511e_1f97",
+  "source": "battle/script/battle1003.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l396e511e_1fa3",
+  "source": "battle/script/battle1003.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l396e511e_4439",
+  "source": "battle/script/battle1003.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "le28d950b_1d0a",
+  "source": "battle/script/battle1004.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "le28d950b_1d66",
+  "source": "battle/script/battle1004.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "le28d950b_1f44",
+  "source": "battle/script/battle1004.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "le28d950b_1f97",
+  "source": "battle/script/battle1004.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "le28d950b_1fa3",
+  "source": "battle/script/battle1004.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "le28d950b_4439",
+  "source": "battle/script/battle1004.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lcee13387_1d0a",
+  "source": "battle/script/battle1005.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lcee13387_1d66",
+  "source": "battle/script/battle1005.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lcee13387_1f44",
+  "source": "battle/script/battle1005.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lcee13387_1f97",
+  "source": "battle/script/battle1005.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lcee13387_1fa3",
+  "source": "battle/script/battle1005.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lcee13387_4439",
+  "source": "battle/script/battle1005.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l1b1590f8_1d0a",
+  "source": "battle/script/battle1100.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l1b1590f8_1d66",
+  "source": "battle/script/battle1100.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l1b1590f8_1f44",
+  "source": "battle/script/battle1100.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l1b1590f8_1f97",
+  "source": "battle/script/battle1100.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l1b1590f8_1fa3",
+  "source": "battle/script/battle1100.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l1b1590f8_4439",
+  "source": "battle/script/battle1100.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l35805b82_1d0a",
+  "source": "battle/script/battle1101.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l35805b82_1d66",
+  "source": "battle/script/battle1101.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l35805b82_1f44",
+  "source": "battle/script/battle1101.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l35805b82_1f97",
+  "source": "battle/script/battle1101.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l35805b82_1fa3",
+  "source": "battle/script/battle1101.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l35805b82_4439",
+  "source": "battle/script/battle1101.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc6d52586_1d0a",
+  "source": "battle/script/battle1102.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc6d52586_1d66",
+  "source": "battle/script/battle1102.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc6d52586_1f44",
+  "source": "battle/script/battle1102.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc6d52586_1f97",
+  "source": "battle/script/battle1102.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc6d52586_1fa3",
+  "source": "battle/script/battle1102.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc6d52586_4439",
+  "source": "battle/script/battle1102.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb8d118e3_1d0a",
+  "source": "battle/script/battle1103.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb8d118e3_1d66",
+  "source": "battle/script/battle1103.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb8d118e3_1f44",
+  "source": "battle/script/battle1103.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb8d118e3_1f97",
+  "source": "battle/script/battle1103.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb8d118e3_1fa3",
+  "source": "battle/script/battle1103.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb8d118e3_4439",
+  "source": "battle/script/battle1103.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l5223406c_1d0a",
+  "source": "battle/script/battle1104.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l5223406c_1d66",
+  "source": "battle/script/battle1104.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l5223406c_1f44",
+  "source": "battle/script/battle1104.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l5223406c_1f97",
+  "source": "battle/script/battle1104.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l5223406c_1fa3",
+  "source": "battle/script/battle1104.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l5223406c_4439",
+  "source": "battle/script/battle1104.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lceb1d9a3_1d0a",
+  "source": "battle/script/battle1105.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lceb1d9a3_1d66",
+  "source": "battle/script/battle1105.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lceb1d9a3_1f44",
+  "source": "battle/script/battle1105.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lceb1d9a3_1f97",
+  "source": "battle/script/battle1105.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lceb1d9a3_1fa3",
+  "source": "battle/script/battle1105.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lceb1d9a3_4439",
+  "source": "battle/script/battle1105.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l92fb10ee_1d0a",
+  "source": "battle/script/battle1200.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l92fb10ee_1d66",
+  "source": "battle/script/battle1200.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l92fb10ee_1f44",
+  "source": "battle/script/battle1200.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l92fb10ee_1f97",
+  "source": "battle/script/battle1200.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l92fb10ee_1fa3",
+  "source": "battle/script/battle1200.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l92fb10ee_4439",
+  "source": "battle/script/battle1200.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l4a841975_1d0a",
+  "source": "battle/script/battle1201.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l4a841975_1d66",
+  "source": "battle/script/battle1201.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l4a841975_1f44",
+  "source": "battle/script/battle1201.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l4a841975_1f97",
+  "source": "battle/script/battle1201.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l4a841975_1fa3",
+  "source": "battle/script/battle1201.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l4a841975_4439",
+  "source": "battle/script/battle1201.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l1faa3195_1d0a",
+  "source": "battle/script/battle1202.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l1faa3195_1d66",
+  "source": "battle/script/battle1202.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l1faa3195_1f44",
+  "source": "battle/script/battle1202.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l1faa3195_1f97",
+  "source": "battle/script/battle1202.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l1faa3195_1fa3",
+  "source": "battle/script/battle1202.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l1faa3195_4439",
+  "source": "battle/script/battle1202.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lff1c499e_1d0a",
+  "source": "battle/script/battle1203.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lff1c499e_1d66",
+  "source": "battle/script/battle1203.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lff1c499e_1f44",
+  "source": "battle/script/battle1203.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lff1c499e_1f97",
+  "source": "battle/script/battle1203.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lff1c499e_1fa3",
+  "source": "battle/script/battle1203.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lff1c499e_4439",
+  "source": "battle/script/battle1203.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf88d89fd_1d0a",
+  "source": "battle/script/battle1204.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf88d89fd_1d66",
+  "source": "battle/script/battle1204.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf88d89fd_1f44",
+  "source": "battle/script/battle1204.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf88d89fd_1f97",
+  "source": "battle/script/battle1204.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf88d89fd_1fa3",
+  "source": "battle/script/battle1204.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf88d89fd_4439",
+  "source": "battle/script/battle1204.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l101dc9ba_1d0a",
+  "source": "battle/script/battle1205.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l101dc9ba_1d66",
+  "source": "battle/script/battle1205.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l101dc9ba_1f44",
+  "source": "battle/script/battle1205.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l101dc9ba_1f97",
+  "source": "battle/script/battle1205.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l101dc9ba_1fa3",
+  "source": "battle/script/battle1205.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l101dc9ba_4439",
+  "source": "battle/script/battle1205.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l83c63a13_1d0a",
+  "source": "battle/script/battle1300.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l83c63a13_1d66",
+  "source": "battle/script/battle1300.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l83c63a13_1f44",
+  "source": "battle/script/battle1300.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l83c63a13_1f97",
+  "source": "battle/script/battle1300.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l83c63a13_1fa3",
+  "source": "battle/script/battle1300.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l83c63a13_4439",
+  "source": "battle/script/battle1300.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l92fc8adf_1d0a",
+  "source": "battle/script/battle1301.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l92fc8adf_1d66",
+  "source": "battle/script/battle1301.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l92fc8adf_1f44",
+  "source": "battle/script/battle1301.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l92fc8adf_1f97",
+  "source": "battle/script/battle1301.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l92fc8adf_1fa3",
+  "source": "battle/script/battle1301.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l92fc8adf_4439",
+  "source": "battle/script/battle1301.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l5a8cbf27_1d0a",
+  "source": "battle/script/battle1302.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l5a8cbf27_1d66",
+  "source": "battle/script/battle1302.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l5a8cbf27_1f44",
+  "source": "battle/script/battle1302.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l5a8cbf27_1f97",
+  "source": "battle/script/battle1302.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l5a8cbf27_1fa3",
+  "source": "battle/script/battle1302.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l5a8cbf27_4439",
+  "source": "battle/script/battle1302.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "leb568f18_1d0a",
+  "source": "battle/script/battle1303.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "leb568f18_1d66",
+  "source": "battle/script/battle1303.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "leb568f18_1f44",
+  "source": "battle/script/battle1303.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "leb568f18_1f97",
+  "source": "battle/script/battle1303.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "leb568f18_1fa3",
+  "source": "battle/script/battle1303.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "leb568f18_4439",
+  "source": "battle/script/battle1303.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l9f49984d_1d0a",
+  "source": "battle/script/battle1304.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l9f49984d_1d66",
+  "source": "battle/script/battle1304.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l9f49984d_1f44",
+  "source": "battle/script/battle1304.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l9f49984d_1f97",
+  "source": "battle/script/battle1304.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l9f49984d_1fa3",
+  "source": "battle/script/battle1304.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l9f49984d_4439",
+  "source": "battle/script/battle1304.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l3c8c7eec_1d0a",
+  "source": "battle/script/battle1305.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l3c8c7eec_1d66",
+  "source": "battle/script/battle1305.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l3c8c7eec_1f44",
+  "source": "battle/script/battle1305.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l3c8c7eec_1f97",
+  "source": "battle/script/battle1305.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l3c8c7eec_1fa3",
+  "source": "battle/script/battle1305.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l3c8c7eec_4439",
+  "source": "battle/script/battle1305.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb2801fed_1d0a",
+  "source": "battle/script/battle1400.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb2801fed_1d66",
+  "source": "battle/script/battle1400.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb2801fed_1f44",
+  "source": "battle/script/battle1400.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb2801fed_1f97",
+  "source": "battle/script/battle1400.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb2801fed_1fa3",
+  "source": "battle/script/battle1400.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb2801fed_4439",
+  "source": "battle/script/battle1400.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6c0da2a1_1d0a",
+  "source": "battle/script/battle1401.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6c0da2a1_1d66",
+  "source": "battle/script/battle1401.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6c0da2a1_1f44",
+  "source": "battle/script/battle1401.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6c0da2a1_1f97",
+  "source": "battle/script/battle1401.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6c0da2a1_1fa3",
+  "source": "battle/script/battle1401.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6c0da2a1_4439",
+  "source": "battle/script/battle1401.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l37763328_1d0a",
+  "source": "battle/script/battle1402.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l37763328_1d66",
+  "source": "battle/script/battle1402.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l37763328_1f44",
+  "source": "battle/script/battle1402.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l37763328_1f97",
+  "source": "battle/script/battle1402.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l37763328_1fa3",
+  "source": "battle/script/battle1402.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l37763328_4439",
+  "source": "battle/script/battle1402.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6606a2ea_1d0a",
+  "source": "battle/script/battle1403.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6606a2ea_1d66",
+  "source": "battle/script/battle1403.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6606a2ea_1f44",
+  "source": "battle/script/battle1403.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6606a2ea_1f97",
+  "source": "battle/script/battle1403.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6606a2ea_1fa3",
+  "source": "battle/script/battle1403.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6606a2ea_4439",
+  "source": "battle/script/battle1403.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "la2144f90_1d0a",
+  "source": "battle/script/battle1404.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "la2144f90_1d66",
+  "source": "battle/script/battle1404.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "la2144f90_1f44",
+  "source": "battle/script/battle1404.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "la2144f90_1f97",
+  "source": "battle/script/battle1404.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "la2144f90_1fa3",
+  "source": "battle/script/battle1404.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "la2144f90_4439",
+  "source": "battle/script/battle1404.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "led51514c_1d0a",
+  "source": "battle/script/battle1405.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "led51514c_1d66",
+  "source": "battle/script/battle1405.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "led51514c_1f44",
+  "source": "battle/script/battle1405.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "led51514c_1f97",
+  "source": "battle/script/battle1405.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "led51514c_1fa3",
+  "source": "battle/script/battle1405.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "led51514c_4439",
+  "source": "battle/script/battle1405.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc8f1af06_1d0a",
+  "source": "battle/script/battle1406.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc8f1af06_1d66",
+  "source": "battle/script/battle1406.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc8f1af06_1f44",
+  "source": "battle/script/battle1406.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc8f1af06_1f97",
+  "source": "battle/script/battle1406.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc8f1af06_1fa3",
+  "source": "battle/script/battle1406.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc8f1af06_4439",
+  "source": "battle/script/battle1406.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l50987068_1d0a",
+  "source": "battle/script/battle1407.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l50987068_1d66",
+  "source": "battle/script/battle1407.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l50987068_1f44",
+  "source": "battle/script/battle1407.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l50987068_1f97",
+  "source": "battle/script/battle1407.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l50987068_1fa3",
+  "source": "battle/script/battle1407.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l50987068_4439",
+  "source": "battle/script/battle1407.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf30755d0_1d0a",
+  "source": "battle/script/battle1408.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf30755d0_1d66",
+  "source": "battle/script/battle1408.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf30755d0_1f44",
+  "source": "battle/script/battle1408.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf30755d0_1f97",
+  "source": "battle/script/battle1408.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf30755d0_1fa3",
+  "source": "battle/script/battle1408.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf30755d0_4439",
+  "source": "battle/script/battle1408.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l12f68b72_1d0a",
+  "source": "battle/script/battle1409.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l12f68b72_1d66",
+  "source": "battle/script/battle1409.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l12f68b72_1f44",
+  "source": "battle/script/battle1409.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l12f68b72_1f97",
+  "source": "battle/script/battle1409.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l12f68b72_1fa3",
+  "source": "battle/script/battle1409.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l12f68b72_4439",
+  "source": "battle/script/battle1409.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l0503c4e9_1d0a",
+  "source": "battle/script/battle1410.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l0503c4e9_1d66",
+  "source": "battle/script/battle1410.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l0503c4e9_1f44",
+  "source": "battle/script/battle1410.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l0503c4e9_1f97",
+  "source": "battle/script/battle1410.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l0503c4e9_1fa3",
+  "source": "battle/script/battle1410.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l0503c4e9_4439",
+  "source": "battle/script/battle1410.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l44185af1_1d0a",
+  "source": "battle/script/battle1411.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l44185af1_1d66",
+  "source": "battle/script/battle1411.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l44185af1_1f44",
+  "source": "battle/script/battle1411.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l44185af1_1f97",
+  "source": "battle/script/battle1411.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l44185af1_1fa3",
+  "source": "battle/script/battle1411.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l44185af1_4439",
+  "source": "battle/script/battle1411.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb0939aaa_1d0a",
+  "source": "battle/script/battle1412.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb0939aaa_1d66",
+  "source": "battle/script/battle1412.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb0939aaa_1f44",
+  "source": "battle/script/battle1412.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb0939aaa_1f97",
+  "source": "battle/script/battle1412.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb0939aaa_1fa3",
+  "source": "battle/script/battle1412.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb0939aaa_4439",
+  "source": "battle/script/battle1412.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "le0dea32a_1d0a",
+  "source": "battle/script/battle1413.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "le0dea32a_1d66",
+  "source": "battle/script/battle1413.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "le0dea32a_1f44",
+  "source": "battle/script/battle1413.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "le0dea32a_1f97",
+  "source": "battle/script/battle1413.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "le0dea32a_1fa3",
+  "source": "battle/script/battle1413.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "le0dea32a_4439",
+  "source": "battle/script/battle1413.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc155f074_1d0a",
+  "source": "battle/script/battle1414.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc155f074_1d66",
+  "source": "battle/script/battle1414.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc155f074_1f44",
+  "source": "battle/script/battle1414.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc155f074_1f97",
+  "source": "battle/script/battle1414.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc155f074_1fa3",
+  "source": "battle/script/battle1414.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc155f074_4439",
+  "source": "battle/script/battle1414.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "le872afe9_1d0a",
+  "source": "battle/script/battle1415.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "le872afe9_1d66",
+  "source": "battle/script/battle1415.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "le872afe9_1f44",
+  "source": "battle/script/battle1415.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "le872afe9_1f97",
+  "source": "battle/script/battle1415.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "le872afe9_1fa3",
+  "source": "battle/script/battle1415.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "le872afe9_4439",
+  "source": "battle/script/battle1415.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l8cca915d_1d0a",
+  "source": "battle/script/battle1416.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l8cca915d_1d66",
+  "source": "battle/script/battle1416.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l8cca915d_1f44",
+  "source": "battle/script/battle1416.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l8cca915d_1f97",
+  "source": "battle/script/battle1416.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l8cca915d_1fa3",
+  "source": "battle/script/battle1416.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l8cca915d_4439",
+  "source": "battle/script/battle1416.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l2b8c04fe_1d0a",
+  "source": "battle/script/battle1417.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l2b8c04fe_1d66",
+  "source": "battle/script/battle1417.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l2b8c04fe_1f44",
+  "source": "battle/script/battle1417.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l2b8c04fe_1f97",
+  "source": "battle/script/battle1417.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l2b8c04fe_1fa3",
+  "source": "battle/script/battle1417.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l2b8c04fe_4439",
+  "source": "battle/script/battle1417.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l8bab9f38_1d0a",
+  "source": "battle/script/battle1418.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l8bab9f38_1d66",
+  "source": "battle/script/battle1418.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l8bab9f38_1f44",
+  "source": "battle/script/battle1418.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l8bab9f38_1f97",
+  "source": "battle/script/battle1418.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l8bab9f38_1fa3",
+  "source": "battle/script/battle1418.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l8bab9f38_4439",
+  "source": "battle/script/battle1418.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l3d1e2df9_1d0a",
+  "source": "battle/script/battle1419.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l3d1e2df9_1d66",
+  "source": "battle/script/battle1419.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l3d1e2df9_1f44",
+  "source": "battle/script/battle1419.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l3d1e2df9_1f97",
+  "source": "battle/script/battle1419.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l3d1e2df9_1fa3",
+  "source": "battle/script/battle1419.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l3d1e2df9_4439",
+  "source": "battle/script/battle1419.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l3fbac6ce_1d0a",
+  "source": "battle/script/battle1420.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l3fbac6ce_1d66",
+  "source": "battle/script/battle1420.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l3fbac6ce_1f44",
+  "source": "battle/script/battle1420.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l3fbac6ce_1f97",
+  "source": "battle/script/battle1420.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l3fbac6ce_1fa3",
+  "source": "battle/script/battle1420.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l3fbac6ce_4439",
+  "source": "battle/script/battle1420.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb45da1c4_1d0a",
+  "source": "battle/script/battle1421.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb45da1c4_1d66",
+  "source": "battle/script/battle1421.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb45da1c4_1f44",
+  "source": "battle/script/battle1421.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb45da1c4_1f97",
+  "source": "battle/script/battle1421.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb45da1c4_1fa3",
+  "source": "battle/script/battle1421.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb45da1c4_4439",
+  "source": "battle/script/battle1421.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6c3aa5ec_1d0a",
+  "source": "battle/script/battle1422.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6c3aa5ec_1d66",
+  "source": "battle/script/battle1422.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6c3aa5ec_1f44",
+  "source": "battle/script/battle1422.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6c3aa5ec_1f97",
+  "source": "battle/script/battle1422.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6c3aa5ec_1fa3",
+  "source": "battle/script/battle1422.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6c3aa5ec_4439",
+  "source": "battle/script/battle1422.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l787582ef_1d0a",
+  "source": "battle/script/battle1423.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l787582ef_1d66",
+  "source": "battle/script/battle1423.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l787582ef_1f44",
+  "source": "battle/script/battle1423.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l787582ef_1f97",
+  "source": "battle/script/battle1423.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l787582ef_1fa3",
+  "source": "battle/script/battle1423.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l787582ef_4439",
+  "source": "battle/script/battle1423.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l2ca00ff1_1d0a",
+  "source": "battle/script/battle1424.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l2ca00ff1_1d66",
+  "source": "battle/script/battle1424.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l2ca00ff1_1f44",
+  "source": "battle/script/battle1424.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l2ca00ff1_1f97",
+  "source": "battle/script/battle1424.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l2ca00ff1_1fa3",
+  "source": "battle/script/battle1424.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l2ca00ff1_4439",
+  "source": "battle/script/battle1424.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l78869532_1d0a",
+  "source": "battle/script/battle1425.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l78869532_1d66",
+  "source": "battle/script/battle1425.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l78869532_1f44",
+  "source": "battle/script/battle1425.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l78869532_1f97",
+  "source": "battle/script/battle1425.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l78869532_1fa3",
+  "source": "battle/script/battle1425.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l78869532_4439",
+  "source": "battle/script/battle1425.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "laa478397_1d0a",
+  "source": "battle/script/battle1426.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "laa478397_1d66",
+  "source": "battle/script/battle1426.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "laa478397_1f44",
+  "source": "battle/script/battle1426.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "laa478397_1f97",
+  "source": "battle/script/battle1426.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "laa478397_1fa3",
+  "source": "battle/script/battle1426.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "laa478397_4439",
+  "source": "battle/script/battle1426.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld2fd1884_1d0a",
+  "source": "battle/script/battle1427.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld2fd1884_1d66",
+  "source": "battle/script/battle1427.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld2fd1884_1f44",
+  "source": "battle/script/battle1427.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld2fd1884_1f97",
+  "source": "battle/script/battle1427.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld2fd1884_1fa3",
+  "source": "battle/script/battle1427.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld2fd1884_4439",
+  "source": "battle/script/battle1427.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l05e6d9fb_1d0a",
+  "source": "battle/script/battle1428.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l05e6d9fb_1d66",
+  "source": "battle/script/battle1428.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l05e6d9fb_1f44",
+  "source": "battle/script/battle1428.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l05e6d9fb_1f97",
+  "source": "battle/script/battle1428.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l05e6d9fb_1fa3",
+  "source": "battle/script/battle1428.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l05e6d9fb_4439",
+  "source": "battle/script/battle1428.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l97ba3260_1d0a",
+  "source": "battle/script/battle1429.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l97ba3260_1d66",
+  "source": "battle/script/battle1429.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l97ba3260_1f44",
+  "source": "battle/script/battle1429.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l97ba3260_1f97",
+  "source": "battle/script/battle1429.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l97ba3260_1fa3",
+  "source": "battle/script/battle1429.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l97ba3260_4439",
+  "source": "battle/script/battle1429.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb75a0394_1d0a",
+  "source": "battle/script/battle1500.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb75a0394_1d66",
+  "source": "battle/script/battle1500.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb75a0394_1f44",
+  "source": "battle/script/battle1500.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb75a0394_1f97",
+  "source": "battle/script/battle1500.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb75a0394_1fa3",
+  "source": "battle/script/battle1500.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb75a0394_4439",
+  "source": "battle/script/battle1500.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l1c07f81f_1d0a",
+  "source": "battle/script/battle1501.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l1c07f81f_1d66",
+  "source": "battle/script/battle1501.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l1c07f81f_1f44",
+  "source": "battle/script/battle1501.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l1c07f81f_1f97",
+  "source": "battle/script/battle1501.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l1c07f81f_1fa3",
+  "source": "battle/script/battle1501.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l1c07f81f_4439",
+  "source": "battle/script/battle1501.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "la4f81328_1d0a",
+  "source": "battle/script/battle1502.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "la4f81328_1d66",
+  "source": "battle/script/battle1502.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "la4f81328_1f44",
+  "source": "battle/script/battle1502.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "la4f81328_1f97",
+  "source": "battle/script/battle1502.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "la4f81328_1fa3",
+  "source": "battle/script/battle1502.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "la4f81328_4439",
+  "source": "battle/script/battle1502.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "le2df77dd_1d0a",
+  "source": "battle/script/battle1503.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "le2df77dd_1d66",
+  "source": "battle/script/battle1503.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "le2df77dd_1f44",
+  "source": "battle/script/battle1503.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "le2df77dd_1f97",
+  "source": "battle/script/battle1503.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "le2df77dd_1fa3",
+  "source": "battle/script/battle1503.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "le2df77dd_4439",
+  "source": "battle/script/battle1503.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "le30d6c29_1d0a",
+  "source": "battle/script/battle1504.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "le30d6c29_1d66",
+  "source": "battle/script/battle1504.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "le30d6c29_1f44",
+  "source": "battle/script/battle1504.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "le30d6c29_1f97",
+  "source": "battle/script/battle1504.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "le30d6c29_1fa3",
+  "source": "battle/script/battle1504.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "le30d6c29_4439",
+  "source": "battle/script/battle1504.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l63304129_1d0a",
+  "source": "battle/script/battle1505.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l63304129_1d66",
+  "source": "battle/script/battle1505.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l63304129_1f44",
+  "source": "battle/script/battle1505.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l63304129_1f97",
+  "source": "battle/script/battle1505.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l63304129_1fa3",
+  "source": "battle/script/battle1505.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l63304129_4439",
+  "source": "battle/script/battle1505.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld20fcba3_1d0a",
+  "source": "battle/script/battle1506.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld20fcba3_1d66",
+  "source": "battle/script/battle1506.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld20fcba3_1f44",
+  "source": "battle/script/battle1506.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld20fcba3_1f97",
+  "source": "battle/script/battle1506.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld20fcba3_1fa3",
+  "source": "battle/script/battle1506.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld20fcba3_4439",
+  "source": "battle/script/battle1506.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld3528c25_1d0a",
+  "source": "battle/script/battle1507.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld3528c25_1d66",
+  "source": "battle/script/battle1507.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld3528c25_1f44",
+  "source": "battle/script/battle1507.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld3528c25_1f97",
+  "source": "battle/script/battle1507.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld3528c25_1fa3",
+  "source": "battle/script/battle1507.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld3528c25_4439",
+  "source": "battle/script/battle1507.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l3c1fd3ca_1d0a",
+  "source": "battle/script/battle1508.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l3c1fd3ca_1d66",
+  "source": "battle/script/battle1508.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l3c1fd3ca_1f44",
+  "source": "battle/script/battle1508.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l3c1fd3ca_1f97",
+  "source": "battle/script/battle1508.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l3c1fd3ca_1fa3",
+  "source": "battle/script/battle1508.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l3c1fd3ca_4439",
+  "source": "battle/script/battle1508.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l718f715b_1d0a",
+  "source": "battle/script/battle1509.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l718f715b_1d66",
+  "source": "battle/script/battle1509.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l718f715b_1f44",
+  "source": "battle/script/battle1509.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l718f715b_1f97",
+  "source": "battle/script/battle1509.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l718f715b_1fa3",
+  "source": "battle/script/battle1509.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l718f715b_4439",
+  "source": "battle/script/battle1509.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "le6060463_1d0a",
+  "source": "battle/script/battle1510.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "le6060463_1d66",
+  "source": "battle/script/battle1510.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "le6060463_1f44",
+  "source": "battle/script/battle1510.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "le6060463_1f97",
+  "source": "battle/script/battle1510.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "le6060463_1fa3",
+  "source": "battle/script/battle1510.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "le6060463_4439",
+  "source": "battle/script/battle1510.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l25a96258_1d0a",
+  "source": "battle/script/battle1511.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l25a96258_1d66",
+  "source": "battle/script/battle1511.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l25a96258_1f44",
+  "source": "battle/script/battle1511.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l25a96258_1f97",
+  "source": "battle/script/battle1511.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l25a96258_1fa3",
+  "source": "battle/script/battle1511.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l25a96258_4439",
+  "source": "battle/script/battle1511.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l61d0f27f_1d0a",
+  "source": "battle/script/battle1512.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l61d0f27f_1d66",
+  "source": "battle/script/battle1512.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l61d0f27f_1f44",
+  "source": "battle/script/battle1512.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l61d0f27f_1f97",
+  "source": "battle/script/battle1512.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l61d0f27f_1fa3",
+  "source": "battle/script/battle1512.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l61d0f27f_4439",
+  "source": "battle/script/battle1512.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb4e24653_1d0a",
+  "source": "battle/script/battle1513.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb4e24653_1d66",
+  "source": "battle/script/battle1513.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb4e24653_1f44",
+  "source": "battle/script/battle1513.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb4e24653_1f97",
+  "source": "battle/script/battle1513.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb4e24653_1fa3",
+  "source": "battle/script/battle1513.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb4e24653_4439",
+  "source": "battle/script/battle1513.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lae14c218_1d0a",
+  "source": "battle/script/battle1514.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lae14c218_1d66",
+  "source": "battle/script/battle1514.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lae14c218_1f44",
+  "source": "battle/script/battle1514.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lae14c218_1f97",
+  "source": "battle/script/battle1514.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lae14c218_1fa3",
+  "source": "battle/script/battle1514.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lae14c218_4439",
+  "source": "battle/script/battle1514.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l34eb4cf9_1d0a",
+  "source": "battle/script/battle1515.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l34eb4cf9_1d66",
+  "source": "battle/script/battle1515.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l34eb4cf9_1f44",
+  "source": "battle/script/battle1515.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l34eb4cf9_1f97",
+  "source": "battle/script/battle1515.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l34eb4cf9_1fa3",
+  "source": "battle/script/battle1515.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l34eb4cf9_4439",
+  "source": "battle/script/battle1515.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lafd02bf9_1d0a",
+  "source": "battle/script/battle1600.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lafd02bf9_1d66",
+  "source": "battle/script/battle1600.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lafd02bf9_1f44",
+  "source": "battle/script/battle1600.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lafd02bf9_1f97",
+  "source": "battle/script/battle1600.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lafd02bf9_1fa3",
+  "source": "battle/script/battle1600.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lafd02bf9_4439",
+  "source": "battle/script/battle1600.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l515c949b_1d0a",
+  "source": "battle/script/battle1601.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l515c949b_1d66",
+  "source": "battle/script/battle1601.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l515c949b_1f44",
+  "source": "battle/script/battle1601.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l515c949b_1f97",
+  "source": "battle/script/battle1601.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l515c949b_1fa3",
+  "source": "battle/script/battle1601.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l515c949b_4439",
+  "source": "battle/script/battle1601.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lfca88ae2_1d0a",
+  "source": "battle/script/battle1602.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lfca88ae2_1d66",
+  "source": "battle/script/battle1602.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lfca88ae2_1f44",
+  "source": "battle/script/battle1602.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lfca88ae2_1f97",
+  "source": "battle/script/battle1602.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lfca88ae2_1fa3",
+  "source": "battle/script/battle1602.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lfca88ae2_4439",
+  "source": "battle/script/battle1602.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l04b30eff_1d0a",
+  "source": "battle/script/battle1603.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l04b30eff_1d66",
+  "source": "battle/script/battle1603.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l04b30eff_1f44",
+  "source": "battle/script/battle1603.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l04b30eff_1f97",
+  "source": "battle/script/battle1603.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l04b30eff_1fa3",
+  "source": "battle/script/battle1603.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l04b30eff_4439",
+  "source": "battle/script/battle1603.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l20175b7a_1d0a",
+  "source": "battle/script/battle1604.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l20175b7a_1d66",
+  "source": "battle/script/battle1604.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l20175b7a_1f44",
+  "source": "battle/script/battle1604.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l20175b7a_1f97",
+  "source": "battle/script/battle1604.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l20175b7a_1fa3",
+  "source": "battle/script/battle1604.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l20175b7a_4439",
+  "source": "battle/script/battle1604.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l7939569f_1d0a",
+  "source": "battle/script/battle1605.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l7939569f_1d66",
+  "source": "battle/script/battle1605.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l7939569f_1f44",
+  "source": "battle/script/battle1605.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l7939569f_1f97",
+  "source": "battle/script/battle1605.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l7939569f_1fa3",
+  "source": "battle/script/battle1605.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l7939569f_4439",
+  "source": "battle/script/battle1605.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l0c37eb64_1d0a",
+  "source": "battle/script/battle1606.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l0c37eb64_1d66",
+  "source": "battle/script/battle1606.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l0c37eb64_1f44",
+  "source": "battle/script/battle1606.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l0c37eb64_1f97",
+  "source": "battle/script/battle1606.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l0c37eb64_1fa3",
+  "source": "battle/script/battle1606.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l0c37eb64_4439",
+  "source": "battle/script/battle1606.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc431c195_1d0a",
+  "source": "battle/script/battle1607.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc431c195_1d66",
+  "source": "battle/script/battle1607.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc431c195_1f44",
+  "source": "battle/script/battle1607.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc431c195_1f97",
+  "source": "battle/script/battle1607.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc431c195_1fa3",
+  "source": "battle/script/battle1607.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc431c195_4439",
+  "source": "battle/script/battle1607.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf5162afd_1d0a",
+  "source": "battle/script/battle1608.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf5162afd_1d66",
+  "source": "battle/script/battle1608.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf5162afd_1f44",
+  "source": "battle/script/battle1608.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf5162afd_1f97",
+  "source": "battle/script/battle1608.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf5162afd_1fa3",
+  "source": "battle/script/battle1608.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf5162afd_4439",
+  "source": "battle/script/battle1608.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l29fe8507_1d0a",
+  "source": "battle/script/battle1609.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l29fe8507_1d66",
+  "source": "battle/script/battle1609.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l29fe8507_1f44",
+  "source": "battle/script/battle1609.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l29fe8507_1f97",
+  "source": "battle/script/battle1609.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l29fe8507_1fa3",
+  "source": "battle/script/battle1609.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l29fe8507_4439",
+  "source": "battle/script/battle1609.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l7a25f0d4_1d0a",
+  "source": "battle/script/battle2000.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l7a25f0d4_1d66",
+  "source": "battle/script/battle2000.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l7a25f0d4_1f44",
+  "source": "battle/script/battle2000.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l7a25f0d4_1f97",
+  "source": "battle/script/battle2000.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l7a25f0d4_1fa3",
+  "source": "battle/script/battle2000.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l7a25f0d4_4439",
+  "source": "battle/script/battle2000.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l446c559b_1d0a",
+  "source": "battle/script/battle2001.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l446c559b_1d66",
+  "source": "battle/script/battle2001.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l446c559b_1f44",
+  "source": "battle/script/battle2001.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l446c559b_1f97",
+  "source": "battle/script/battle2001.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l446c559b_1fa3",
+  "source": "battle/script/battle2001.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l446c559b_4439",
+  "source": "battle/script/battle2001.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lcdc5573d_1d0a",
+  "source": "battle/script/battle2002.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lcdc5573d_1d66",
+  "source": "battle/script/battle2002.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lcdc5573d_1f44",
+  "source": "battle/script/battle2002.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lcdc5573d_1f97",
+  "source": "battle/script/battle2002.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lcdc5573d_1fa3",
+  "source": "battle/script/battle2002.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lcdc5573d_4439",
+  "source": "battle/script/battle2002.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l924e01a4_1d0a",
+  "source": "battle/script/battle9998.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l924e01a4_1d66",
+  "source": "battle/script/battle9998.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l924e01a4_1f44",
+  "source": "battle/script/battle9998.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l924e01a4_1f97",
+  "source": "battle/script/battle9998.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l924e01a4_1fa3",
+  "source": "battle/script/battle9998.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l924e01a4_4439",
+  "source": "battle/script/battle9998.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lfb96ef75_1d0a",
+  "source": "battle/script/battle9999.lbn",
+  "offset": 7434,
+  "ptr": [
+   7430
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lfb96ef75_1d66",
+  "source": "battle/script/battle9999.lbn",
+  "offset": 7526,
+  "ptr": [
+   7522
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lfb96ef75_1f44",
+  "source": "battle/script/battle9999.lbn",
+  "offset": 8004,
+  "ptr": [
+   8000
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lfb96ef75_1f97",
+  "source": "battle/script/battle9999.lbn",
+  "offset": 8087,
+  "ptr": [
+   8083
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lfb96ef75_1fa3",
+  "source": "battle/script/battle9999.lbn",
+  "offset": 8099,
+  "ptr": [
+   8095
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lfb96ef75_4439",
+  "source": "battle/script/battle9999.lbn",
+  "offset": 17465,
+  "ptr": [
+   17461
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ }
+]

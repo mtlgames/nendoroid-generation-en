@@ -1,0 +1,3154 @@
+[
+ {
+  "id": "ld4a99cba_1bb3",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s000.lbn",
+  "offset": 7091,
+  "ptr": [
+   7087
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4a99cba_1c0f",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s000.lbn",
+  "offset": 7183,
+  "ptr": [
+   7179
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4a99cba_1ded",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s000.lbn",
+  "offset": 7661,
+  "ptr": [
+   7657
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4a99cba_1e40",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s000.lbn",
+  "offset": 7744,
+  "ptr": [
+   7740
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4a99cba_1e4c",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s000.lbn",
+  "offset": 7756,
+  "ptr": [
+   7752
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4a99cba_42e2",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s000.lbn",
+  "offset": 17122,
+  "ptr": [
+   17118
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4a99cba_4d92",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s000.lbn",
+  "offset": 19858,
+  "ptr": [
+   19854
+  ],
+  "size": 84,
+  "max": null,
+  "box": "lbn",
+  "speaker": "森の住人",
+  "jp": "[TALK 森の住人]道に迷っちゃったかな…。\nどこが出口だっけ…?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4a99cba_5ff9",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s000.lbn",
+  "offset": 24569,
+  "ptr": [
+   24565
+  ],
+  "size": 107,
+  "max": null,
+  "box": "lbn",
+  "speaker": "みくる",
+  "jp": "[TALK みくる]あれ?\nみなさんが集まって……。\nいったい何をしているんでしょう?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4a99cba_60b1",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s000.lbn",
+  "offset": 24753,
+  "ptr": [
+   24749
+  ],
+  "size": 89,
+  "max": null,
+  "box": "lbn",
+  "speaker": "紅莉栖",
+  "jp": "[TALK 紅莉栖]嫌な予感しかしないけど、\n見に行ってみましょうか。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4a99cba_67ed",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s000.lbn",
+  "offset": 26605,
+  "ptr": [
+   26601
+  ],
+  "size": 158,
+  "max": null,
+  "box": "lbn",
+  "speaker": "セイバー",
+  "jp": "[TALK セイバー]やりました!\nついに念願の[COL SYS_NAM]イチゴ[COL SYS_DEF]を手に入れましたよ!\nああ、なんという美しい輝き!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4a99cba_68d2",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s000.lbn",
+  "offset": 26834,
+  "ptr": [
+   26830
+  ],
+  "size": 122,
+  "max": null,
+  "box": "lbn",
+  "speaker": "みくる",
+  "jp": "[TALK みくる]わぁ、とても美味しそう!\nよかったですね、[COL SYS_CHR]セイバー[COL SYS_DEF]さん。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4a99cba_6971",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s000.lbn",
+  "offset": 26993,
+  "ptr": [
+   26989
+  ],
+  "size": 97,
+  "max": null,
+  "box": "lbn",
+  "speaker": "紅莉栖",
+  "jp": "[TALK 紅莉栖]じゃあ、森の奥の[COL SYS_NAM]聖樹[COL SYS_DEF]を目指しましょう!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l64db1f4e_1be5",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s001.lbn",
+  "offset": 7141,
+  "ptr": [
+   7137
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l64db1f4e_1c41",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s001.lbn",
+  "offset": 7233,
+  "ptr": [
+   7229
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l64db1f4e_1e1f",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s001.lbn",
+  "offset": 7711,
+  "ptr": [
+   7707
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l64db1f4e_1e72",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s001.lbn",
+  "offset": 7794,
+  "ptr": [
+   7790
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l64db1f4e_1e7e",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s001.lbn",
+  "offset": 7806,
+  "ptr": [
+   7802
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l64db1f4e_4314",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s001.lbn",
+  "offset": 17172,
+  "ptr": [
+   17168
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l64db1f4e_4bfb",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s001.lbn",
+  "offset": 19451,
+  "ptr": [
+   19447
+  ],
+  "size": 284,
+  "max": null,
+  "box": "lbn",
+  "speaker": "森の住人",
+  "jp": "[TALK 森の住人][COL SYS_NAM]運[COL SYS_DEF]って軽視しがちじゃない?\nでも、攻撃の[COL SYS_NAM]命中率[COL SYS_DEF]、[COL SYS_NAM]回避率[COL SYS_DEF]、[COL SYS_NAM]クリティカル率[COL SYS_DEF]に影響するんだ。\nこれは軽視できないよね!!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l64db1f4e_4e72",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s001.lbn",
+  "offset": 20082,
+  "ptr": [
+   20078
+  ],
+  "size": 129,
+  "max": null,
+  "box": "lbn",
+  "speaker": "森の住人",
+  "jp": "[TALK 森の住人]ここに橋があったんだけど、\n今は修理中なんだよ。\n早く修理終わらないかなー。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l64db1f4e_4f32",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s001.lbn",
+  "offset": 20274,
+  "ptr": [
+   20270
+  ],
+  "size": 96,
+  "max": null,
+  "box": "lbn",
+  "speaker": "森の住人",
+  "jp": "[TALK 森の住人]橋の修理が終わったよ!\nこれで楽に向こう岸に行けるね。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l64db1f4e_53a5",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s001.lbn",
+  "offset": 21413,
+  "ptr": [
+   21409
+  ],
+  "size": 190,
+  "max": null,
+  "box": "lbn",
+  "speaker": "森の住人",
+  "jp": "[TALK 森の住人][COL SYS_NAM]果物[COL SYS_DEF]?　ここにはなってないよー。\nたしか…北の池の辺りで[COL SYS_NAM]メロン[COL SYS_DEF]を見た気がするなー。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf53e4d69_1b9b",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s002.lbn",
+  "offset": 7067,
+  "ptr": [
+   7063
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf53e4d69_1bf7",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s002.lbn",
+  "offset": 7159,
+  "ptr": [
+   7155
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf53e4d69_1dd5",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s002.lbn",
+  "offset": 7637,
+  "ptr": [
+   7633
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf53e4d69_1e28",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s002.lbn",
+  "offset": 7720,
+  "ptr": [
+   7716
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf53e4d69_1e34",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s002.lbn",
+  "offset": 7732,
+  "ptr": [
+   7728
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf53e4d69_42ca",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s002.lbn",
+  "offset": 17098,
+  "ptr": [
+   17094
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lfb8cfd60_2f8f",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s003.lbn",
+  "offset": 12175,
+  "ptr": [
+   12171
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lfb8cfd60_2feb",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s003.lbn",
+  "offset": 12267,
+  "ptr": [
+   12263
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lfb8cfd60_31c9",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s003.lbn",
+  "offset": 12745,
+  "ptr": [
+   12741
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lfb8cfd60_321c",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s003.lbn",
+  "offset": 12828,
+  "ptr": [
+   12824
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lfb8cfd60_3228",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s003.lbn",
+  "offset": 12840,
+  "ptr": [
+   12836
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lfb8cfd60_56be",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s003.lbn",
+  "offset": 22206,
+  "ptr": [
+   22202
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lfb8cfd60_5c9c",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s003.lbn",
+  "offset": 23708,
+  "ptr": [
+   23704
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lfb8cfd60_5cf8",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s003.lbn",
+  "offset": 23800,
+  "ptr": [
+   23796
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lfb8cfd60_5ed6",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s003.lbn",
+  "offset": 24278,
+  "ptr": [
+   24274
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lfb8cfd60_5f29",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s003.lbn",
+  "offset": 24361,
+  "ptr": [
+   24357
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lfb8cfd60_5f35",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s003.lbn",
+  "offset": 24373,
+  "ptr": [
+   24369
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lfb8cfd60_83cb",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s003.lbn",
+  "offset": 33739,
+  "ptr": [
+   33735
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l0669820f_1c80",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s004.lbn",
+  "offset": 7296,
+  "ptr": [
+   7292
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l0669820f_1cdc",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s004.lbn",
+  "offset": 7388,
+  "ptr": [
+   7384
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l0669820f_1eba",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s004.lbn",
+  "offset": 7866,
+  "ptr": [
+   7862
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l0669820f_1f0d",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s004.lbn",
+  "offset": 7949,
+  "ptr": [
+   7945
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l0669820f_1f19",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s004.lbn",
+  "offset": 7961,
+  "ptr": [
+   7957
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l0669820f_43af",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s004.lbn",
+  "offset": 17327,
+  "ptr": [
+   17323
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l0669820f_4dac",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s004.lbn",
+  "offset": 19884,
+  "ptr": [
+   19880
+  ],
+  "size": 56,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒]天気が良くて気持ちいいですね!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l0669820f_4eda",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s004.lbn",
+  "offset": 20186,
+  "ptr": [
+   20182
+  ],
+  "size": 116,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒]友達とハイキングに来てるの。\nこの森の景色はキレイだから、癒されるね。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l0669820f_649b",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s004.lbn",
+  "offset": 25755,
+  "ptr": [
+   25751
+  ],
+  "size": 154,
+  "max": null,
+  "box": "lbn",
+  "speaker": "セイバー",
+  "jp": "[TALK セイバー]見つけましたよ、[COL SYS_CHR]紅莉栖[COL SYS_DEF]!\n[COL SYS_NAM]ブルーベリー[COL SYS_DEF]です!\nよかったですね!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l0669820f_655a",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s004.lbn",
+  "offset": 25946,
+  "ptr": [
+   25942
+  ],
+  "size": 51,
+  "max": null,
+  "box": "lbn",
+  "speaker": "紅莉栖",
+  "jp": "[TALK 紅莉栖]え?\nあ、ええ、嬉しいわ。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l0669820f_65cc",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s004.lbn",
+  "offset": 26060,
+  "ptr": [
+   26056
+  ],
+  "size": 95,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "ちなみに、ねんどろわーるどでは、\n果物は結構適当になっているのだ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l0669820f_665f",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s004.lbn",
+  "offset": 26207,
+  "ptr": [
+   26203
+  ],
+  "size": 65,
+  "max": null,
+  "box": "lbn",
+  "speaker": "みくる",
+  "jp": "[TALK みくる]それでは、さっそく集めましょうね!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l0669820f_6802",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s004.lbn",
+  "offset": 26626,
+  "ptr": [
+   26622
+  ],
+  "size": 65,
+  "max": null,
+  "box": "lbn",
+  "speaker": "アマゾネス",
+  "jp": "[TALK アマゾネス]その木に近づかないでください!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l0669820f_6ec7",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s004.lbn",
+  "offset": 28359,
+  "ptr": [
+   28355
+  ],
+  "size": 155,
+  "max": null,
+  "box": "lbn",
+  "speaker": "セイバー",
+  "jp": "[TALK セイバー]まずは[COL SYS_NAM]ブルーベリー[COL SYS_DEF]を入手しました!\nよかったですね、[COL SYS_CHR]紅莉栖[COL SYS_DEF]!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l0669820f_6f95",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s004.lbn",
+  "offset": 28565,
+  "ptr": [
+   28561
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "紅莉栖",
+  "jp": "[TALK 紅莉栖]え?　ええ……。\nサンクス。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l0669820f_701a",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s004.lbn",
+  "offset": 28698,
+  "ptr": [
+   28694
+  ],
+  "size": 156,
+  "max": null,
+  "box": "lbn",
+  "speaker": "みくる",
+  "jp": "[TALK みくる]後は[COL SYS_NAM]イチゴ[COL SYS_DEF]と[COL SYS_NAM]メロン[COL SYS_DEF]ですね。\nみなさん頑張って探しましょうね。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6dbaf08b_1b9b",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s005.lbn",
+  "offset": 7067,
+  "ptr": [
+   7063
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6dbaf08b_1bf7",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s005.lbn",
+  "offset": 7159,
+  "ptr": [
+   7155
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6dbaf08b_1dd5",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s005.lbn",
+  "offset": 7637,
+  "ptr": [
+   7633
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6dbaf08b_1e28",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s005.lbn",
+  "offset": 7720,
+  "ptr": [
+   7716
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6dbaf08b_1e34",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s005.lbn",
+  "offset": 7732,
+  "ptr": [
+   7728
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6dbaf08b_42ca",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s005.lbn",
+  "offset": 17098,
+  "ptr": [
+   17094
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6285a864_1bbc",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s006.lbn",
+  "offset": 7100,
+  "ptr": [
+   7096
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6285a864_1c18",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s006.lbn",
+  "offset": 7192,
+  "ptr": [
+   7188
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6285a864_1df6",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s006.lbn",
+  "offset": 7670,
+  "ptr": [
+   7666
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6285a864_1e49",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s006.lbn",
+  "offset": 7753,
+  "ptr": [
+   7749
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6285a864_1e55",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s006.lbn",
+  "offset": 7765,
+  "ptr": [
+   7761
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6285a864_42eb",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s006.lbn",
+  "offset": 17131,
+  "ptr": [
+   17127
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6285a864_4d2f",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s006.lbn",
+  "offset": 19759,
+  "ptr": [
+   19755
+  ],
+  "size": 196,
+  "max": null,
+  "box": "lbn",
+  "speaker": "森の住人",
+  "jp": "[TALK 森の住人][COL SYS_NAM]頑丈さ[COL SYS_DEF]ってすごく大事なんですよ。\n敵から受ける[COL SYS_NAM]物理ダメージ[COL SYS_DEF]を減らす効果があるんです。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l64582e09_1bb6",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s007.lbn",
+  "offset": 7094,
+  "ptr": [
+   7090
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l64582e09_1c12",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s007.lbn",
+  "offset": 7186,
+  "ptr": [
+   7182
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l64582e09_1df0",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s007.lbn",
+  "offset": 7664,
+  "ptr": [
+   7660
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l64582e09_1e43",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s007.lbn",
+  "offset": 7747,
+  "ptr": [
+   7743
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l64582e09_1e4f",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s007.lbn",
+  "offset": 7759,
+  "ptr": [
+   7755
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l64582e09_42e5",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s007.lbn",
+  "offset": 17125,
+  "ptr": [
+   17121
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l64582e09_5bc2",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s007.lbn",
+  "offset": 23490,
+  "ptr": [
+   23486
+  ],
+  "size": 145,
+  "max": null,
+  "box": "lbn",
+  "speaker": "セイバー",
+  "jp": "[TALK セイバー]ああっ!　見つけましたよ、[COL SYS_CHR]みくる[COL SYS_DEF]!\n[COL SYS_NAM]メロン[COL SYS_DEF]です!　ほら!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l64582e09_5cc2",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s007.lbn",
+  "offset": 23746,
+  "ptr": [
+   23742
+  ],
+  "size": 65,
+  "max": null,
+  "box": "lbn",
+  "speaker": "みくる",
+  "jp": "[TALK みくる]あっ、本当ですね。\n美味しそう～。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l64582e09_5d28",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s007.lbn",
+  "offset": 23848,
+  "ptr": [
+   23844
+  ],
+  "size": 96,
+  "max": null,
+  "box": "lbn",
+  "speaker": "紅莉栖",
+  "jp": "[TALK 紅莉栖]でも、多分、このまま収穫は\nさせてもらえないのよね……?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l64582e09_5e80",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s007.lbn",
+  "offset": 24192,
+  "ptr": [
+   24188
+  ],
+  "size": 82,
+  "max": null,
+  "box": "lbn",
+  "speaker": "アマゾネス",
+  "jp": "[TALK アマゾネス]あなたたち!\n今すぐここから立ち去りなさい!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l64582e09_6623",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s007.lbn",
+  "offset": 26147,
+  "ptr": [
+   26143
+  ],
+  "size": 127,
+  "max": null,
+  "box": "lbn",
+  "speaker": "セイバー",
+  "jp": "[TALK セイバー][COL SYS_NAM]メロン[COL SYS_DEF]ですよ、[COL SYS_CHR]みくる[COL SYS_DEF]。\nよかったですね!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l64582e09_670d",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s007.lbn",
+  "offset": 26381,
+  "ptr": [
+   26377
+  ],
+  "size": 104,
+  "max": null,
+  "box": "lbn",
+  "speaker": "みくる",
+  "jp": "[TALK みくる]はい!\nありがとうございます、[COL SYS_CHR]セイバー[COL SYS_DEF]さん。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l64582e09_67a4",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s007.lbn",
+  "offset": 26532,
+  "ptr": [
+   26528
+  ],
+  "size": 109,
+  "max": null,
+  "box": "lbn",
+  "speaker": "紅莉栖",
+  "jp": "[TALK 紅莉栖]残すは[COL SYS_NAM]イチゴ[COL SYS_DEF]ね。\n探しながら先に進みましょう。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l69142bfa_1bbc",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s008.lbn",
+  "offset": 7100,
+  "ptr": [
+   7096
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l69142bfa_1c18",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s008.lbn",
+  "offset": 7192,
+  "ptr": [
+   7188
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l69142bfa_1df6",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s008.lbn",
+  "offset": 7670,
+  "ptr": [
+   7666
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l69142bfa_1e49",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s008.lbn",
+  "offset": 7753,
+  "ptr": [
+   7749
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l69142bfa_1e55",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s008.lbn",
+  "offset": 7765,
+  "ptr": [
+   7761
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l69142bfa_42eb",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s008.lbn",
+  "offset": 17131,
+  "ptr": [
+   17127
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l69142bfa_4d39",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s008.lbn",
+  "offset": 19769,
+  "ptr": [
+   19765
+  ],
+  "size": 184,
+  "max": null,
+  "box": "lbn",
+  "speaker": "森の住人",
+  "jp": "[TALK 森の住人][COL SYS_NAM]ブルーベリー[COL SYS_DEF]が収穫時だよっ!\nここの道を行った所に[COL SYS_NAM]ブルーベリー[COL SYS_DEF]の木があるよー。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lcbe865f0_1bbc",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s009.lbn",
+  "offset": 7100,
+  "ptr": [
+   7096
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lcbe865f0_1c18",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s009.lbn",
+  "offset": 7192,
+  "ptr": [
+   7188
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lcbe865f0_1df6",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s009.lbn",
+  "offset": 7670,
+  "ptr": [
+   7666
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lcbe865f0_1e49",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s009.lbn",
+  "offset": 7753,
+  "ptr": [
+   7749
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lcbe865f0_1e55",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s009.lbn",
+  "offset": 7765,
+  "ptr": [
+   7761
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lcbe865f0_42eb",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s009.lbn",
+  "offset": 17131,
+  "ptr": [
+   17127
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lcbe865f0_4ae9",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s009.lbn",
+  "offset": 19177,
+  "ptr": [
+   19173
+  ],
+  "size": 100,
+  "max": null,
+  "box": "lbn",
+  "speaker": "森の住人",
+  "jp": "[TALK 森の住人]こんにちは。\nここは[COL SYS_NAM]ねんどろの森[COL SYS_DEF]です。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "laa4c9500_1b9b",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s010.lbn",
+  "offset": 7067,
+  "ptr": [
+   7063
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "laa4c9500_1bf7",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s010.lbn",
+  "offset": 7159,
+  "ptr": [
+   7155
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "laa4c9500_1dd5",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s010.lbn",
+  "offset": 7637,
+  "ptr": [
+   7633
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "laa4c9500_1e28",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s010.lbn",
+  "offset": 7720,
+  "ptr": [
+   7716
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "laa4c9500_1e34",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s010.lbn",
+  "offset": 7732,
+  "ptr": [
+   7728
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "laa4c9500_42ca",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s010.lbn",
+  "offset": 17098,
+  "ptr": [
+   17094
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf30764b8_1b9b",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s011.lbn",
+  "offset": 7067,
+  "ptr": [
+   7063
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf30764b8_1bf7",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s011.lbn",
+  "offset": 7159,
+  "ptr": [
+   7155
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf30764b8_1dd5",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s011.lbn",
+  "offset": 7637,
+  "ptr": [
+   7633
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf30764b8_1e28",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s011.lbn",
+  "offset": 7720,
+  "ptr": [
+   7716
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf30764b8_1e34",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s011.lbn",
+  "offset": 7732,
+  "ptr": [
+   7728
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf30764b8_42ca",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/st06_s011.lbn",
+  "offset": 17098,
+  "ptr": [
+   17094
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l12f1e4d4_1b19",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_00.lbn",
+  "offset": 6937,
+  "ptr": [
+   6933
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l12f1e4d4_1b75",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_00.lbn",
+  "offset": 7029,
+  "ptr": [
+   7025
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l12f1e4d4_1d53",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_00.lbn",
+  "offset": 7507,
+  "ptr": [
+   7503
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l12f1e4d4_1da6",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_00.lbn",
+  "offset": 7590,
+  "ptr": [
+   7586
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l12f1e4d4_1db2",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_00.lbn",
+  "offset": 7602,
+  "ptr": [
+   7598
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l12f1e4d4_4248",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_00.lbn",
+  "offset": 16968,
+  "ptr": [
+   16964
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l12f1e4d4_55e5",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_00.lbn",
+  "offset": 21989,
+  "ptr": [
+   21985
+  ],
+  "size": 90,
+  "max": null,
+  "box": "lbn",
+  "speaker": "セイバー",
+  "jp": "[TALK_R セイバー]出ましたね……!\nまた私たちの邪魔をするんですか!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l12f1e4d4_5677",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_00.lbn",
+  "offset": 22135,
+  "ptr": [
+   22131
+  ],
+  "size": 80,
+  "max": null,
+  "box": "lbn",
+  "speaker": "紅莉栖",
+  "jp": "[TALK_R 紅莉栖]一応聞くけど、\nどうして近づいちゃダメなの?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l12f1e4d4_5721",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_00.lbn",
+  "offset": 22305,
+  "ptr": [
+   22301
+  ],
+  "size": 77,
+  "max": null,
+  "box": "lbn",
+  "speaker": "アマゾネス",
+  "jp": "[TALK_L アマゾネス]その木は、\nわたしたちの木だからです!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l12f1e4d4_57a3",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_00.lbn",
+  "offset": 22435,
+  "ptr": [
+   22431
+  ],
+  "size": 52,
+  "max": null,
+  "box": "lbn",
+  "speaker": "みくる",
+  "jp": "[TALK_R みくる]そ、そうだったんですか?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l12f1e4d4_57f3",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_00.lbn",
+  "offset": 22515,
+  "ptr": [
+   22511
+  ],
+  "size": 114,
+  "max": null,
+  "box": "lbn",
+  "speaker": "紅莉栖",
+  "jp": "[TALK_R 紅莉栖]…って、違うでしょ!\nここはみんなの森よ!\n誰かの木なんて1本もないわ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l12f1e4d4_58dd",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_00.lbn",
+  "offset": 22749,
+  "ptr": [
+   22745
+  ],
+  "size": 162,
+  "max": null,
+  "box": "lbn",
+  "speaker": "アマゾネス",
+  "jp": "[TALK_L アマゾネス]とにかく、あなたたちに\n[COL SYS_NAM]ブルーベリー[COL SYS_DEF]は一粒たりとも渡しません!\nチカラずくでも!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l12f1e4d4_59ae",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_00.lbn",
+  "offset": 22958,
+  "ptr": [
+   22954
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "紅莉栖",
+  "jp": "[TALK_R 紅莉栖]もう理屈も何もないわね。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l12f1e4d4_5a09",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_00.lbn",
+  "offset": 23049,
+  "ptr": [
+   23045
+  ],
+  "size": 150,
+  "max": null,
+  "box": "lbn",
+  "speaker": "セイバー",
+  "jp": "[TALK_R セイバー]やはり、私たちを困らせたいだけの\nようですね……。\nでは、遠慮無く戦わせてもらいましょう!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l12f1e4d4_5ab2",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_00.lbn",
+  "offset": 23218,
+  "ptr": [
+   23214
+  ],
+  "size": 74,
+  "max": null,
+  "box": "lbn",
+  "speaker": "みくる",
+  "jp": "[TALK_R みくる]ふぇぇ～、結局戦うことになるんですか!?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l12f1e4d4_5b3e",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_00.lbn",
+  "offset": 23358,
+  "ptr": [
+   23354
+  ],
+  "size": 122,
+  "max": null,
+  "box": "lbn",
+  "speaker": "紅莉栖",
+  "jp": "[TALK_R 紅莉栖]さあ、聞かせてもらうわよ。\nどうして私たちを困らせようと\nしていたのか。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l12f1e4d4_5bdd",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_00.lbn",
+  "offset": 23517,
+  "ptr": [
+   23513
+  ],
+  "size": 99,
+  "max": null,
+  "box": "lbn",
+  "speaker": "アマゾネス",
+  "jp": "[TALK_L アマゾネス]困らせる?　わたしたちが……?\nそんなことしないよ……",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l12f1e4d4_5c53",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_00.lbn",
+  "offset": 23635,
+  "ptr": [
+   23631
+  ],
+  "size": 156,
+  "max": null,
+  "box": "lbn",
+  "speaker": "セイバー",
+  "jp": "[TALK_R セイバー]しない?\nさっきまで[COL SYS_NAM]ブルーベリー[COL SYS_DEF]の収穫を\n邪魔しようとしていたではないですか!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l12f1e4d4_5d0b",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_00.lbn",
+  "offset": 23819,
+  "ptr": [
+   23815
+  ],
+  "size": 175,
+  "max": null,
+  "box": "lbn",
+  "speaker": "アマゾネス",
+  "jp": "[TALK_L アマゾネス][COL SYS_NAM]ブルーベリー[COL SYS_DEF]?\nそういえば、[COL SYS_NAM]ブルーベリー[COL SYS_DEF]を守れって\n言われたような……",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l12f1e4d4_5dcd",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_00.lbn",
+  "offset": 24013,
+  "ptr": [
+   24009
+  ],
+  "size": 76,
+  "max": null,
+  "box": "lbn",
+  "speaker": "みくる",
+  "jp": "[TALK_R みくる]そ、そんなこと、誰に言われたんでしょう?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l12f1e4d4_5e2c",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_00.lbn",
+  "offset": 24108,
+  "ptr": [
+   24104
+  ],
+  "size": 64,
+  "max": null,
+  "box": "lbn",
+  "speaker": "アマゾネス",
+  "jp": "[TALK_L アマゾネス]えーっと……。\n知らない人。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l12f1e4d4_5e7f",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_00.lbn",
+  "offset": 24191,
+  "ptr": [
+   24187
+  ],
+  "size": 92,
+  "max": null,
+  "box": "lbn",
+  "speaker": "セイバー",
+  "jp": "[TALK_R セイバー]知らない人の言うことを聞いたのですか!?\n何故です!?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l12f1e4d4_5ef7",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_00.lbn",
+  "offset": 24311,
+  "ptr": [
+   24307
+  ],
+  "size": 119,
+  "max": null,
+  "box": "lbn",
+  "speaker": "アマゾネス",
+  "jp": "[TALK_L アマゾネス]お、怒らないでよ!\nわたしだって、わからないんだから!\nもう、帰るね!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l12f1e4d4_5f9a",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_00.lbn",
+  "offset": 24474,
+  "ptr": [
+   24470
+  ],
+  "size": 112,
+  "max": null,
+  "box": "lbn",
+  "speaker": "みくる",
+  "jp": "[TALK_R みくる]あぁ、行っちゃいましたね。\n結局、よくわかりませんでした。はぁ。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l12f1e4d4_6026",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_00.lbn",
+  "offset": 24614,
+  "ptr": [
+   24610
+  ],
+  "size": 162,
+  "max": null,
+  "box": "lbn",
+  "speaker": "紅莉栖",
+  "jp": "[TALK_L 紅莉栖]ええ。でも、\nあの子たち自身、自分が何をしていたか\nよくわかっていないようだってことが\nわかったわ。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l12f1e4d4_60e4",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_00.lbn",
+  "offset": 24804,
+  "ptr": [
+   24800
+  ],
+  "size": 103,
+  "max": null,
+  "box": "lbn",
+  "speaker": "紅莉栖",
+  "jp": "[TALK_L 紅莉栖]そして、彼女たちに指示を出した人物がいる\nということも……",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l12f1e4d4_6170",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_00.lbn",
+  "offset": 24944,
+  "ptr": [
+   24940
+  ],
+  "size": 185,
+  "max": null,
+  "box": "lbn",
+  "speaker": "セイバー",
+  "jp": "[TALK_L セイバー]何者かは知りませんが、\nそのような者に負けるわけにはいきません。\n戦いましょう!\nそして、ケーキを完成させましょう!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l12f1e4d4_623c",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_00.lbn",
+  "offset": 25148,
+  "ptr": [
+   25144
+  ],
+  "size": 179,
+  "max": null,
+  "box": "lbn",
+  "speaker": "みくる",
+  "jp": "[TALK_R みくる]大変なことになっているみたいですね……。\nえっと、それで……、\n[COL SYS_NAM]ブルーベリー[COL SYS_DEF]を集めるんですね?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l60acc189_1b19",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_01.lbn",
+  "offset": 6937,
+  "ptr": [
+   6933
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l60acc189_1b75",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_01.lbn",
+  "offset": 7029,
+  "ptr": [
+   7025
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l60acc189_1d53",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_01.lbn",
+  "offset": 7507,
+  "ptr": [
+   7503
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l60acc189_1da6",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_01.lbn",
+  "offset": 7590,
+  "ptr": [
+   7586
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l60acc189_1db2",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_01.lbn",
+  "offset": 7602,
+  "ptr": [
+   7598
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l60acc189_4248",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_01.lbn",
+  "offset": 16968,
+  "ptr": [
+   16964
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l60acc189_5330",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_01.lbn",
+  "offset": 21296,
+  "ptr": [
+   21292
+  ],
+  "size": 157,
+  "max": null,
+  "box": "lbn",
+  "speaker": "紅莉栖",
+  "jp": "[TALK_R 紅莉栖]やっぱり……。で、今度は何?\nここの[COL SYS_NAM]メロン[COL SYS_DEF]は自分たちのものだ!\nとでも主張する気?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l60acc189_5415",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_01.lbn",
+  "offset": 21525,
+  "ptr": [
+   21521
+  ],
+  "size": 180,
+  "max": null,
+  "box": "lbn",
+  "speaker": "アマゾネス",
+  "jp": "[TALK_L アマゾネス]この[COL SYS_NAM]メロン[COL SYS_DEF]は害虫に狙われています!\nわたしたちは、その害虫を\n駆除しなければならないのです!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l60acc189_54e5",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_01.lbn",
+  "offset": 21733,
+  "ptr": [
+   21729
+  ],
+  "size": 79,
+  "max": null,
+  "box": "lbn",
+  "speaker": "みくる",
+  "jp": "[TALK_R みくる]そうだったんですか～。\nそれは大変ですね。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l60acc189_5550",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_01.lbn",
+  "offset": 21840,
+  "ptr": [
+   21836
+  ],
+  "size": 124,
+  "max": null,
+  "box": "lbn",
+  "speaker": "セイバー",
+  "jp": "[TALK_R セイバー]害虫駆除なら私も手伝おう。\n大切な[COL SYS_NAM]メロン[COL SYS_DEF]を守るために!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l60acc189_55df",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_01.lbn",
+  "offset": 21983,
+  "ptr": [
+   21979
+  ],
+  "size": 115,
+  "max": null,
+  "box": "lbn",
+  "speaker": "アマゾネス",
+  "jp": "[TALK_L アマゾネス]それは助かります…。\nでは、そこでおとなしくしていてください。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l60acc189_566e",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_01.lbn",
+  "offset": 22126,
+  "ptr": [
+   22122
+  ],
+  "size": 92,
+  "max": null,
+  "box": "lbn",
+  "speaker": "セイバー",
+  "jp": "[TALK_R セイバー]おとなしく?\nそれでは害虫の退治はできませんが……",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l60acc189_5754",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_01.lbn",
+  "offset": 22356,
+  "ptr": [
+   22352
+  ],
+  "size": 68,
+  "max": null,
+  "box": "lbn",
+  "speaker": "アマゾネス",
+  "jp": "[TALK_L アマゾネス]いいえ。\nそれで問題ありません!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l60acc189_57d0",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_01.lbn",
+  "offset": 22480,
+  "ptr": [
+   22476
+  ],
+  "size": 89,
+  "max": null,
+  "box": "lbn",
+  "speaker": "みくる",
+  "jp": "[TALK_R みくる]ふえぇっ!?\nどどどうして戦闘態勢になるんですかぁ!?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l60acc189_5862",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_01.lbn",
+  "offset": 22626,
+  "ptr": [
+   22622
+  ],
+  "size": 124,
+  "max": null,
+  "box": "lbn",
+  "speaker": "アマゾネス",
+  "jp": "[TALK_L アマゾネス]それは、[COL SYS_NAM]メロン[COL SYS_DEF]を狙う害虫が、\nあなたたちだからです!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l60acc189_58f1",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_01.lbn",
+  "offset": 22769,
+  "ptr": [
+   22765
+  ],
+  "size": 59,
+  "max": null,
+  "box": "lbn",
+  "speaker": "紅莉栖",
+  "jp": "[TALK_R 紅莉栖]なっ!?\nそういうことだったの!?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l60acc189_5951",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_01.lbn",
+  "offset": 22865,
+  "ptr": [
+   22861
+  ],
+  "size": 93,
+  "max": null,
+  "box": "lbn",
+  "speaker": "アマゾネス",
+  "jp": "[TALK_L アマゾネス]そういうことです!\nなので、駆除させてもらいます!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l60acc189_59ca",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_01.lbn",
+  "offset": 22986,
+  "ptr": [
+   22982
+  ],
+  "size": 60,
+  "max": null,
+  "box": "lbn",
+  "speaker": "セイバー",
+  "jp": "[TALK_R セイバー]そんな手伝いはできません!!!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l60acc189_5a5b",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_01.lbn",
+  "offset": 23131,
+  "ptr": [
+   23127
+  ],
+  "size": 96,
+  "max": null,
+  "box": "lbn",
+  "speaker": "セイバー",
+  "jp": "[TALK_R セイバー]どうですか、貴方たち!\nまだ私たちを害虫扱いしますか?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l60acc189_5ad7",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_01.lbn",
+  "offset": 23255,
+  "ptr": [
+   23251
+  ],
+  "size": 76,
+  "max": null,
+  "box": "lbn",
+  "speaker": "アマゾネス",
+  "jp": "[TALK_L アマゾネス]が、害虫!?\nそんなヒドイことしません!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l60acc189_5b36",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_01.lbn",
+  "offset": 23350,
+  "ptr": [
+   23346
+  ],
+  "size": 120,
+  "max": null,
+  "box": "lbn",
+  "speaker": "みくる",
+  "jp": "[TALK_R みくる]ふえ～……。\nこの人たちも、自分が何をしていたのか\n覚えてないのかなぁ?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l60acc189_5bc1",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_01.lbn",
+  "offset": 23489,
+  "ptr": [
+   23485
+  ],
+  "size": 157,
+  "max": null,
+  "box": "lbn",
+  "speaker": "紅莉栖",
+  "jp": "[TALK_R 紅莉栖]あなたたちも、知らない人に指示されたの?\n[COL SYS_NAM]メロン[COL SYS_DEF]にたかる害虫を駆除しろ、とか。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l60acc189_5c71",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_01.lbn",
+  "offset": 23665,
+  "ptr": [
+   23661
+  ],
+  "size": 72,
+  "max": null,
+  "box": "lbn",
+  "speaker": "アマゾネス",
+  "jp": "[TALK_L アマゾネス]そういわれれば、そんな気も……。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l60acc189_5ccc",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_01.lbn",
+  "offset": 23756,
+  "ptr": [
+   23752
+  ],
+  "size": 70,
+  "max": null,
+  "box": "lbn",
+  "speaker": "セイバー",
+  "jp": "[TALK_R セイバー]その人には、どこで会ったのですか?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l60acc189_5d2e",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_01.lbn",
+  "offset": 23854,
+  "ptr": [
+   23850
+  ],
+  "size": 116,
+  "max": null,
+  "box": "lbn",
+  "speaker": "アマゾネス",
+  "jp": "[TALK_L アマゾネス]えーっと……。\nこの森の中だったような、\nそうじゃないような……",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l60acc189_5dca",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_01.lbn",
+  "offset": 24010,
+  "ptr": [
+   24006
+  ],
+  "size": 114,
+  "max": null,
+  "box": "lbn",
+  "speaker": "紅莉栖",
+  "jp": "[TALK_R 紅莉栖]もういいわ。\nとりあえず[COL SYS_NAM]メロン[COL SYS_DEF]を確保しましょう。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6c8fe867_1b19",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_02.lbn",
+  "offset": 6937,
+  "ptr": [
+   6933
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6c8fe867_1b75",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_02.lbn",
+  "offset": 7029,
+  "ptr": [
+   7025
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6c8fe867_1d53",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_02.lbn",
+  "offset": 7507,
+  "ptr": [
+   7503
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6c8fe867_1da6",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_02.lbn",
+  "offset": 7590,
+  "ptr": [
+   7586
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6c8fe867_1db2",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_02.lbn",
+  "offset": 7602,
+  "ptr": [
+   7598
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6c8fe867_4248",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_02.lbn",
+  "offset": 16968,
+  "ptr": [
+   16964
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6c8fe867_57f3",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_02.lbn",
+  "offset": 22515,
+  "ptr": [
+   22511
+  ],
+  "size": 103,
+  "max": null,
+  "box": "lbn",
+  "speaker": "セイバー",
+  "jp": "[TALK_R セイバー]おや?\n甘くていい香りがしますね……。\nこれは、もしや……!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6c8fe867_58b4",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_02.lbn",
+  "offset": 22708,
+  "ptr": [
+   22704
+  ],
+  "size": 218,
+  "max": null,
+  "box": "lbn",
+  "speaker": "セイバー",
+  "jp": "[TALK_R セイバー]み、見てください!　[COL SYS_NAM]イチゴ[COL SYS_DEF]です!\n彼女たちは[COL SYS_NAM]イチゴ[COL SYS_DEF]を食べてますよ!!!\n私たちもさっそくいただきましょう!!!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6c8fe867_59fc",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_02.lbn",
+  "offset": 23036,
+  "ptr": [
+   23032
+  ],
+  "size": 110,
+  "max": null,
+  "box": "lbn",
+  "speaker": "みくる",
+  "jp": "[TALK_R みくる]わたしたちは食べに来たんじゃなくて、\n収穫に来たんですよね……?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6c8fe867_5a8f",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_02.lbn",
+  "offset": 23183,
+  "ptr": [
+   23179
+  ],
+  "size": 127,
+  "max": null,
+  "box": "lbn",
+  "speaker": "紅莉栖",
+  "jp": "[TALK_R 紅莉栖]まあ、あんなに盛り上がってるんだし、\n少しくらい大目に見てあげましょうよ。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6c8fe867_5b56",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_02.lbn",
+  "offset": 23382,
+  "ptr": [
+   23378
+  ],
+  "size": 140,
+  "max": null,
+  "box": "lbn",
+  "speaker": "アマゾネス",
+  "jp": "[TALK_L アマゾネス]ダメです!\nあなたたちに[COL SYS_NAM]イチゴ[COL SYS_DEF]を食べさせるわけには\nいきません!!!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6c8fe867_5bf5",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_02.lbn",
+  "offset": 23541,
+  "ptr": [
+   23537
+  ],
+  "size": 114,
+  "max": null,
+  "box": "lbn",
+  "speaker": "セイバー",
+  "jp": "[TALK_R セイバー]何故ですか!?\nはっ!　まさか……。\n貴方たちも、私たちの妨害を……!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6c8fe867_5c8c",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_02.lbn",
+  "offset": 23692,
+  "ptr": [
+   23688
+  ],
+  "size": 173,
+  "max": null,
+  "box": "lbn",
+  "speaker": "アマゾネス",
+  "jp": "[TALK_L アマゾネス]何故ならわたしたちは、\nここになっている[COL SYS_NAM]イチゴ[COL SYS_DEF]を、\n全部食べなければならないからです!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6c8fe867_5d5e",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_02.lbn",
+  "offset": 23902,
+  "ptr": [
+   23898
+  ],
+  "size": 127,
+  "max": null,
+  "box": "lbn",
+  "speaker": "みくる",
+  "jp": "[TALK_R みくる]全部だなんてお腹を壊しちゃいますよ。\nわたしはやめたほうがいいと思います。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6c8fe867_5df9",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_02.lbn",
+  "offset": 24057,
+  "ptr": [
+   24053
+  ],
+  "size": 114,
+  "max": null,
+  "box": "lbn",
+  "speaker": "紅莉栖",
+  "jp": "[TALK_R 紅莉栖]その点に関しては、\n確かに[COL SYS_CHR]みくる[COL SYS_DEF]の言うとおりね。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6c8fe867_5ea3",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_02.lbn",
+  "offset": 24227,
+  "ptr": [
+   24223
+  ],
+  "size": 198,
+  "max": null,
+  "box": "lbn",
+  "speaker": "アマゾネス",
+  "jp": "[TALK_L アマゾネス]たとえお腹を壊してでも、\nわたしたちは食べなければダメなのです!\nあなたたちに、[COL SYS_NAM]イチゴ[COL SYS_DEF]を渡さないように!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6c8fe867_5fa1",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_02.lbn",
+  "offset": 24481,
+  "ptr": [
+   24477
+  ],
+  "size": 166,
+  "max": null,
+  "box": "lbn",
+  "speaker": "セイバー",
+  "jp": "[TALK_R セイバー]可哀想に……。\n自らを犠牲にしてまで[COL SYS_NAM]イチゴ[COL SYS_DEF]を食べろと\n命令されているのですね……。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6c8fe867_60a1",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_02.lbn",
+  "offset": 24737,
+  "ptr": [
+   24733
+  ],
+  "size": 141,
+  "max": null,
+  "box": "lbn",
+  "speaker": "セイバー",
+  "jp": "[TALK_R セイバー]ならば、私たちが救い出してみせましょう。\n貴方たちと、[COL SYS_NAM]イチゴ[COL SYS_DEF]を!!!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6c8fe867_6167",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_02.lbn",
+  "offset": 24935,
+  "ptr": [
+   24931
+  ],
+  "size": 64,
+  "max": null,
+  "box": "lbn",
+  "speaker": "みくる",
+  "jp": "[TALK_R みくる]だ、大丈夫ですか、みなさん……?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6c8fe867_61c3",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_02.lbn",
+  "offset": 25027,
+  "ptr": [
+   25023
+  ],
+  "size": 110,
+  "max": null,
+  "box": "lbn",
+  "speaker": "アマゾネス",
+  "jp": "[TALK_L アマゾネス]うぅ……。\nなんだか、お腹が一杯かも……。\n気持ち悪い……。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6c8fe867_6244",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_02.lbn",
+  "offset": 25156,
+  "ptr": [
+   25152
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "紅莉栖",
+  "jp": "[TALK_R 紅莉栖]あなたたちも知らない人に指示されたのね?\n[COL SYS_NAM]イチゴ[COL SYS_DEF]を食べろ、って。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6c8fe867_62df",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_02.lbn",
+  "offset": 25311,
+  "ptr": [
+   25307
+  ],
+  "size": 176,
+  "max": null,
+  "box": "lbn",
+  "speaker": "アマゾネス",
+  "jp": "[TALK_L アマゾネス]そういわれれば、そんな気が……。\nでも、うぷっ……!\nしばらく[COL SYS_NAM]イチゴ[COL SYS_DEF]は食べたくないわ……",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6c8fe867_63ae",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_02.lbn",
+  "offset": 25518,
+  "ptr": [
+   25514
+  ],
+  "size": 168,
+  "max": null,
+  "box": "lbn",
+  "speaker": "セイバー",
+  "jp": "[TALK_R セイバー]くっ……!\n罪のない彼女たちと[COL SYS_NAM]イチゴ[COL SYS_DEF]を酷い目に\nあわせるとは、なんという卑劣な人物だ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6c8fe867_646c",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_02.lbn",
+  "offset": 25708,
+  "ptr": [
+   25704
+  ],
+  "size": 55,
+  "max": null,
+  "box": "lbn",
+  "speaker": "セイバー",
+  "jp": "[TALK_R セイバー]許してはおけません……!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6c8fe867_64b6",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_02.lbn",
+  "offset": 25782,
+  "ptr": [
+   25778
+  ],
+  "size": 61,
+  "max": null,
+  "box": "lbn",
+  "speaker": "みくる",
+  "jp": "[TALK_L みくる]う～ん。結局誰なんでしょうか?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6c8fe867_6509",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_02.lbn",
+  "offset": 25865,
+  "ptr": [
+   25861
+  ],
+  "size": 122,
+  "max": null,
+  "box": "lbn",
+  "speaker": "みくる",
+  "jp": "[TALK_L みくる]でもでも!　[COL SYS_NAM]イチゴ[COL SYS_DEF]は手に入りそうですね?\nよかったぁ～。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6c8fe867_659f",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_02.lbn",
+  "offset": 26015,
+  "ptr": [
+   26011
+  ],
+  "size": 127,
+  "max": null,
+  "box": "lbn",
+  "speaker": "紅莉栖",
+  "jp": "[TALK_L 紅莉栖]ここまで来たら、その謎の人物の正体を\n突き止めないと、スッキリしないわね。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6c8fe867_6631",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_02.lbn",
+  "offset": 26161,
+  "ptr": [
+   26157
+  ],
+  "size": 114,
+  "max": null,
+  "box": "lbn",
+  "speaker": "セイバー",
+  "jp": "[TALK_R セイバー]私も同意見です。\n探しましょう、私たちを困らせようとした\n人物を!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6c8fe867_66b6",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_02.lbn",
+  "offset": 26294,
+  "ptr": [
+   26290
+  ],
+  "size": 62,
+  "max": null,
+  "box": "lbn",
+  "speaker": "みくる",
+  "jp": "[TALK_L みくる]ふえ?　どうやって探すんですか?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6c8fe867_6707",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_02.lbn",
+  "offset": 26375,
+  "ptr": [
+   26371
+  ],
+  "size": 152,
+  "max": null,
+  "box": "lbn",
+  "speaker": "紅莉栖",
+  "jp": "[TALK_L 紅莉栖]私たちの妨害を企んでいるのなら、\nまだこの森にいる筈よ。\nだから、このまま先に進みましょう。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6c8fe867_67bb",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_02.lbn",
+  "offset": 26555,
+  "ptr": [
+   26551
+  ],
+  "size": 196,
+  "max": null,
+  "box": "lbn",
+  "speaker": "セイバー",
+  "jp": "[TALK_R セイバー]そういえば、この森の奥にある[COL SYS_NAM]聖樹[COL SYS_DEF]に\nお祈りをすると、とても美味しい果物が\nなると聞いたことがあります。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6c8fe867_6892",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_02.lbn",
+  "offset": 26770,
+  "ptr": [
+   26766
+  ],
+  "size": 76,
+  "max": null,
+  "box": "lbn",
+  "speaker": "セイバー",
+  "jp": "[TALK_R セイバー]ついでに、その果物も手に入れましょう!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6c8fe867_68f1",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_02.lbn",
+  "offset": 26865,
+  "ptr": [
+   26861
+  ],
+  "size": 94,
+  "max": null,
+  "box": "lbn",
+  "speaker": "みくる",
+  "jp": "[TALK_L みくる]へぇ、それは珍しい果物ですね。\nわたしも見てみたい。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6c8fe867_6962",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_02.lbn",
+  "offset": 26978,
+  "ptr": [
+   26974
+  ],
+  "size": 111,
+  "max": null,
+  "box": "lbn",
+  "speaker": "紅莉栖",
+  "jp": "[TALK_L 紅莉栖]じゃあ、とりあえず、\n[COL SYS_NAM]聖樹[COL SYS_DEF]を目指しましょうか。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6c8fe867_69ed",
+  "source": "pkdata/script/main_scenario/ch03_nendo_mori_main01.kpd::ch03_nendo_mori_main01/talk_02.lbn",
+  "offset": 27117,
+  "ptr": [
+   27113
+  ],
+  "size": 105,
+  "max": null,
+  "box": "lbn",
+  "speaker": "セイバー",
+  "jp": "[TALK_R セイバー]その前に、[COL SYS_NAM]イチゴ[COL SYS_DEF]を忘れないでくださいね!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ }
+]

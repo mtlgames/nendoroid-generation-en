@@ -1,0 +1,784 @@
+[
+ {
+  "id": "mc3f5d4d5_20",
+  "source": "pkdata/shop.kpd::msg/msg_shopmenu_00.mwm",
+  "offset": 756,
+  "ptr": [
+   32
+  ],
+  "message": 0,
+  "size": 4,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "買う",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mc3f5d4d5_30",
+  "source": "pkdata/shop.kpd::msg/msg_shopmenu_00.mwm",
+  "offset": 760,
+  "ptr": [
+   48
+  ],
+  "message": 1,
+  "size": 4,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "売る",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mc3f5d4d5_40",
+  "source": "pkdata/shop.kpd::msg/msg_shopmenu_00.mwm",
+  "offset": 764,
+  "ptr": [
+   64
+  ],
+  "message": 2,
+  "size": 8,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "髪型変更",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mc3f5d4d5_50",
+  "source": "pkdata/shop.kpd::msg/msg_shopmenu_00.mwm",
+  "offset": 772,
+  "ptr": [
+   80
+  ],
+  "message": 3,
+  "size": 4,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "戻る",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mc3f5d4d5_60",
+  "source": "pkdata/shop.kpd::msg/msg_shopmenu_00.mwm",
+  "offset": 776,
+  "ptr": [
+   96
+  ],
+  "message": 4,
+  "size": 4,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "決定",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mc3f5d4d5_70",
+  "source": "pkdata/shop.kpd::msg/msg_shopmenu_00.mwm",
+  "offset": 780,
+  "ptr": [
+   112
+  ],
+  "message": 5,
+  "size": 28,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "メニューを選択してください。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mc3f5d4d5_80",
+  "source": "pkdata/shop.kpd::msg/msg_shopmenu_00.mwm",
+  "offset": 808,
+  "ptr": [
+   128
+  ],
+  "message": 6,
+  "size": 8,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ショップ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mc3f5d4d5_90",
+  "source": "pkdata/shop.kpd::msg/msg_shopmenu_00.mwm",
+  "offset": 816,
+  "ptr": [
+   144
+  ],
+  "message": 7,
+  "size": 10,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "モデル回転",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mc3f5d4d5_a0",
+  "source": "pkdata/shop.kpd::msg/msg_shopmenu_00.mwm",
+  "offset": 826,
+  "ptr": [
+   160
+  ],
+  "message": 8,
+  "size": 10,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "スキル説明",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mc3f5d4d5_b0",
+  "source": "pkdata/shop.kpd::msg/msg_shopmenu_00.mwm",
+  "offset": 756,
+  "ptr": [
+   176
+  ],
+  "message": 9,
+  "size": 0,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "",
+  "status": "data",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mc3f5d4d5_c0",
+  "source": "pkdata/shop.kpd::msg/msg_shopmenu_00.mwm",
+  "offset": 836,
+  "ptr": [
+   192
+  ],
+  "message": 10,
+  "size": 4,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "所持",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mc3f5d4d5_d0",
+  "source": "pkdata/shop.kpd::msg/msg_shopmenu_00.mwm",
+  "offset": 840,
+  "ptr": [
+   208
+  ],
+  "message": 11,
+  "size": 10,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "カテゴリ名",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mc3f5d4d5_e0",
+  "source": "pkdata/shop.kpd::msg/msg_shopmenu_00.mwm",
+  "offset": 850,
+  "ptr": [
+   224
+  ],
+  "message": 12,
+  "size": 8,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "スキル名",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mc3f5d4d5_f0",
+  "source": "pkdata/shop.kpd::msg/msg_shopmenu_00.mwm",
+  "offset": 858,
+  "ptr": [
+   240
+  ],
+  "message": 13,
+  "size": 6,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "攻撃力",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mc3f5d4d5_100",
+  "source": "pkdata/shop.kpd::msg/msg_shopmenu_00.mwm",
+  "offset": 864,
+  "ptr": [
+   256
+  ],
+  "message": 14,
+  "size": 6,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "防御力",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mc3f5d4d5_110",
+  "source": "pkdata/shop.kpd::msg/msg_shopmenu_00.mwm",
+  "offset": 870,
+  "ptr": [
+   272
+  ],
+  "message": 15,
+  "size": 44,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "この髪型に変更しますか?　(○ボタンで決定)",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mc3f5d4d5_120",
+  "source": "pkdata/shop.kpd::msg/msg_shopmenu_00.mwm",
+  "offset": 914,
+  "ptr": [
+   288
+  ],
+  "message": 16,
+  "size": 20,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "髪型を変更しました。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mc3f5d4d5_130",
+  "source": "pkdata/shop.kpd::msg/msg_shopmenu_00.mwm",
+  "offset": 934,
+  "ptr": [
+   304
+  ],
+  "message": 17,
+  "size": 46,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "髪型を変更するキャラクターを選択してください。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mc3f5d4d5_140",
+  "source": "pkdata/shop.kpd::msg/msg_shopmenu_00.mwm",
+  "offset": 980,
+  "ptr": [
+   320
+  ],
+  "message": 18,
+  "size": 42,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "この商品を買いますか?　(○ボタンで決定)",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mc3f5d4d5_150",
+  "source": "pkdata/shop.kpd::msg/msg_shopmenu_00.mwm",
+  "offset": 1022,
+  "ptr": [
+   336
+  ],
+  "message": 19,
+  "size": 2,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "G",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mc3f5d4d5_160",
+  "source": "pkdata/shop.kpd::msg/msg_shopmenu_00.mwm",
+  "offset": 1024,
+  "ptr": [
+   352
+  ],
+  "message": 20,
+  "size": 30,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "[STR ITEM_NUM]コ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mc3f5d4d5_170",
+  "source": "pkdata/shop.kpd::msg/msg_shopmenu_00.mwm",
+  "offset": 1054,
+  "ptr": [
+   368
+  ],
+  "message": 21,
+  "size": 8,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "合計金額",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mc3f5d4d5_180",
+  "source": "pkdata/shop.kpd::msg/msg_shopmenu_00.mwm",
+  "offset": 1062,
+  "ptr": [
+   384
+  ],
+  "message": 22,
+  "size": 22,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "この商品を買いますか?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mc3f5d4d5_190",
+  "source": "pkdata/shop.kpd::msg/msg_shopmenu_00.mwm",
+  "offset": 1084,
+  "ptr": [
+   400
+  ],
+  "message": 23,
+  "size": 22,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "この商品を売りますか?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mc3f5d4d5_1a0",
+  "source": "pkdata/shop.kpd::msg/msg_shopmenu_00.mwm",
+  "offset": 1106,
+  "ptr": [
+   416
+  ],
+  "message": 24,
+  "size": 8,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "個数選択",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mc3f5d4d5_1b0",
+  "source": "pkdata/shop.kpd::msg/msg_shopmenu_00.mwm",
+  "offset": 1114,
+  "ptr": [
+   432
+  ],
+  "message": 25,
+  "size": 2,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "×",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mc3f5d4d5_1c0",
+  "source": "pkdata/shop.kpd::msg/msg_shopmenu_00.mwm",
+  "offset": 1116,
+  "ptr": [
+   448
+  ],
+  "message": 26,
+  "size": 24,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "[STR MONEY]G",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mc3f5d4d5_1d0",
+  "source": "pkdata/shop.kpd::msg/msg_shopmenu_00.mwm",
+  "offset": 1140,
+  "ptr": [
+   464
+  ],
+  "message": 27,
+  "size": 6,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ソート",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mc3f5d4d5_1e0",
+  "source": "pkdata/shop.kpd::msg/msg_shopmenu_00.mwm",
+  "offset": 1146,
+  "ptr": [
+   480
+  ],
+  "message": 28,
+  "size": 22,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "[STR GOODS]",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mc3f5d4d5_1f0",
+  "source": "pkdata/shop.kpd::msg/msg_shopmenu_00.mwm",
+  "offset": 1168,
+  "ptr": [
+   496
+  ],
+  "message": 29,
+  "size": 56,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "[NUM ITEM_NUM]([NUM EQ_NUM])",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mc3f5d4d5_200",
+  "source": "pkdata/shop.kpd::msg/msg_shopmenu_00.mwm",
+  "offset": 1224,
+  "ptr": [
+   512
+  ],
+  "message": 30,
+  "size": 2,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "剣",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mc3f5d4d5_210",
+  "source": "pkdata/shop.kpd::msg/msg_shopmenu_00.mwm",
+  "offset": 1226,
+  "ptr": [
+   528
+  ],
+  "message": 31,
+  "size": 2,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "銃",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mc3f5d4d5_220",
+  "source": "pkdata/shop.kpd::msg/msg_shopmenu_00.mwm",
+  "offset": 1228,
+  "ptr": [
+   544
+  ],
+  "message": 32,
+  "size": 4,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "格闘",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mc3f5d4d5_230",
+  "source": "pkdata/shop.kpd::msg/msg_shopmenu_00.mwm",
+  "offset": 1232,
+  "ptr": [
+   560
+  ],
+  "message": 33,
+  "size": 4,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "長物",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mc3f5d4d5_240",
+  "source": "pkdata/shop.kpd::msg/msg_shopmenu_00.mwm",
+  "offset": 1236,
+  "ptr": [
+   576
+  ],
+  "message": 34,
+  "size": 2,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "杖",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mc3f5d4d5_250",
+  "source": "pkdata/shop.kpd::msg/msg_shopmenu_00.mwm",
+  "offset": 1238,
+  "ptr": [
+   592
+  ],
+  "message": 35,
+  "size": 8,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "トップス",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mc3f5d4d5_260",
+  "source": "pkdata/shop.kpd::msg/msg_shopmenu_00.mwm",
+  "offset": 1246,
+  "ptr": [
+   608
+  ],
+  "message": 36,
+  "size": 6,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "セット",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mc3f5d4d5_270",
+  "source": "pkdata/shop.kpd::msg/msg_shopmenu_00.mwm",
+  "offset": 1252,
+  "ptr": [
+   624
+  ],
+  "message": 37,
+  "size": 8,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ボトムス",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mc3f5d4d5_280",
+  "source": "pkdata/shop.kpd::msg/msg_shopmenu_00.mwm",
+  "offset": 1260,
+  "ptr": [
+   640
+  ],
+  "message": 38,
+  "size": 10,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "アクセサリ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mc3f5d4d5_290",
+  "source": "pkdata/shop.kpd::msg/msg_shopmenu_00.mwm",
+  "offset": 1270,
+  "ptr": [
+   656
+  ],
+  "message": 39,
+  "size": 8,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "アイテム",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mc3f5d4d5_2a0",
+  "source": "pkdata/shop.kpd::msg/msg_shopmenu_00.mwm",
+  "offset": 1278,
+  "ptr": [
+   672
+  ],
+  "message": 40,
+  "size": 28,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "買えるアイテムがありません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mc3f5d4d5_2b0",
+  "source": "pkdata/shop.kpd::msg/msg_shopmenu_00.mwm",
+  "offset": 1306,
+  "ptr": [
+   688
+  ],
+  "message": 41,
+  "size": 28,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "売れるアイテムがありません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mc3f5d4d5_2c0",
+  "source": "pkdata/shop.kpd::msg/msg_shopmenu_00.mwm",
+  "offset": 1334,
+  "ptr": [
+   704
+  ],
+  "message": 42,
+  "size": 18,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "本当に買いますか?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mc3f5d4d5_2d0",
+  "source": "pkdata/shop.kpd::msg/msg_shopmenu_00.mwm",
+  "offset": 1352,
+  "ptr": [
+   720
+  ],
+  "message": 43,
+  "size": 18,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "本当に売りますか?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mc3f5d4d5_2e0",
+  "source": "pkdata/shop.kpd::msg/msg_shopmenu_00.mwm",
+  "offset": 1370,
+  "ptr": [
+   736
+  ],
+  "message": 44,
+  "size": 4,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "武器",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "mc3f5d4d5_2f0",
+  "source": "pkdata/shop.kpd::msg/msg_shopmenu_00.mwm",
+  "offset": 1374,
+  "ptr": [
+   752
+  ],
+  "message": 45,
+  "size": 4,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "衣装",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ }
+]

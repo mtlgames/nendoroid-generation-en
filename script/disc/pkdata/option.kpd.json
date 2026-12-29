@@ -1,0 +1,427 @@
+[
+ {
+  "id": "m92ebbedc_20",
+  "source": "pkdata/option.kpd::msg/msg_optionmenu_00.mwm",
+  "offset": 420,
+  "ptr": [
+   32
+  ],
+  "message": 0,
+  "size": 10,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "オプション",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m92ebbedc_30",
+  "source": "pkdata/option.kpd::msg/msg_optionmenu_00.mwm",
+  "offset": 430,
+  "ptr": [
+   48
+  ],
+  "message": 1,
+  "size": 4,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "決定",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m92ebbedc_40",
+  "source": "pkdata/option.kpd::msg/msg_optionmenu_00.mwm",
+  "offset": 434,
+  "ptr": [
+   64
+  ],
+  "message": 2,
+  "size": 4,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "戻る",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m92ebbedc_50",
+  "source": "pkdata/option.kpd::msg/msg_optionmenu_00.mwm",
+  "offset": 438,
+  "ptr": [
+   80
+  ],
+  "message": 3,
+  "size": 4,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m92ebbedc_60",
+  "source": "pkdata/option.kpd::msg/msg_optionmenu_00.mwm",
+  "offset": 442,
+  "ptr": [
+   96
+  ],
+  "message": 4,
+  "size": 6,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m92ebbedc_70",
+  "source": "pkdata/option.kpd::msg/msg_optionmenu_00.mwm",
+  "offset": 448,
+  "ptr": [
+   112
+  ],
+  "message": 5,
+  "size": 4,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "遅い",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m92ebbedc_80",
+  "source": "pkdata/option.kpd::msg/msg_optionmenu_00.mwm",
+  "offset": 452,
+  "ptr": [
+   128
+  ],
+  "message": 6,
+  "size": 4,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "普通",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m92ebbedc_90",
+  "source": "pkdata/option.kpd::msg/msg_optionmenu_00.mwm",
+  "offset": 456,
+  "ptr": [
+   144
+  ],
+  "message": 7,
+  "size": 4,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "速い",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m92ebbedc_a0",
+  "source": "pkdata/option.kpd::msg/msg_optionmenu_00.mwm",
+  "offset": 460,
+  "ptr": [
+   160
+  ],
+  "message": 8,
+  "size": 4,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ON",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m92ebbedc_b0",
+  "source": "pkdata/option.kpd::msg/msg_optionmenu_00.mwm",
+  "offset": 464,
+  "ptr": [
+   176
+  ],
+  "message": 9,
+  "size": 6,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "OFF",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m92ebbedc_c0",
+  "source": "pkdata/option.kpd::msg/msg_optionmenu_00.mwm",
+  "offset": 470,
+  "ptr": [
+   192
+  ],
+  "message": 10,
+  "size": 14,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "メッセージ速度",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m92ebbedc_d0",
+  "source": "pkdata/option.kpd::msg/msg_optionmenu_00.mwm",
+  "offset": 484,
+  "ptr": [
+   208
+  ],
+  "message": 11,
+  "size": 10,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "BGM音量",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m92ebbedc_e0",
+  "source": "pkdata/option.kpd::msg/msg_optionmenu_00.mwm",
+  "offset": 494,
+  "ptr": [
+   224
+  ],
+  "message": 12,
+  "size": 8,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "SE音量",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m92ebbedc_f0",
+  "source": "pkdata/option.kpd::msg/msg_optionmenu_00.mwm",
+  "offset": 502,
+  "ptr": [
+   240
+  ],
+  "message": 13,
+  "size": 10,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ボイス音量",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m92ebbedc_100",
+  "source": "pkdata/option.kpd::msg/msg_optionmenu_00.mwm",
+  "offset": 512,
+  "ptr": [
+   256
+  ],
+  "message": 14,
+  "size": 18,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "データインストール",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m92ebbedc_110",
+  "source": "pkdata/option.kpd::msg/msg_optionmenu_00.mwm",
+  "offset": 530,
+  "ptr": [
+   272
+  ],
+  "message": 15,
+  "size": 10,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "デフォルト",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m92ebbedc_120",
+  "source": "pkdata/option.kpd::msg/msg_optionmenu_00.mwm",
+  "offset": 540,
+  "ptr": [
+   288
+  ],
+  "message": 16,
+  "size": 48,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "メッセージが流れる速度を調整することができます。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m92ebbedc_130",
+  "source": "pkdata/option.kpd::msg/msg_optionmenu_00.mwm",
+  "offset": 588,
+  "ptr": [
+   304
+  ],
+  "message": 17,
+  "size": 38,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "BGMの音量を調整することができます。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m92ebbedc_140",
+  "source": "pkdata/option.kpd::msg/msg_optionmenu_00.mwm",
+  "offset": 626,
+  "ptr": [
+   320
+  ],
+  "message": 18,
+  "size": 36,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "SEの音量を調整することができます。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m92ebbedc_150",
+  "source": "pkdata/option.kpd::msg/msg_optionmenu_00.mwm",
+  "offset": 662,
+  "ptr": [
+   336
+  ],
+  "message": 19,
+  "size": 38,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "ボイスの音量を調整することができます。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m92ebbedc_160",
+  "source": "pkdata/option.kpd::msg/msg_optionmenu_00.mwm",
+  "offset": 700,
+  "ptr": [
+   352
+  ],
+  "message": 20,
+  "size": 54,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "データインストール機能を使用するかどうか決められます。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m92ebbedc_170",
+  "source": "pkdata/option.kpd::msg/msg_optionmenu_00.mwm",
+  "offset": 754,
+  "ptr": [
+   368
+  ],
+  "message": 21,
+  "size": 28,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "設定をデフォルトに戻します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m92ebbedc_180",
+  "source": "pkdata/option.kpd::msg/msg_optionmenu_00.mwm",
+  "offset": 782,
+  "ptr": [
+   384
+  ],
+  "message": 22,
+  "size": 46,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "設定をデフォルトに戻します。\nよろしいですか?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m92ebbedc_190",
+  "source": "pkdata/option.kpd::msg/msg_optionmenu_00.mwm",
+  "offset": 828,
+  "ptr": [
+   400
+  ],
+  "message": 23,
+  "size": 6,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "データ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "m92ebbedc_1a0",
+  "source": "pkdata/option.kpd::msg/msg_optionmenu_00.mwm",
+  "offset": 834,
+  "ptr": [
+   416
+  ],
+  "message": 24,
+  "size": 12,
+  "max": null,
+  "box": "mwm",
+  "speaker": "",
+  "jp": "インストール",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ }
+]

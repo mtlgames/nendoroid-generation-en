@@ -1,0 +1,2978 @@
+[
+ {
+  "id": "l644fe150_1af9",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/after_clear.lbn",
+  "offset": 6905,
+  "ptr": [
+   6901
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l644fe150_1b55",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/after_clear.lbn",
+  "offset": 6997,
+  "ptr": [
+   6993
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l644fe150_1d33",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/after_clear.lbn",
+  "offset": 7475,
+  "ptr": [
+   7471
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l644fe150_1d86",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/after_clear.lbn",
+  "offset": 7558,
+  "ptr": [
+   7554
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l644fe150_1d92",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/after_clear.lbn",
+  "offset": 7570,
+  "ptr": [
+   7566
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l644fe150_4228",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/after_clear.lbn",
+  "offset": 16936,
+  "ptr": [
+   16932
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l644fe150_4a65",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/after_clear.lbn",
+  "offset": 19045,
+  "ptr": [
+   19041
+  ],
+  "size": 46,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "ここまでのお話をセーブしますか?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l644fe150_4ab0",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/after_clear.lbn",
+  "offset": 19120,
+  "ptr": [
+   19116
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l644fe150_4abc",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/after_clear.lbn",
+  "offset": 19132,
+  "ptr": [
+   19128
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l4469d32b_1bd3",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s000.lbn",
+  "offset": 7123,
+  "ptr": [
+   7119
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l4469d32b_1c2f",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s000.lbn",
+  "offset": 7215,
+  "ptr": [
+   7211
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l4469d32b_1e0d",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s000.lbn",
+  "offset": 7693,
+  "ptr": [
+   7689
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l4469d32b_1e60",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s000.lbn",
+  "offset": 7776,
+  "ptr": [
+   7772
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l4469d32b_1e6c",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s000.lbn",
+  "offset": 7788,
+  "ptr": [
+   7784
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l4469d32b_4302",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s000.lbn",
+  "offset": 17154,
+  "ptr": [
+   17150
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l4469d32b_4b1b",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s000.lbn",
+  "offset": 19227,
+  "ptr": [
+   19223
+  ],
+  "size": 77,
+  "max": null,
+  "box": "lbn",
+  "speaker": "原始人",
+  "jp": "[TALK 原始人]ここ…洞窟…。\n暗いから、足元に注意しろ。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l4469d32b_6011",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s000.lbn",
+  "offset": 24593,
+  "ptr": [
+   24589
+  ],
+  "size": 59,
+  "max": null,
+  "box": "lbn",
+  "speaker": "レミリア",
+  "jp": "[TALK レミリア]貴方たち、勘違いしてるわね?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l4469d32b_6132",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s000.lbn",
+  "offset": 24882,
+  "ptr": [
+   24878
+  ],
+  "size": 51,
+  "max": null,
+  "box": "lbn",
+  "speaker": "まゆり",
+  "jp": "[TALK まゆり]勘違い?　何のことかなぁ?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l4469d32b_61c6",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s000.lbn",
+  "offset": 25030,
+  "ptr": [
+   25026
+  ],
+  "size": 148,
+  "max": null,
+  "box": "lbn",
+  "speaker": "レミリア",
+  "jp": "[TALK レミリア]高貴なる私が、この辺りで目撃された\n謎の光に興味を持って、調べに来た\nと思ってるでしょう?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l4469d32b_6290",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s000.lbn",
+  "offset": 25232,
+  "ptr": [
+   25228
+  ],
+  "size": 46,
+  "max": null,
+  "box": "lbn",
+  "speaker": "凛",
+  "jp": "[TALK 凛]全然思ってなかったけど。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l4469d32b_6338",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s000.lbn",
+  "offset": 25400,
+  "ptr": [
+   25396
+  ],
+  "size": 98,
+  "max": null,
+  "box": "lbn",
+  "speaker": "レミリア",
+  "jp": "[TALK レミリア]その誤解を解くためには、\n戦わなくちゃならないようね。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l4469d32b_63fe",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s000.lbn",
+  "offset": 25598,
+  "ptr": [
+   25594
+  ],
+  "size": 56,
+  "max": null,
+  "box": "lbn",
+  "speaker": "デッドマスター",
+  "jp": "[TALK デッドマスター]どうしてそうなるの?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l4469d32b_64c8",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s000.lbn",
+  "offset": 25800,
+  "ptr": [
+   25796
+  ],
+  "size": 150,
+  "max": null,
+  "box": "lbn",
+  "speaker": "レミリア",
+  "jp": "[TALK レミリア]多少はできるようね。\nでも、勘違いしないで。\n私は単にここで遊んでいただけ。他意はないわ。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l4469d32b_6583",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s000.lbn",
+  "offset": 25987,
+  "ptr": [
+   25983
+  ],
+  "size": 38,
+  "max": null,
+  "box": "lbn",
+  "speaker": "まゆり",
+  "jp": "[TALK まゆり]そうなんですか?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l4469d32b_660d",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s000.lbn",
+  "offset": 26125,
+  "ptr": [
+   26121
+  ],
+  "size": 46,
+  "max": null,
+  "box": "lbn",
+  "speaker": "レミリア",
+  "jp": "[TALK レミリア]そうよ。じゃあね。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l4469d32b_66e2",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s000.lbn",
+  "offset": 26338,
+  "ptr": [
+   26334
+  ],
+  "size": 74,
+  "max": null,
+  "box": "lbn",
+  "speaker": "凛",
+  "jp": "[TALK 凛]い、行っちゃったわ……。\n何だったのかしら。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l4469d32b_673f",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s000.lbn",
+  "offset": 26431,
+  "ptr": [
+   26427
+  ],
+  "size": 120,
+  "max": null,
+  "box": "lbn",
+  "speaker": "デッドマスター",
+  "jp": "[TALK デッドマスター]精神支配されてるようじゃなかったし、\n特に意味はないんじゃない?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_20d5",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 8405,
+  "ptr": [
+   8401
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_2131",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 8497,
+  "ptr": [
+   8493
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_230f",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 8975,
+  "ptr": [
+   8971
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_2362",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 9058,
+  "ptr": [
+   9054
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_236e",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 9070,
+  "ptr": [
+   9066
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_4804",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 18436,
+  "ptr": [
+   18432
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_5191",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 20881,
+  "ptr": [
+   20877
+  ],
+  "size": 92,
+  "max": null,
+  "box": "lbn",
+  "speaker": "原始人",
+  "jp": "[TALK 原始人]大きな岩が道を塞ぐ。\nその岩どかすの、おれらの仕事。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_52e3",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 21219,
+  "ptr": [
+   21215
+  ],
+  "size": 58,
+  "max": null,
+  "box": "lbn",
+  "speaker": "原始人",
+  "jp": "[TALK 原始人]この先、地下に行く階段ある。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_a79b",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 42907,
+  "ptr": [
+   42903
+  ],
+  "size": 45,
+  "max": null,
+  "box": "lbn",
+  "speaker": "まゆり",
+  "jp": "[TALK まゆり]あ!　見つけたのです!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_a986",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 43398,
+  "ptr": [
+   43394
+  ],
+  "size": 123,
+  "max": null,
+  "box": "lbn",
+  "speaker": "???",
+  "jp": "[TALK ???]しつこいな、お前ら!\nアレは処分したって言ったろ!\n手下になる気がないんなら帰れ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_aa14",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 43540,
+  "ptr": [
+   43536
+  ],
+  "size": 83,
+  "max": null,
+  "box": "lbn",
+  "speaker": "凛",
+  "jp": "[TALK 凛]いや……。\nあからさまに怪しい場所があるんだけど。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_aa8c",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 43660,
+  "ptr": [
+   43656
+  ],
+  "size": 85,
+  "max": null,
+  "box": "lbn",
+  "speaker": "デッドマスター",
+  "jp": "[TALK デッドマスター]そこに埋めたのね!\n今すぐ掘り出しなさい!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_ab06",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 43782,
+  "ptr": [
+   43778
+  ],
+  "size": 81,
+  "max": null,
+  "box": "lbn",
+  "speaker": "???",
+  "jp": "[TALK ???]な……、何を言ってるのか\nサッパリわからねェなァ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_ab92",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 43922,
+  "ptr": [
+   43918
+  ],
+  "size": 40,
+  "max": null,
+  "box": "lbn",
+  "speaker": "まゆり",
+  "jp": "[TALK まゆり]えーっとぉ……。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_abd0",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 43984,
+  "ptr": [
+   43980
+  ],
+  "size": 183,
+  "max": null,
+  "box": "lbn",
+  "speaker": "まゆり",
+  "jp": "[TALK まゆり][COL SYS_CHR]デッドマスター[COL SYS_DEF]ちゃんの大切な物が、\nそこに埋まっていると思うので、\n今すぐ掘り出して欲しいのです!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_ac9a",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 44186,
+  "ptr": [
+   44182
+  ],
+  "size": 79,
+  "max": null,
+  "box": "lbn",
+  "speaker": "???",
+  "jp": "[TALK ???]それはわかってるよ!\nでも知らばっくれてるンだよ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_ad0e",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 44302,
+  "ptr": [
+   44298
+  ],
+  "size": 89,
+  "max": null,
+  "box": "lbn",
+  "speaker": "凛",
+  "jp": "[TALK 凛]知らばっくれてるって、\n自分で言っちゃってるわよ……。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_adb6",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 44470,
+  "ptr": [
+   44466
+  ],
+  "size": 110,
+  "max": null,
+  "box": "lbn",
+  "speaker": "???",
+  "jp": "[TALK ???]ちっくしょう!　ハメやがったな!\nもう許さねェ!!!\n全員ブチのめしてやる!!!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_ae37",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 44599,
+  "ptr": [
+   44595
+  ],
+  "size": 40,
+  "max": null,
+  "box": "lbn",
+  "speaker": "凛",
+  "jp": "[TALK 凛]なんなのよ、もう……",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_ae90",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 44688,
+  "ptr": [
+   44684
+  ],
+  "size": 151,
+  "max": null,
+  "box": "lbn",
+  "speaker": "???",
+  "jp": "[TALK ???]オレ様の邪魔をする奴がどうなるか、\nバカなお前らの体にキッチリと叩き込んでやるぜェ!\nつまり―――",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_afca",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 45002,
+  "ptr": [
+   44998
+  ],
+  "size": 31,
+  "max": null,
+  "box": "lbn",
+  "speaker": "???",
+  "jp": "[TALK ???]全員泣かすッ!!!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_b018",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 45080,
+  "ptr": [
+   45076
+  ],
+  "size": 75,
+  "max": null,
+  "box": "lbn",
+  "speaker": "デッドマスター",
+  "jp": "[TALK デッドマスター]お黙りなさい!\n泣くのはあなたよ!!!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_b21f",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 45599,
+  "ptr": [
+   45595
+  ],
+  "size": 64,
+  "max": null,
+  "box": "lbn",
+  "speaker": "原始人",
+  "jp": "[TALK 原始人]あれ……?\nわたし、ここで何を……?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_b272",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 45682,
+  "ptr": [
+   45678
+  ],
+  "size": 126,
+  "max": null,
+  "box": "lbn",
+  "speaker": "凛",
+  "jp": "[TALK 凛]細かいことは気にしないで、\n早く帰った方がいいわ。\n何が起きるかわからないから。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_b315",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 45845,
+  "ptr": [
+   45841
+  ],
+  "size": 41,
+  "max": null,
+  "box": "lbn",
+  "speaker": "原始人",
+  "jp": "[TALK 原始人]え!?\nは、はい……!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_b39a",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 45978,
+  "ptr": [
+   45974
+  ],
+  "size": 74,
+  "max": null,
+  "box": "lbn",
+  "speaker": "デッドマスター",
+  "jp": "[TALK デッドマスター]さあ、掘り出してもらうわよ……!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_b3f7",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 46071,
+  "ptr": [
+   46067
+  ],
+  "size": 133,
+  "max": null,
+  "box": "lbn",
+  "speaker": "???",
+  "jp": "[TALK ???]マジか……?\nせっかく完璧に埋めたってのに……。\nいいじゃねェかよ。どーせアレは―――",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_b4d8",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 46296,
+  "ptr": [
+   46292
+  ],
+  "size": 129,
+  "max": null,
+  "box": "lbn",
+  "speaker": "デッドマスター",
+  "jp": "[TALK デッドマスター]掘り出すつもりがないのなら、\nあなたに用はないわ。\nここで、消すわよ。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_b56c",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 46444,
+  "ptr": [
+   46440
+  ],
+  "size": 91,
+  "max": null,
+  "box": "lbn",
+  "speaker": "まゆり",
+  "jp": "[TALK まゆり]消すって……!\nダメだよ、そんな怖いこと言っちゃ……!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_b5da",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 46554,
+  "ptr": [
+   46550
+  ],
+  "size": 119,
+  "max": null,
+  "box": "lbn",
+  "speaker": "デッドマスター",
+  "jp": "[TALK デッドマスター]あなたの出番はもう少し先よ。\n悪いけど、今はクチを挟まないで。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_b66d",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 46701,
+  "ptr": [
+   46697
+  ],
+  "size": 78,
+  "max": null,
+  "box": "lbn",
+  "speaker": "まゆり",
+  "jp": "[TALK まゆり][COL SYS_CHR]デッドマスター[COL SYS_DEF]ちゃん……",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_b6d7",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 46807,
+  "ptr": [
+   46803
+  ],
+  "size": 92,
+  "max": null,
+  "box": "lbn",
+  "speaker": "デッドマスター",
+  "jp": "[TALK デッドマスター]さあ、どっちがいいか、\n早く決めなさい……。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_b746",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 46918,
+  "ptr": [
+   46914
+  ],
+  "size": 92,
+  "max": null,
+  "box": "lbn",
+  "speaker": "???",
+  "jp": "[TALK ???]わ、わかったよ……。\n掘り出してやるよ!\nちょっと待ってろ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_b7b5",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 47029,
+  "ptr": [
+   47025
+  ],
+  "size": 59,
+  "max": null,
+  "box": "lbn",
+  "speaker": "凛",
+  "jp": "[TALK 凛]一体、何が出てくるっていうの……?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_b898",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 47256,
+  "ptr": [
+   47252
+  ],
+  "size": 77,
+  "max": null,
+  "box": "lbn",
+  "speaker": "???",
+  "jp": "[TALK ???]ホラよ!　お待ちかねのモンだぜ!\nこれで満足かよ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_b940",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 47424,
+  "ptr": [
+   47420
+  ],
+  "size": 70,
+  "max": null,
+  "box": "lbn",
+  "speaker": "デッドマスター",
+  "jp": "[TALK デッドマスター]ああ……!\nなんと御労しい……!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_b999",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 47513,
+  "ptr": [
+   47509
+  ],
+  "size": 78,
+  "max": null,
+  "box": "lbn",
+  "speaker": "凛",
+  "jp": "[TALK 凛][COL SYS_NAM]カプセル[COL SYS_DEF]?\nなんなの、あれ……?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_ba0d",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 47629,
+  "ptr": [
+   47625
+  ],
+  "size": 186,
+  "max": null,
+  "box": "lbn",
+  "speaker": "デッドマスター",
+  "jp": "[TALK デッドマスター]手を出せないことはわかっていたわ……。\nこれを壊すことは、解放することと同じ。\nあなたの望むことではないわ。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_bada",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 47834,
+  "ptr": [
+   47830
+  ],
+  "size": 166,
+  "max": null,
+  "box": "lbn",
+  "speaker": "デッドマスター",
+  "jp": "[TALK デッドマスター]だからって、あんな風に埋めただなんて、\nあのお方がお知りになったら\nあなた、どうなるでしょうね?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_bb96",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 48022,
+  "ptr": [
+   48018
+  ],
+  "size": 130,
+  "max": null,
+  "box": "lbn",
+  "speaker": "???",
+  "jp": "[TALK ???]くっ……!　うるせェ……!\n脅したって無駄だぜ!\nお前にだって、どうにもできねェんだろ?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_bc2e",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 48174,
+  "ptr": [
+   48170
+  ],
+  "size": 62,
+  "max": null,
+  "box": "lbn",
+  "speaker": "???",
+  "jp": "[TALK ???]そんなガラクタ、お前にくれてやらァ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_bc82",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 48258,
+  "ptr": [
+   48254
+  ],
+  "size": 110,
+  "max": null,
+  "box": "lbn",
+  "speaker": "デッドマスター",
+  "jp": "[TALK デッドマスター]最初から素直に渡せば、\nこんな苦労はしなかったのに……。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_bd06",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 48390,
+  "ptr": [
+   48386
+  ],
+  "size": 119,
+  "max": null,
+  "box": "lbn",
+  "speaker": "デッドマスター",
+  "jp": "[TALK デッドマスター]でも、おかげで、思わぬ協力者が\n見つかったから、よしとするわ。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_bda3",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 48547,
+  "ptr": [
+   48543
+  ],
+  "size": 100,
+  "max": null,
+  "box": "lbn",
+  "speaker": "デッドマスター",
+  "jp": "[TALK デッドマスター]さあ、[COL SYS_CHR]まゆり[COL SYS_DEF]。\nあなたの出番よ。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_be2c",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 48684,
+  "ptr": [
+   48680
+  ],
+  "size": 67,
+  "max": null,
+  "box": "lbn",
+  "speaker": "まゆり",
+  "jp": "[TALK まゆり]え……?\nまゆしぃ、何をすればいいの?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_bebb",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 48827,
+  "ptr": [
+   48823
+  ],
+  "size": 67,
+  "max": null,
+  "box": "lbn",
+  "speaker": "デッドマスター",
+  "jp": "[TALK デッドマスター]これを、開けてちょうだい。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_bf11",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 48913,
+  "ptr": [
+   48909
+  ],
+  "size": 133,
+  "max": null,
+  "box": "lbn",
+  "speaker": "まゆり",
+  "jp": "[TALK まゆり]開けるって……。\nシールみたいのがペタペタ貼ってあるよ。\n破っちゃっていいのかな?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_bfa9",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 49065,
+  "ptr": [
+   49061
+  ],
+  "size": 80,
+  "max": null,
+  "box": "lbn",
+  "speaker": "デッドマスター",
+  "jp": "[TALK デッドマスター]ええ。\n思いっきりやってちょうだい。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_c021",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 49185,
+  "ptr": [
+   49181
+  ],
+  "size": 97,
+  "max": null,
+  "box": "lbn",
+  "speaker": "???",
+  "jp": "[TALK ???]バカが!　そいつに触れれば、\n精神支配も解かれちまうんだぜェ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_c0aa",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 49322,
+  "ptr": [
+   49318
+  ],
+  "size": 104,
+  "max": null,
+  "box": "lbn",
+  "speaker": "???",
+  "jp": "[TALK ???]封印を破る前に正気に戻られちまって、\nお前の計画もオシマイだァ!!!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_c14a",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 49482,
+  "ptr": [
+   49478
+  ],
+  "size": 153,
+  "max": null,
+  "box": "lbn",
+  "speaker": "凛",
+  "jp": "[TALK 凛]封印?　計画?\n雲行きが怪しくなってきたわよ!\n[COL SYS_CHR]まゆり[COL SYS_DEF]、そのカプセル、わたしに見せて!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_c1f6",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 49654,
+  "ptr": [
+   49650
+  ],
+  "size": 68,
+  "max": null,
+  "box": "lbn",
+  "speaker": "まゆり",
+  "jp": "[TALK まゆり]まゆしぃ、いっきま～す♪\nえぇ～い!!!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_c28a",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 49802,
+  "ptr": [
+   49798
+  ],
+  "size": 64,
+  "max": null,
+  "box": "lbn",
+  "speaker": "凛",
+  "jp": "[TALK 凛]ちょっと!\nなに思いっきり破いてるのよ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_c2dd",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 49885,
+  "ptr": [
+   49881
+  ],
+  "size": 63,
+  "max": null,
+  "box": "lbn",
+  "speaker": "まゆり",
+  "jp": "[TALK まゆり]ええ～?\nでも、そう頼まれたし……",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_c374",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 50036,
+  "ptr": [
+   50032
+  ],
+  "size": 80,
+  "max": null,
+  "box": "lbn",
+  "speaker": "???",
+  "jp": "[TALK ???]まさか!?\nこいつら、精神支配を受けてなかったのか?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_c3e9",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 50153,
+  "ptr": [
+   50149
+  ],
+  "size": 80,
+  "max": null,
+  "box": "lbn",
+  "speaker": "デッドマスター",
+  "jp": "[TALK デッドマスター]本当……。\nバカが多くて助かったわ。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_c470",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 50288,
+  "ptr": [
+   50284
+  ],
+  "size": 72,
+  "max": null,
+  "box": "lbn",
+  "speaker": "まゆり",
+  "jp": "[TALK まゆり]え……!?\nええ……!!?\nどうなってるの～!!!?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_c4e6",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 50406,
+  "ptr": [
+   50402
+  ],
+  "size": 62,
+  "max": null,
+  "box": "lbn",
+  "speaker": "凛",
+  "jp": "[TALK 凛]離れて、[COL SYS_CHR]まゆり[COL SYS_DEF]!!!!!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_c731",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 50993,
+  "ptr": [
+   50989
+  ],
+  "size": 129,
+  "max": null,
+  "box": "lbn",
+  "speaker": "???",
+  "jp": "[TALK ???]う……、おお……。\n久しぶりの、外だな……。\nなのに、なんだ……。この空気は……。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_c808",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 51208,
+  "ptr": [
+   51204
+  ],
+  "size": 82,
+  "max": null,
+  "box": "lbn",
+  "speaker": "まゆり",
+  "jp": "[TALK まゆり]だ、誰か出てきました!\nまゆしぃ、ビックリです!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_c86d",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 51309,
+  "ptr": [
+   51305
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "???",
+  "jp": "[TALK ???]なんてこった……!\nマジで復活しちまいやがった……!\nいや……!　復活なされてしまった……!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_c91b",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 51483,
+  "ptr": [
+   51479
+  ],
+  "size": 135,
+  "max": null,
+  "box": "lbn",
+  "speaker": "???",
+  "jp": "[TALK ???]喜びや希望に溢れておる……。\nなんと胸くそ悪い空気だ……。\nこれでは、息もできん……。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_c9b5",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 51637,
+  "ptr": [
+   51633
+  ],
+  "size": 66,
+  "max": null,
+  "box": "lbn",
+  "speaker": "???",
+  "jp": "[TALK ???]お前たち……。\n何をやっておるのだ……!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_ca0a",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 51722,
+  "ptr": [
+   51718
+  ],
+  "size": 68,
+  "max": null,
+  "box": "lbn",
+  "speaker": "???",
+  "jp": "[TALK ???]ひええッ!!!\nも、申し訳ございません～ッ!!!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_ca74",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 51828,
+  "ptr": [
+   51824
+  ],
+  "size": 89,
+  "max": null,
+  "box": "lbn",
+  "speaker": "まゆり",
+  "jp": "[TALK まゆり]あのボスより、中から出てきた人の方が\n偉いみたい。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_cae0",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 51936,
+  "ptr": [
+   51932
+  ],
+  "size": 126,
+  "max": null,
+  "box": "lbn",
+  "speaker": "凛",
+  "jp": "[TALK 凛]な、何者なの、アイツ……!\n圧倒的なチカラを感じるわ……!\nかなりヤバイ存在よ……!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_cbbe",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 52158,
+  "ptr": [
+   52154
+  ],
+  "size": 116,
+  "max": null,
+  "box": "lbn",
+  "speaker": "デッドマスター",
+  "jp": "[TALK デッドマスター]お助けするのが遅れてしまい、\n誠に申し訳ございませんでした。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_cc5b",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 52315,
+  "ptr": [
+   52311
+  ],
+  "size": 119,
+  "max": null,
+  "box": "lbn",
+  "speaker": "デッドマスター",
+  "jp": "[TALK デッドマスター]我が唯一にして絶対の主人、\n[COL SYS_NAM]ネガクライ[COL SYS_DEF]様……!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_ccf8",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 52472,
+  "ptr": [
+   52468
+  ],
+  "size": 221,
+  "max": null,
+  "box": "lbn",
+  "speaker": "凛",
+  "jp": "[TALK 凛][COL SYS_NAM]ネガクライ[COL SYS_DEF]……?　アイツの名前……!\n[COL SYS_CHR]デッドマスター[COL SYS_DEF]は、アイツをカプセルから\n助けだそうとしていたってこと……!?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_ce0d",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 52749,
+  "ptr": [
+   52745
+  ],
+  "size": 120,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ネガクライ",
+  "jp": "[TALK ネガクライ]誰かと思えば、お前だったか。\n何だ?　また新しい体を手に入れたのか。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_ce98",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 52888,
+  "ptr": [
+   52884
+  ],
+  "size": 132,
+  "max": null,
+  "box": "lbn",
+  "speaker": "デッドマスター",
+  "jp": "[TALK デッドマスター]はい。\nなかなかに使いやすい体です。\nしばらくは利用させてもらおうかと。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_cf4b",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 53067,
+  "ptr": [
+   53063
+  ],
+  "size": 107,
+  "max": null,
+  "box": "lbn",
+  "speaker": "まゆり",
+  "jp": "[TALK まゆり]体を利用……?\n何を言っているのか、まゆしぃ\nさっぱりだよぉ～…!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_cfdb",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 53211,
+  "ptr": [
+   53207
+  ],
+  "size": 182,
+  "max": null,
+  "box": "lbn",
+  "speaker": "デッドマスター",
+  "jp": "[TALK デッドマスター][COL SYS_NAM]エゴイスター[COL SYS_DEF]の能力は\n精神支配だけじゃないの。\nこうやって、体を乗っ取ることもできるの。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_d0a4",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 53412,
+  "ptr": [
+   53408
+  ],
+  "size": 33,
+  "max": null,
+  "box": "lbn",
+  "speaker": "凛",
+  "jp": "[TALK 凛]体を、乗っ取る!?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_d0d8",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 53464,
+  "ptr": [
+   53460
+  ],
+  "size": 122,
+  "max": null,
+  "box": "lbn",
+  "speaker": "デッドマスター",
+  "jp": "[TALK デッドマスター]相手の意識がないときにしか、\n乗っ取ることはできないんだけどね。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_d16e",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 53614,
+  "ptr": [
+   53610
+  ],
+  "size": 61,
+  "max": null,
+  "box": "lbn",
+  "speaker": "凛",
+  "jp": "[TALK 凛]あなた……!\nわたしたちを騙したのね!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_d1da",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 53722,
+  "ptr": [
+   53718
+  ],
+  "size": 132,
+  "max": null,
+  "box": "lbn",
+  "speaker": "デッドマスター",
+  "jp": "[TALK デッドマスター]いいわ、その顔。\nとても悔しいのね。\n私も騙した甲斐があったってものよ。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_d287",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 53895,
+  "ptr": [
+   53891
+  ],
+  "size": 243,
+  "max": null,
+  "box": "lbn",
+  "speaker": "デッドマスター",
+  "jp": "[TALK デッドマスター]そしてありがとう、[COL SYS_CHR]まゆり[COL SYS_DEF]、[COL SYS_CHR]凛[COL SYS_DEF]。\nあなたたちのおかげで、\n[COL SYS_NAM]ネガクライ[COL SYS_DEF]様の封印を解くことができた。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_d390",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 54160,
+  "ptr": [
+   54156
+  ],
+  "size": 55,
+  "max": null,
+  "box": "lbn",
+  "speaker": "デッドマスター",
+  "jp": "[TALK デッドマスター]心から感謝するわ。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_d3da",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 54234,
+  "ptr": [
+   54230
+  ],
+  "size": 61,
+  "max": null,
+  "box": "lbn",
+  "speaker": "まゆり",
+  "jp": "[TALK まゆり]そんな……!\nそんなことって……!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_d440",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 54336,
+  "ptr": [
+   54332
+  ],
+  "size": 78,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ネガクライ",
+  "jp": "[TALK ネガクライ]おお……!\n心地良い気を放つではないか。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_d4c5",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 54469,
+  "ptr": [
+   54465
+  ],
+  "size": 104,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ネガクライ",
+  "jp": "[TALK ネガクライ]この世界の獲物も、\nなかなかと楽しませてくれそうだ……。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_d565",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 54629,
+  "ptr": [
+   54625
+  ],
+  "size": 108,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ネガクライ",
+  "jp": "[TALK ネガクライ]早く、この世界を満たしてやらねば……。\n悲しみと絶望で……!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_d601",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 54785,
+  "ptr": [
+   54781
+  ],
+  "size": 108,
+  "max": null,
+  "box": "lbn",
+  "speaker": "デッドマスター",
+  "jp": "[TALK デッドマスター]ははっ!　御意のままに。\n[COL SYS_NAM]ネガクライ[COL SYS_DEF]様!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_d6a4",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 54948,
+  "ptr": [
+   54944
+  ],
+  "size": 67,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ネガクライ",
+  "jp": "[TALK ネガクライ]ゆくぞ、者共!\n我が笑顔のために!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_d71f",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 55071,
+  "ptr": [
+   55067
+  ],
+  "size": 107,
+  "max": null,
+  "box": "lbn",
+  "speaker": "デッドマスター&???",
+  "jp": "[TALK デッドマスター&???]全ては[COL SYS_NAM]ネガクライ[COL SYS_DEF]様の笑顔のために!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld4f0e0e1_d7dd",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s001.lbn",
+  "offset": 55261,
+  "ptr": [
+   55257
+  ],
+  "size": 83,
+  "max": null,
+  "box": "lbn",
+  "speaker": "凛",
+  "jp": "[TALK 凛]な、何が……?\nこれから何が起きようとしてるの……!?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc7d6b276_1bb9",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s002.lbn",
+  "offset": 7097,
+  "ptr": [
+   7093
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc7d6b276_1c15",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s002.lbn",
+  "offset": 7189,
+  "ptr": [
+   7185
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc7d6b276_1df3",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s002.lbn",
+  "offset": 7667,
+  "ptr": [
+   7663
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc7d6b276_1e46",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s002.lbn",
+  "offset": 7750,
+  "ptr": [
+   7746
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc7d6b276_1e52",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s002.lbn",
+  "offset": 7762,
+  "ptr": [
+   7758
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc7d6b276_42e8",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s002.lbn",
+  "offset": 17128,
+  "ptr": [
+   17124
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc7d6b276_4c7e",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s002.lbn",
+  "offset": 19582,
+  "ptr": [
+   19578
+  ],
+  "size": 95,
+  "max": null,
+  "box": "lbn",
+  "speaker": "探検家",
+  "jp": "[TALK 探検家]宝探しをしているんだが、\nそう簡単には見つからないな。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc7d6b276_4cf0",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s002.lbn",
+  "offset": 19696,
+  "ptr": [
+   19692
+  ],
+  "size": 59,
+  "max": null,
+  "box": "lbn",
+  "speaker": "探検家",
+  "jp": "[TALK 探検家]何か見つけたら、教えてくれよ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc7d6b276_4e21",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s002.lbn",
+  "offset": 20001,
+  "ptr": [
+   19997
+  ],
+  "size": 104,
+  "max": null,
+  "box": "lbn",
+  "speaker": "探険家",
+  "jp": "[TALK 探険家]ここも行き止まりか…。\n遭難しないように気をつけないとなー。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l1e114e2d_1b77",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s003.lbn",
+  "offset": 7031,
+  "ptr": [
+   7027
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l1e114e2d_1bd3",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s003.lbn",
+  "offset": 7123,
+  "ptr": [
+   7119
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l1e114e2d_1db1",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s003.lbn",
+  "offset": 7601,
+  "ptr": [
+   7597
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l1e114e2d_1e04",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s003.lbn",
+  "offset": 7684,
+  "ptr": [
+   7680
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l1e114e2d_1e10",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s003.lbn",
+  "offset": 7696,
+  "ptr": [
+   7692
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l1e114e2d_42a6",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s003.lbn",
+  "offset": 17062,
+  "ptr": [
+   17058
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb3125c6e_1b77",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s004.lbn",
+  "offset": 7031,
+  "ptr": [
+   7027
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb3125c6e_1bd3",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s004.lbn",
+  "offset": 7123,
+  "ptr": [
+   7119
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb3125c6e_1db1",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s004.lbn",
+  "offset": 7601,
+  "ptr": [
+   7597
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb3125c6e_1e04",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s004.lbn",
+  "offset": 7684,
+  "ptr": [
+   7680
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb3125c6e_1e10",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s004.lbn",
+  "offset": 7696,
+  "ptr": [
+   7692
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb3125c6e_42a6",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s004.lbn",
+  "offset": 17062,
+  "ptr": [
+   17058
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l83e4a0ff_1bb9",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s005.lbn",
+  "offset": 7097,
+  "ptr": [
+   7093
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l83e4a0ff_1c15",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s005.lbn",
+  "offset": 7189,
+  "ptr": [
+   7185
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l83e4a0ff_1df3",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s005.lbn",
+  "offset": 7667,
+  "ptr": [
+   7663
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l83e4a0ff_1e46",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s005.lbn",
+  "offset": 7750,
+  "ptr": [
+   7746
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l83e4a0ff_1e52",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s005.lbn",
+  "offset": 7762,
+  "ptr": [
+   7758
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l83e4a0ff_42e8",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s005.lbn",
+  "offset": 17128,
+  "ptr": [
+   17124
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l83e4a0ff_4c1c",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s005.lbn",
+  "offset": 19484,
+  "ptr": [
+   19480
+  ],
+  "size": 143,
+  "max": null,
+  "box": "lbn",
+  "speaker": "探検家",
+  "jp": "[TALK 探検家]道に迷って困ってないかい?\n[COL SYS_NAM]渡り鳥のお札[COL SYS_DEF]を使えば、安全に家に帰れるよ。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l83e4a0ff_4db1",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s005.lbn",
+  "offset": 19889,
+  "ptr": [
+   19885
+  ],
+  "size": 34,
+  "max": null,
+  "box": "lbn",
+  "speaker": "探検家",
+  "jp": "[TALK 探検家]うぅ…うぅ…",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l83e4a0ff_4de6",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s005.lbn",
+  "offset": 19942,
+  "ptr": [
+   19938
+  ],
+  "size": 55,
+  "max": null,
+  "box": "lbn",
+  "speaker": "探検家",
+  "jp": "[TALK 探検家]暗くて狭いところ…怖い…。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l568c79f6_1b77",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s006.lbn",
+  "offset": 7031,
+  "ptr": [
+   7027
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l568c79f6_1bd3",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s006.lbn",
+  "offset": 7123,
+  "ptr": [
+   7119
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l568c79f6_1db1",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s006.lbn",
+  "offset": 7601,
+  "ptr": [
+   7597
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l568c79f6_1e04",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s006.lbn",
+  "offset": 7684,
+  "ptr": [
+   7680
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l568c79f6_1e10",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s006.lbn",
+  "offset": 7696,
+  "ptr": [
+   7692
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l568c79f6_42a6",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s006.lbn",
+  "offset": 17062,
+  "ptr": [
+   17058
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ldd6d17b6_1b77",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s007.lbn",
+  "offset": 7031,
+  "ptr": [
+   7027
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ldd6d17b6_1bd3",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s007.lbn",
+  "offset": 7123,
+  "ptr": [
+   7119
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ldd6d17b6_1db1",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s007.lbn",
+  "offset": 7601,
+  "ptr": [
+   7597
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ldd6d17b6_1e04",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s007.lbn",
+  "offset": 7684,
+  "ptr": [
+   7680
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ldd6d17b6_1e10",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s007.lbn",
+  "offset": 7696,
+  "ptr": [
+   7692
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ldd6d17b6_42a6",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s007.lbn",
+  "offset": 17062,
+  "ptr": [
+   17058
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6a1c6039_1b77",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s008.lbn",
+  "offset": 7031,
+  "ptr": [
+   7027
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6a1c6039_1bd3",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s008.lbn",
+  "offset": 7123,
+  "ptr": [
+   7119
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6a1c6039_1db1",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s008.lbn",
+  "offset": 7601,
+  "ptr": [
+   7597
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6a1c6039_1e04",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s008.lbn",
+  "offset": 7684,
+  "ptr": [
+   7680
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6a1c6039_1e10",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s008.lbn",
+  "offset": 7696,
+  "ptr": [
+   7692
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l6a1c6039_42a6",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s008.lbn",
+  "offset": 17062,
+  "ptr": [
+   17058
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l9d662ef4_1b77",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s009.lbn",
+  "offset": 7031,
+  "ptr": [
+   7027
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l9d662ef4_1bd3",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s009.lbn",
+  "offset": 7123,
+  "ptr": [
+   7119
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l9d662ef4_1db1",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s009.lbn",
+  "offset": 7601,
+  "ptr": [
+   7597
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l9d662ef4_1e04",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s009.lbn",
+  "offset": 7684,
+  "ptr": [
+   7680
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l9d662ef4_1e10",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s009.lbn",
+  "offset": 7696,
+  "ptr": [
+   7692
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l9d662ef4_42a6",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s009.lbn",
+  "offset": 17062,
+  "ptr": [
+   17058
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb4826b73_1b77",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s010.lbn",
+  "offset": 7031,
+  "ptr": [
+   7027
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb4826b73_1bd3",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s010.lbn",
+  "offset": 7123,
+  "ptr": [
+   7119
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb4826b73_1db1",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s010.lbn",
+  "offset": 7601,
+  "ptr": [
+   7597
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb4826b73_1e04",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s010.lbn",
+  "offset": 7684,
+  "ptr": [
+   7680
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb4826b73_1e10",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s010.lbn",
+  "offset": 7696,
+  "ptr": [
+   7692
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb4826b73_42a6",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s010.lbn",
+  "offset": 17062,
+  "ptr": [
+   17058
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l9bac7076_1b77",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s011.lbn",
+  "offset": 7031,
+  "ptr": [
+   7027
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l9bac7076_1bd3",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s011.lbn",
+  "offset": 7123,
+  "ptr": [
+   7119
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l9bac7076_1db1",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s011.lbn",
+  "offset": 7601,
+  "ptr": [
+   7597
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l9bac7076_1e04",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s011.lbn",
+  "offset": 7684,
+  "ptr": [
+   7680
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l9bac7076_1e10",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s011.lbn",
+  "offset": 7696,
+  "ptr": [
+   7692
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l9bac7076_42a6",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s011.lbn",
+  "offset": 17062,
+  "ptr": [
+   17058
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l65242a82_1b77",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s012.lbn",
+  "offset": 7031,
+  "ptr": [
+   7027
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l65242a82_1bd3",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s012.lbn",
+  "offset": 7123,
+  "ptr": [
+   7119
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l65242a82_1db1",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s012.lbn",
+  "offset": 7601,
+  "ptr": [
+   7597
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l65242a82_1e04",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s012.lbn",
+  "offset": 7684,
+  "ptr": [
+   7680
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l65242a82_1e10",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s012.lbn",
+  "offset": 7696,
+  "ptr": [
+   7692
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l65242a82_42a6",
+  "source": "pkdata/script/main_scenario/ch02_dokutsu_main02.kpd::ch02_dokutsu_main02/st02_s012.lbn",
+  "offset": 17062,
+  "ptr": [
+   17058
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ }
+]

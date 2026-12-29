@@ -1,0 +1,2386 @@
+[
+ {
+  "id": "l12cefd0d_1b98",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s000.lbn",
+  "offset": 7064,
+  "ptr": [
+   7060
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l12cefd0d_1bf4",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s000.lbn",
+  "offset": 7156,
+  "ptr": [
+   7152
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l12cefd0d_1dd2",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s000.lbn",
+  "offset": 7634,
+  "ptr": [
+   7630
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l12cefd0d_1e25",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s000.lbn",
+  "offset": 7717,
+  "ptr": [
+   7713
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l12cefd0d_1e31",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s000.lbn",
+  "offset": 7729,
+  "ptr": [
+   7725
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l12cefd0d_42c7",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s000.lbn",
+  "offset": 17095,
+  "ptr": [
+   17091
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l12cefd0d_4ae0",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s000.lbn",
+  "offset": 19168,
+  "ptr": [
+   19164
+  ],
+  "size": 77,
+  "max": null,
+  "box": "lbn",
+  "speaker": "原始人",
+  "jp": "[TALK 原始人]ここ…洞窟…。\n暗いから、足元に注意しろ。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l1e507d13_1bb9",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s001.lbn",
+  "offset": 7097,
+  "ptr": [
+   7093
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l1e507d13_1c15",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s001.lbn",
+  "offset": 7189,
+  "ptr": [
+   7185
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l1e507d13_1df3",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s001.lbn",
+  "offset": 7667,
+  "ptr": [
+   7663
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l1e507d13_1e46",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s001.lbn",
+  "offset": 7750,
+  "ptr": [
+   7746
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l1e507d13_1e52",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s001.lbn",
+  "offset": 7762,
+  "ptr": [
+   7758
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l1e507d13_42e8",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s001.lbn",
+  "offset": 17128,
+  "ptr": [
+   17124
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l1e507d13_4c75",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s001.lbn",
+  "offset": 19573,
+  "ptr": [
+   19569
+  ],
+  "size": 92,
+  "max": null,
+  "box": "lbn",
+  "speaker": "原始人",
+  "jp": "[TALK 原始人]大きな岩が道を塞ぐ。\nその岩どかすの、おれらの仕事。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l1e507d13_4dc7",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s001.lbn",
+  "offset": 19911,
+  "ptr": [
+   19907
+  ],
+  "size": 58,
+  "max": null,
+  "box": "lbn",
+  "speaker": "原始人",
+  "jp": "[TALK 原始人]この先、地下に行く階段ある。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l4df00fa8_1bb9",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s002.lbn",
+  "offset": 7097,
+  "ptr": [
+   7093
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l4df00fa8_1c15",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s002.lbn",
+  "offset": 7189,
+  "ptr": [
+   7185
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l4df00fa8_1df3",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s002.lbn",
+  "offset": 7667,
+  "ptr": [
+   7663
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l4df00fa8_1e46",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s002.lbn",
+  "offset": 7750,
+  "ptr": [
+   7746
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l4df00fa8_1e52",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s002.lbn",
+  "offset": 7762,
+  "ptr": [
+   7758
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l4df00fa8_42e8",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s002.lbn",
+  "offset": 17128,
+  "ptr": [
+   17124
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l4df00fa8_4c7e",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s002.lbn",
+  "offset": 19582,
+  "ptr": [
+   19578
+  ],
+  "size": 95,
+  "max": null,
+  "box": "lbn",
+  "speaker": "探検家",
+  "jp": "[TALK 探検家]宝探しをしているんだが、\nそう簡単には見つからないな。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l4df00fa8_4cf0",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s002.lbn",
+  "offset": 19696,
+  "ptr": [
+   19692
+  ],
+  "size": 59,
+  "max": null,
+  "box": "lbn",
+  "speaker": "探検家",
+  "jp": "[TALK 探検家]何か見つけたら、教えてくれよ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l4df00fa8_4e21",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s002.lbn",
+  "offset": 20001,
+  "ptr": [
+   19997
+  ],
+  "size": 104,
+  "max": null,
+  "box": "lbn",
+  "speaker": "探険家",
+  "jp": "[TALK 探険家]ここも行き止まりか…。\n遭難しないように気をつけないとなー。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l0b89bbb6_1b77",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s003.lbn",
+  "offset": 7031,
+  "ptr": [
+   7027
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l0b89bbb6_1bd3",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s003.lbn",
+  "offset": 7123,
+  "ptr": [
+   7119
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l0b89bbb6_1db1",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s003.lbn",
+  "offset": 7601,
+  "ptr": [
+   7597
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l0b89bbb6_1e04",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s003.lbn",
+  "offset": 7684,
+  "ptr": [
+   7680
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l0b89bbb6_1e10",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s003.lbn",
+  "offset": 7696,
+  "ptr": [
+   7692
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l0b89bbb6_42a6",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s003.lbn",
+  "offset": 17062,
+  "ptr": [
+   17058
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l5c682cb3_1b77",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s004.lbn",
+  "offset": 7031,
+  "ptr": [
+   7027
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l5c682cb3_1bd3",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s004.lbn",
+  "offset": 7123,
+  "ptr": [
+   7119
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l5c682cb3_1db1",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s004.lbn",
+  "offset": 7601,
+  "ptr": [
+   7597
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l5c682cb3_1e04",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s004.lbn",
+  "offset": 7684,
+  "ptr": [
+   7680
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l5c682cb3_1e10",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s004.lbn",
+  "offset": 7696,
+  "ptr": [
+   7692
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l5c682cb3_42a6",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s004.lbn",
+  "offset": 17062,
+  "ptr": [
+   17058
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l59022696_1bb9",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s005.lbn",
+  "offset": 7097,
+  "ptr": [
+   7093
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l59022696_1c15",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s005.lbn",
+  "offset": 7189,
+  "ptr": [
+   7185
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l59022696_1df3",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s005.lbn",
+  "offset": 7667,
+  "ptr": [
+   7663
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l59022696_1e46",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s005.lbn",
+  "offset": 7750,
+  "ptr": [
+   7746
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l59022696_1e52",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s005.lbn",
+  "offset": 7762,
+  "ptr": [
+   7758
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l59022696_42e8",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s005.lbn",
+  "offset": 17128,
+  "ptr": [
+   17124
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l59022696_4c1c",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s005.lbn",
+  "offset": 19484,
+  "ptr": [
+   19480
+  ],
+  "size": 143,
+  "max": null,
+  "box": "lbn",
+  "speaker": "探検家",
+  "jp": "[TALK 探検家]道に迷って困ってないかい?\n[COL SYS_NAM]渡り鳥のお札[COL SYS_DEF]を使えば、安全に家に帰れるよ。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l59022696_4db1",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s005.lbn",
+  "offset": 19889,
+  "ptr": [
+   19885
+  ],
+  "size": 34,
+  "max": null,
+  "box": "lbn",
+  "speaker": "探検家",
+  "jp": "[TALK 探検家]うぅ…うぅ…",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l59022696_4de6",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s005.lbn",
+  "offset": 19942,
+  "ptr": [
+   19938
+  ],
+  "size": 55,
+  "max": null,
+  "box": "lbn",
+  "speaker": "探検家",
+  "jp": "[TALK 探検家]暗くて狭いところ…怖い…。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l59022696_69f6",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s005.lbn",
+  "offset": 27126,
+  "ptr": [
+   27122
+  ],
+  "size": 124,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ルイズ",
+  "jp": "[TALK ルイズ]どう?　これがわたしたちの本気よ!\nこれでわかったでしょ?\nどっちが強いかって!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l59022696_6b89",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s005.lbn",
+  "offset": 27529,
+  "ptr": [
+   27525
+  ],
+  "size": 145,
+  "max": null,
+  "box": "lbn",
+  "speaker": "イセコッツ",
+  "jp": "[TALK イセコッツ]最低で結構ォ!　いや最高ォッ!\nてなわけで、\n[COL SYS_NAM]聖石[COL SYS_DEF]はオレ様がブッ壊す!!!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l59022696_6d75",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s005.lbn",
+  "offset": 28021,
+  "ptr": [
+   28017
+  ],
+  "size": 39,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ミルヒ",
+  "jp": "[TALK ミルヒ]ダメ!\nやめてっ!!!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l59022696_6dca",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s005.lbn",
+  "offset": 28106,
+  "ptr": [
+   28102
+  ],
+  "size": 81,
+  "max": null,
+  "box": "lbn",
+  "speaker": "イセコッツ",
+  "jp": "[TALK イセコッツ]う……!?\nうわァァァァアアアアアアアア!!!!!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l59022696_6e2e",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s005.lbn",
+  "offset": 28206,
+  "ptr": [
+   28202
+  ],
+  "size": 69,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ルイズ",
+  "jp": "[TALK ルイズ]き、消えちゃった……!?\nどういうこと!?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l59022696_6e86",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s005.lbn",
+  "offset": 28294,
+  "ptr": [
+   28290
+  ],
+  "size": 131,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ぐま子",
+  "jp": "[TALK ぐま子]思い出したぐま！\n[COL SYS_NAM]聖石[COL SYS_DEF]は悪い子には触ることが\nできないぐまよ！",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l59022696_6f1c",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s005.lbn",
+  "offset": 28444,
+  "ptr": [
+   28440
+  ],
+  "size": 144,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ルイズ",
+  "jp": "[TALK ルイズ]そうだったんだ。\nあいつらには触れられなかったのなら、\n心配することなんてなかったかも。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l59022696_703d",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s005.lbn",
+  "offset": 28733,
+  "ptr": [
+   28729
+  ],
+  "size": 123,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_CHR]高町なのは[COL SYS_DEF]と[COL SYS_CHR]ブラックゴールドソー[COL SYS_DEF]が\n仲間になった!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "la114ac8c_1b77",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s006.lbn",
+  "offset": 7031,
+  "ptr": [
+   7027
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "la114ac8c_1bd3",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s006.lbn",
+  "offset": 7123,
+  "ptr": [
+   7119
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "la114ac8c_1db1",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s006.lbn",
+  "offset": 7601,
+  "ptr": [
+   7597
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "la114ac8c_1e04",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s006.lbn",
+  "offset": 7684,
+  "ptr": [
+   7680
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "la114ac8c_1e10",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s006.lbn",
+  "offset": 7696,
+  "ptr": [
+   7692
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "la114ac8c_42a6",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s006.lbn",
+  "offset": 17062,
+  "ptr": [
+   17058
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l382a2103_1b77",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s007.lbn",
+  "offset": 7031,
+  "ptr": [
+   7027
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l382a2103_1bd3",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s007.lbn",
+  "offset": 7123,
+  "ptr": [
+   7119
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l382a2103_1db1",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s007.lbn",
+  "offset": 7601,
+  "ptr": [
+   7597
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l382a2103_1e04",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s007.lbn",
+  "offset": 7684,
+  "ptr": [
+   7680
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l382a2103_1e10",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s007.lbn",
+  "offset": 7696,
+  "ptr": [
+   7692
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l382a2103_42a6",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s007.lbn",
+  "offset": 17062,
+  "ptr": [
+   17058
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l2879f4f1_1b77",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s008.lbn",
+  "offset": 7031,
+  "ptr": [
+   7027
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l2879f4f1_1bd3",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s008.lbn",
+  "offset": 7123,
+  "ptr": [
+   7119
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l2879f4f1_1db1",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s008.lbn",
+  "offset": 7601,
+  "ptr": [
+   7597
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l2879f4f1_1e04",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s008.lbn",
+  "offset": 7684,
+  "ptr": [
+   7680
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l2879f4f1_1e10",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s008.lbn",
+  "offset": 7696,
+  "ptr": [
+   7692
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l2879f4f1_42a6",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s008.lbn",
+  "offset": 17062,
+  "ptr": [
+   17058
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l8094beab_1b77",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s009.lbn",
+  "offset": 7031,
+  "ptr": [
+   7027
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l8094beab_1bd3",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s009.lbn",
+  "offset": 7123,
+  "ptr": [
+   7119
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l8094beab_1db1",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s009.lbn",
+  "offset": 7601,
+  "ptr": [
+   7597
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l8094beab_1e04",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s009.lbn",
+  "offset": 7684,
+  "ptr": [
+   7680
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l8094beab_1e10",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s009.lbn",
+  "offset": 7696,
+  "ptr": [
+   7692
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l8094beab_42a6",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s009.lbn",
+  "offset": 17062,
+  "ptr": [
+   17058
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "la328361b_1b77",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s010.lbn",
+  "offset": 7031,
+  "ptr": [
+   7027
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "la328361b_1bd3",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s010.lbn",
+  "offset": 7123,
+  "ptr": [
+   7119
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "la328361b_1db1",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s010.lbn",
+  "offset": 7601,
+  "ptr": [
+   7597
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "la328361b_1e04",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s010.lbn",
+  "offset": 7684,
+  "ptr": [
+   7680
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "la328361b_1e10",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s010.lbn",
+  "offset": 7696,
+  "ptr": [
+   7692
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "la328361b_42a6",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s010.lbn",
+  "offset": 17062,
+  "ptr": [
+   17058
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l8a959ead_1b77",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s011.lbn",
+  "offset": 7031,
+  "ptr": [
+   7027
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l8a959ead_1bd3",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s011.lbn",
+  "offset": 7123,
+  "ptr": [
+   7119
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l8a959ead_1db1",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s011.lbn",
+  "offset": 7601,
+  "ptr": [
+   7597
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l8a959ead_1e04",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s011.lbn",
+  "offset": 7684,
+  "ptr": [
+   7680
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l8a959ead_1e10",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s011.lbn",
+  "offset": 7696,
+  "ptr": [
+   7692
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l8a959ead_42a6",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s011.lbn",
+  "offset": 17062,
+  "ptr": [
+   17058
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l8d2e150c_1b77",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s012.lbn",
+  "offset": 7031,
+  "ptr": [
+   7027
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l8d2e150c_1bd3",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s012.lbn",
+  "offset": 7123,
+  "ptr": [
+   7119
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l8d2e150c_1db1",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s012.lbn",
+  "offset": 7601,
+  "ptr": [
+   7597
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l8d2e150c_1e04",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s012.lbn",
+  "offset": 7684,
+  "ptr": [
+   7680
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l8d2e150c_1e10",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s012.lbn",
+  "offset": 7696,
+  "ptr": [
+   7692
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l8d2e150c_42a6",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/st02_s012.lbn",
+  "offset": 17062,
+  "ptr": [
+   17058
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "la60c97ec_1af5",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/talk_00.lbn",
+  "offset": 6901,
+  "ptr": [
+   6897
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "la60c97ec_1b51",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/talk_00.lbn",
+  "offset": 6993,
+  "ptr": [
+   6989
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "la60c97ec_1d2f",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/talk_00.lbn",
+  "offset": 7471,
+  "ptr": [
+   7467
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "la60c97ec_1d82",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/talk_00.lbn",
+  "offset": 7554,
+  "ptr": [
+   7550
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "la60c97ec_1d8e",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/talk_00.lbn",
+  "offset": 7566,
+  "ptr": [
+   7562
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "la60c97ec_4224",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/talk_00.lbn",
+  "offset": 16932,
+  "ptr": [
+   16928
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "la60c97ec_51d0",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/talk_00.lbn",
+  "offset": 20944,
+  "ptr": [
+   20940
+  ],
+  "size": 68,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ルイズ",
+  "jp": "[TALK_R ルイズ]いたわ!\n[COL SYS_CHR]なのは[COL SYS_DEF]よ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "la60c97ec_52c0",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/talk_00.lbn",
+  "offset": 21184,
+  "ptr": [
+   21180
+  ],
+  "size": 82,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ミルヒ",
+  "jp": "[TALK_R ミルヒ]大丈夫ですか、[COL SYS_CHR]なのは[COL SYS_DEF]さん!?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "la60c97ec_534a",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/talk_00.lbn",
+  "offset": 21322,
+  "ptr": [
+   21318
+  ],
+  "size": 63,
+  "max": null,
+  "box": "lbn",
+  "speaker": "なのは",
+  "jp": "[TALK_L なのは]ありがとう……!\n大丈夫だよ……!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "la60c97ec_53a5",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/talk_00.lbn",
+  "offset": 21413,
+  "ptr": [
+   21409
+  ],
+  "size": 129,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ブラックゴールドソー",
+  "jp": "[TALK_L ブラックゴールドソー]大丈夫?\nまだそんな強がりが言えるなんて、\n大した性格じゃない。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "la60c97ec_5478",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/talk_00.lbn",
+  "offset": 21624,
+  "ptr": [
+   21620
+  ],
+  "size": 149,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ブラックゴールドソー",
+  "jp": "[TALK_L ブラックゴールドソー]でも、我慢は体に良くないわ。\nもう少し遊んであげるから、\n素直になりなさい。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "la60c97ec_5529",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/talk_00.lbn",
+  "offset": 21801,
+  "ptr": [
+   21797
+  ],
+  "size": 89,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ルイズ",
+  "jp": "[TALK_R ルイズ]あの人が、[COL SYS_CHR]ミルヒ[COL SYS_DEF]の言ってた……",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "la60c97ec_55b2",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/talk_00.lbn",
+  "offset": 21938,
+  "ptr": [
+   21934
+  ],
+  "size": 131,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ミルヒ",
+  "jp": "[TALK_R ミルヒ]はい。\n[COL SYS_CHR]ブラックゴールドソー[COL SYS_DEF]さん……。\nとても強い方です……!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "la60c97ec_5648",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/talk_00.lbn",
+  "offset": 22088,
+  "ptr": [
+   22084
+  ],
+  "size": 227,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ブラックゴールドソー",
+  "jp": "[TALK_L ブラックゴールドソー]そのとおり。\nあなたたちでは相手にならないわね。\n無駄な抵抗はあきらめて、\n[COL SYS_NAM]聖石[COL SYS_DEF]が壊されるのを黙って見てなさい。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "la60c97ec_573e",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/talk_00.lbn",
+  "offset": 22334,
+  "ptr": [
+   22330
+  ],
+  "size": 199,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ルイズ",
+  "jp": "[TALK_R ルイズ]心を操られている人が相手だから、\n[COL SYS_CHR]なのは[COL SYS_DEF]が本気を出せないのをいいことに、\n調子にのってるみたいじゃない……",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "la60c97ec_5833",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/talk_00.lbn",
+  "offset": 22579,
+  "ptr": [
+   22575
+  ],
+  "size": 195,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ブラックゴールドソー",
+  "jp": "[TALK_L ブラックゴールドソー]本気を出したら勝てるとでも言うつもり?\n調子にのってるのはあなたたちの方ね。\n今から、それを証明してあげる。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "la60c97ec_5909",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/talk_00.lbn",
+  "offset": 22793,
+  "ptr": [
+   22789
+  ],
+  "size": 108,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ルイズ",
+  "jp": "[TALK_R ルイズ]やれるものならやってみなさい!\nわたしたちは、負けないんだから!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "la60c97ec_5988",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/talk_00.lbn",
+  "offset": 22920,
+  "ptr": [
+   22916
+  ],
+  "size": 103,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ミルヒ",
+  "jp": "[TALK_R ミルヒ][COL SYS_CHR]なのは[COL SYS_DEF]さんの分まで、\n戦い抜いてみせます!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "la60c97ec_5a0b",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/talk_00.lbn",
+  "offset": 23051,
+  "ptr": [
+   23047
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ぐま子",
+  "jp": "[TALK_R ぐま子]頑張るぐまー!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l32d3fcab_1af5",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/talk_01.lbn",
+  "offset": 6901,
+  "ptr": [
+   6897
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l32d3fcab_1b51",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/talk_01.lbn",
+  "offset": 6993,
+  "ptr": [
+   6989
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l32d3fcab_1d2f",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/talk_01.lbn",
+  "offset": 7471,
+  "ptr": [
+   7467
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l32d3fcab_1d82",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/talk_01.lbn",
+  "offset": 7554,
+  "ptr": [
+   7550
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l32d3fcab_1d8e",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/talk_01.lbn",
+  "offset": 7566,
+  "ptr": [
+   7562
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l32d3fcab_4224",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/talk_01.lbn",
+  "offset": 16932,
+  "ptr": [
+   16928
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l32d3fcab_50ae",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/talk_01.lbn",
+  "offset": 20654,
+  "ptr": [
+   20650
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "???",
+  "jp": "[TALK_L ???]う、うるせェ!!!\nそんなの関係ねェんだよォ!!!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l32d3fcab_5161",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/talk_01.lbn",
+  "offset": 20833,
+  "ptr": [
+   20829
+  ],
+  "size": 43,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ぐま子",
+  "jp": "[TALK_R ぐま子]あ。出てきたぐま!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l32d3fcab_51b1",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/talk_01.lbn",
+  "offset": 20913,
+  "ptr": [
+   20909
+  ],
+  "size": 50,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ミルヒ",
+  "jp": "[TALK_R ミルヒ]ああ!　出てきましたよ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l32d3fcab_5218",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/talk_01.lbn",
+  "offset": 21016,
+  "ptr": [
+   21012
+  ],
+  "size": 93,
+  "max": null,
+  "box": "lbn",
+  "speaker": "なのは",
+  "jp": "[TALK_R なのは]大丈夫、[COL SYS_CHR]ブラックゴールドソー[COL SYS_DEF]さん?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l32d3fcab_5288",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/talk_01.lbn",
+  "offset": 21128,
+  "ptr": [
+   21124
+  ],
+  "size": 134,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ブラックゴールドソー",
+  "jp": "[TALK_L ブラックゴールドソー]ああ……。\nいろんなところが痛いけど。\nなんだか、スッキリ気分……",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l32d3fcab_5324",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/talk_01.lbn",
+  "offset": 21284,
+  "ptr": [
+   21280
+  ],
+  "size": 115,
+  "max": null,
+  "box": "lbn",
+  "speaker": "???",
+  "jp": "[TALK_L ???]オレ様の目的は[COL SYS_NAM]聖石[COL SYS_DEF]ってやつを\nブッ壊すことなんだよォ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l32d3fcab_53ce",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/talk_01.lbn",
+  "offset": 21454,
+  "ptr": [
+   21450
+  ],
+  "size": 82,
+  "max": null,
+  "box": "lbn",
+  "speaker": "???",
+  "jp": "[TALK_L ???]お前らとの勝負なんか\nどーだっていいんだぜェッ!!!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l32d3fcab_5447",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/talk_01.lbn",
+  "offset": 21575,
+  "ptr": [
+   21571
+  ],
+  "size": 146,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ミルヒ",
+  "jp": "[TALK_R ミルヒ][COL SYS_NAM]聖石[COL SYS_DEF]を壊すだなんて、どうしてそんな\nヒドイことをしようとするんですか!?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l32d3fcab_54f8",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/talk_01.lbn",
+  "offset": 21752,
+  "ptr": [
+   21748
+  ],
+  "size": 157,
+  "max": null,
+  "box": "lbn",
+  "speaker": "???",
+  "jp": "[TALK_L ???]この辺りからはな、[COL SYS_CHR]ネガクライ[COL SYS_DEF]様が大嫌いな\n夢や希望や喜びの気配がビンビンすンだよ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l32d3fcab_55ab",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/talk_01.lbn",
+  "offset": 21931,
+  "ptr": [
+   21927
+  ],
+  "size": 139,
+  "max": null,
+  "box": "lbn",
+  "speaker": "???",
+  "jp": "[TALK_L ???]その中心があの[COL SYS_NAM]聖石[COL SYS_DEF]ってやつみたいだから、\nブッ壊すのは当たり前だろォ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l32d3fcab_5649",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/talk_01.lbn",
+  "offset": 22089,
+  "ptr": [
+   22085
+  ],
+  "size": 179,
+  "max": null,
+  "box": "lbn",
+  "speaker": "なのは",
+  "jp": "[TALK_R なのは]当たり前なんかじゃないよ!\n自分が気に入らないからって、\n他人の大事なものを壊すなんて、\n絶対にやっちゃダメだよ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l32d3fcab_5718",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/talk_01.lbn",
+  "offset": 22296,
+  "ptr": [
+   22292
+  ],
+  "size": 182,
+  "max": null,
+  "box": "lbn",
+  "speaker": "???",
+  "jp": "[TALK_L ???]大事なものを壊されてショックを受けてる\nお前たちを見れば、[COL SYS_CHR]ネガクライ[COL SYS_DEF]様は\n更にお喜びになるんだよォ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l32d3fcab_5809",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/talk_01.lbn",
+  "offset": 22537,
+  "ptr": [
+   22533
+  ],
+  "size": 259,
+  "max": null,
+  "box": "lbn",
+  "speaker": "イセコッツ",
+  "jp": "[TALK_L イセコッツ]そうすれば、この[COL SYS_CHR]イセコッツ[COL SYS_DEF]様が\n[COL SYS_NAM]四天王[COL SYS_DEF]を通り越して、\n[COL SYS_CHR]ネガクライ[COL SYS_DEF]様の側近に格上げになるのも\n夢じゃねェぜェッ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l32d3fcab_5928",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/talk_01.lbn",
+  "offset": 22824,
+  "ptr": [
+   22820
+  ],
+  "size": 130,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ルイズ",
+  "jp": "[TALK_R ルイズ]結局は、自分のために\nみんなを困らせようとしているんじゃない!\nそんなの最低よ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld706789e_1af5",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/talk_02.lbn",
+  "offset": 6901,
+  "ptr": [
+   6897
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld706789e_1b51",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/talk_02.lbn",
+  "offset": 6993,
+  "ptr": [
+   6989
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld706789e_1d2f",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/talk_02.lbn",
+  "offset": 7471,
+  "ptr": [
+   7467
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld706789e_1d82",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/talk_02.lbn",
+  "offset": 7554,
+  "ptr": [
+   7550
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld706789e_1d8e",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/talk_02.lbn",
+  "offset": 7566,
+  "ptr": [
+   7562
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld706789e_4224",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/talk_02.lbn",
+  "offset": 16932,
+  "ptr": [
+   16928
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld706789e_4de9",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/talk_02.lbn",
+  "offset": 19945,
+  "ptr": [
+   19941
+  ],
+  "size": 162,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ぐま子",
+  "jp": "[TALK_R ぐま子][COL SYS_NAM]聖石[COL SYS_DEF]ってスゴイぐま!\nこのチカラがあれば、消えない落書きだって\n絶対に消えるぐまね!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld706789e_4ecd",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/talk_02.lbn",
+  "offset": 20173,
+  "ptr": [
+   20169
+  ],
+  "size": 76,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ぐま子",
+  "jp": "[TALK_R ぐま子]さっそく持って帰って、落書きを消すぐま!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld706789e_4f45",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/talk_02.lbn",
+  "offset": 20293,
+  "ptr": [
+   20289
+  ],
+  "size": 127,
+  "max": null,
+  "box": "lbn",
+  "speaker": "なのは",
+  "jp": "[TALK_L なのは]その前に、[COL SYS_CHR]イリヤ[COL SYS_DEF]ちゃんを探すのを\n手伝ってもらえないかな?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld706789e_4fd7",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/talk_02.lbn",
+  "offset": 20439,
+  "ptr": [
+   20435
+  ],
+  "size": 192,
+  "max": null,
+  "box": "lbn",
+  "speaker": "なのは",
+  "jp": "[TALK_L なのは][COL SYS_CHR]イリヤ[COL SYS_DEF]ちゃんも[COL SYS_NAM]ネガクライ軍団[COL SYS_DEF]の仲間に\n体を乗っ取られて、\n悪いことをしちゃったんだ。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld706789e_50ee",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/talk_02.lbn",
+  "offset": 20718,
+  "ptr": [
+   20714
+  ],
+  "size": 161,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ミルヒ",
+  "jp": "[TALK_L ミルヒ]体は取り戻したのですけど、\n犯人が許せないから見付け出して\nやっつけるって、出て行ってしまって……",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld706789e_51cc",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/talk_02.lbn",
+  "offset": 20940,
+  "ptr": [
+   20936
+  ],
+  "size": 137,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ルイズ",
+  "jp": "[TALK_L ルイズ]追いかけようとしたら、\nさっきの連中が押し寄せてきて、\nこんなことになってたのよ。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld706789e_5271",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/talk_02.lbn",
+  "offset": 21105,
+  "ptr": [
+   21101
+  ],
+  "size": 127,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ぐま子",
+  "jp": "[TALK_R ぐま子][COL SYS_CHR]イリヤ[COL SYS_DEF]ちゃんが心配ぐま……。\nじゃあ、手分けして探すぐま!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld706789e_5303",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/talk_02.lbn",
+  "offset": 21251,
+  "ptr": [
+   21247
+  ],
+  "size": 214,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ブラックゴールドソー",
+  "jp": "[TALK_R ブラックゴールドソー]私は[COL SYS_CHR]なのは[COL SYS_DEF]と一緒に行かせてもらおうかしら。\n体を乗っ取られている間、\nヒドイことしちゃったみたいだし。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ld706789e_53ec",
+  "source": "pkdata/script/main_scenario/ch04_nendoworld_main03.kpd::ch04_nendoworld_main03/talk_02.lbn",
+  "offset": 21484,
+  "ptr": [
+   21480
+  ],
+  "size": 141,
+  "max": null,
+  "box": "lbn",
+  "speaker": "なのは",
+  "jp": "[TALK_L なのは]気にしなくていいよ。\nでも、ありがとう!\n一緒に[COL SYS_CHR]イリヤ[COL SYS_DEF]ちゃんを探そう!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ }
+]

@@ -1,0 +1,3586 @@
+[
+ {
+  "id": "lbefe3695_1af9",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/after_clear.lbn",
+  "offset": 6905,
+  "ptr": [
+   6901
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lbefe3695_1b55",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/after_clear.lbn",
+  "offset": 6997,
+  "ptr": [
+   6993
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lbefe3695_1d33",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/after_clear.lbn",
+  "offset": 7475,
+  "ptr": [
+   7471
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lbefe3695_1d86",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/after_clear.lbn",
+  "offset": 7558,
+  "ptr": [
+   7554
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lbefe3695_1d92",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/after_clear.lbn",
+  "offset": 7570,
+  "ptr": [
+   7566
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lbefe3695_4228",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/after_clear.lbn",
+  "offset": 16936,
+  "ptr": [
+   16932
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lbefe3695_4a09",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/after_clear.lbn",
+  "offset": 18953,
+  "ptr": [
+   18949
+  ],
+  "size": 46,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "ここまでのお話をセーブしますか?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lbefe3695_4a54",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/after_clear.lbn",
+  "offset": 19028,
+  "ptr": [
+   19024
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lbefe3695_4a60",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/after_clear.lbn",
+  "offset": 19040,
+  "ptr": [
+   19036
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc4611f6a_1ca1",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s000.lbn",
+  "offset": 7329,
+  "ptr": [
+   7325
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc4611f6a_1cfd",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s000.lbn",
+  "offset": 7421,
+  "ptr": [
+   7417
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc4611f6a_1edb",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s000.lbn",
+  "offset": 7899,
+  "ptr": [
+   7895
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc4611f6a_1f2e",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s000.lbn",
+  "offset": 7982,
+  "ptr": [
+   7978
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc4611f6a_1f3a",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s000.lbn",
+  "offset": 7994,
+  "ptr": [
+   7990
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc4611f6a_43d0",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s000.lbn",
+  "offset": 17360,
+  "ptr": [
+   17356
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc4611f6a_489b",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s000.lbn",
+  "offset": 18587,
+  "ptr": [
+   18583
+  ],
+  "size": 61,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "開かない…。\nカギがかかっているみたいだ。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc4611f6a_4a24",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s000.lbn",
+  "offset": 18980,
+  "ptr": [
+   18976
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "エントランスに戻りますか?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc4611f6a_4a8e",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s000.lbn",
+  "offset": 19086,
+  "ptr": [
+   19082
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc4611f6a_4a9a",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s000.lbn",
+  "offset": 19098,
+  "ptr": [
+   19094
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc4611f6a_4c60",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s000.lbn",
+  "offset": 19552,
+  "ptr": [
+   19548
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "地下空洞の奥に進みますか?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc4611f6a_4cca",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s000.lbn",
+  "offset": 19658,
+  "ptr": [
+   19654
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc4611f6a_4cd6",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s000.lbn",
+  "offset": 19670,
+  "ptr": [
+   19666
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc4611f6a_5a29",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s000.lbn",
+  "offset": 23081,
+  "ptr": [
+   23077
+  ],
+  "size": 90,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒]こんにちは!\n[COL SYS_NAM]ねんどろ学園[COL SYS_DEF]にようこそ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc4611f6a_5b7c",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s000.lbn",
+  "offset": 23420,
+  "ptr": [
+   23416
+  ],
+  "size": 49,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒]今日はお客さんが多いなぁ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc4611f6a_5ca6",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s000.lbn",
+  "offset": 23718,
+  "ptr": [
+   23714
+  ],
+  "size": 99,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒]あなたの衣装、素敵ですね!\nわたしもそんな服きてみたいなー。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc4611f6a_5e02",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s000.lbn",
+  "offset": 24066,
+  "ptr": [
+   24062
+  ],
+  "size": 83,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒]今回のテスト…だめだった…。\n自信あったのにー。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc4611f6a_5f4e",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s000.lbn",
+  "offset": 24398,
+  "ptr": [
+   24394
+  ],
+  "size": 171,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒]剣道の先生が、\n「強い攻撃を出すにはとにかく[COL SYS_NAM]力[COL SYS_DEF]が必要だ!!!」\nって言ってたよ。　ほんとかなー?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc4611f6a_68ed",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s000.lbn",
+  "offset": 26861,
+  "ptr": [
+   26857
+  ],
+  "size": 90,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒]こんにちは!\n[COL SYS_NAM]ねんどろ学園[COL SYS_DEF]にようこそ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc4611f6a_6a40",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s000.lbn",
+  "offset": 27200,
+  "ptr": [
+   27196
+  ],
+  "size": 49,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒]今日はお客さんが多いなぁ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc4611f6a_6b6a",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s000.lbn",
+  "offset": 27498,
+  "ptr": [
+   27494
+  ],
+  "size": 99,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒]あなたの衣装、素敵ですね!\nわたしもそんな服きてみたいなー。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc4611f6a_6cc6",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s000.lbn",
+  "offset": 27846,
+  "ptr": [
+   27842
+  ],
+  "size": 83,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒]今回のテスト…だめだった…。\n自信あったのにー。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lc4611f6a_6e12",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s000.lbn",
+  "offset": 28178,
+  "ptr": [
+   28174
+  ],
+  "size": 171,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒]剣道の先生が、\n「強い攻撃を出すにはとにかく[COL SYS_NAM]力[COL SYS_DEF]が必要だ!!!」\nって言ってたよ。　ほんとかなー?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ldb1c71d5_1bc9",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s001.lbn",
+  "offset": 7113,
+  "ptr": [
+   7109
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ldb1c71d5_1c25",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s001.lbn",
+  "offset": 7205,
+  "ptr": [
+   7201
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ldb1c71d5_1e03",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s001.lbn",
+  "offset": 7683,
+  "ptr": [
+   7679
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ldb1c71d5_1e56",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s001.lbn",
+  "offset": 7766,
+  "ptr": [
+   7762
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ldb1c71d5_1e62",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s001.lbn",
+  "offset": 7778,
+  "ptr": [
+   7774
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ldb1c71d5_42f8",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s001.lbn",
+  "offset": 17144,
+  "ptr": [
+   17140
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ldb1c71d5_4df8",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s001.lbn",
+  "offset": 19960,
+  "ptr": [
+   19956
+  ],
+  "size": 77,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒]なにか落書きしよっかなー♪\n何描こうかなー♪",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ldb1c71d5_4f4e",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s001.lbn",
+  "offset": 20302,
+  "ptr": [
+   20298
+  ],
+  "size": 83,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒]せんせーい。\n黒板に落書きしている人がいまーす。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ldb1c71d5_4fb7",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s001.lbn",
+  "offset": 20407,
+  "ptr": [
+   20403
+  ],
+  "size": 63,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒]あれ?先生じゃなかった。\nごめんね。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ldb1c71d5_55c3",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s001.lbn",
+  "offset": 21955,
+  "ptr": [
+   21951
+  ],
+  "size": 80,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒]なんだろう?　この落書き…?\n誰が書いたんだろう?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ldb1c71d5_571c",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s001.lbn",
+  "offset": 22300,
+  "ptr": [
+   22296
+  ],
+  "size": 83,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒]せんせーい。\n黒板に落書きしている人がいまーす。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "ldb1c71d5_5785",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s001.lbn",
+  "offset": 22405,
+  "ptr": [
+   22401
+  ],
+  "size": 66,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒]あれ?　先生じゃなかった。\nごめんね。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l261065b0_1ba0",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s002.lbn",
+  "offset": 7072,
+  "ptr": [
+   7068
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l261065b0_1bfc",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s002.lbn",
+  "offset": 7164,
+  "ptr": [
+   7160
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l261065b0_1dda",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s002.lbn",
+  "offset": 7642,
+  "ptr": [
+   7638
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l261065b0_1e2d",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s002.lbn",
+  "offset": 7725,
+  "ptr": [
+   7721
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l261065b0_1e39",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s002.lbn",
+  "offset": 7737,
+  "ptr": [
+   7733
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l261065b0_42cf",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s002.lbn",
+  "offset": 17103,
+  "ptr": [
+   17099
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l261065b0_4b4d",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s002.lbn",
+  "offset": 19277,
+  "ptr": [
+   19273
+  ],
+  "size": 101,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒]ふわぁ…。気持ちよく寝てたのに…。\nなんだか騒がしいですね。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l261065b0_5022",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s002.lbn",
+  "offset": 20514,
+  "ptr": [
+   20510
+  ],
+  "size": 101,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒]ふわぁ…。気持ちよく寝てたのに…。\nなんだか騒がしいですね。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf9fd9494_1ca1",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s004.lbn",
+  "offset": 7329,
+  "ptr": [
+   7325
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf9fd9494_1cfd",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s004.lbn",
+  "offset": 7421,
+  "ptr": [
+   7417
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf9fd9494_1edb",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s004.lbn",
+  "offset": 7899,
+  "ptr": [
+   7895
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf9fd9494_1f2e",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s004.lbn",
+  "offset": 7982,
+  "ptr": [
+   7978
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf9fd9494_1f3a",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s004.lbn",
+  "offset": 7994,
+  "ptr": [
+   7990
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf9fd9494_43d0",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s004.lbn",
+  "offset": 17360,
+  "ptr": [
+   17356
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf9fd9494_489b",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s004.lbn",
+  "offset": 18587,
+  "ptr": [
+   18583
+  ],
+  "size": 61,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "開かない…。\nカギがかかっているみたいだ。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf9fd9494_4a24",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s004.lbn",
+  "offset": 18980,
+  "ptr": [
+   18976
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "エントランスに戻りますか?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf9fd9494_4a8e",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s004.lbn",
+  "offset": 19086,
+  "ptr": [
+   19082
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf9fd9494_4a9a",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s004.lbn",
+  "offset": 19098,
+  "ptr": [
+   19094
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf9fd9494_4c60",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s004.lbn",
+  "offset": 19552,
+  "ptr": [
+   19548
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "地下空洞の奥に進みますか?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf9fd9494_4cca",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s004.lbn",
+  "offset": 19658,
+  "ptr": [
+   19654
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf9fd9494_4cd6",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s004.lbn",
+  "offset": 19670,
+  "ptr": [
+   19666
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf9fd9494_59ef",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s004.lbn",
+  "offset": 23023,
+  "ptr": [
+   23019
+  ],
+  "size": 101,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒]今日はなにしようかなー。\n勉強もいいけど、運動もしたいなー。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf9fd9494_5b4a",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s004.lbn",
+  "offset": 23370,
+  "ptr": [
+   23366
+  ],
+  "size": 108,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒]なにかおもしろい事おこらないかなー。\nたとえば、怪しい事件とか…!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf9fd9494_5cbf",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s004.lbn",
+  "offset": 23743,
+  "ptr": [
+   23739
+  ],
+  "size": 129,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒]気持ちが高ぶると、身体にそれが表れるよね!\nなんかこう…。力があふれてくる感じ!!!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf9fd9494_5d56",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s004.lbn",
+  "offset": 23894,
+  "ptr": [
+   23890
+  ],
+  "size": 119,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒]え?　言ってる意味がわかんない?\n要するに、気持ちで強くなれるってことだよ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf9fd9494_5ec6",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s004.lbn",
+  "offset": 24262,
+  "ptr": [
+   24258
+  ],
+  "size": 155,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒]よいこは定規を振りまわしたらいけないんだよ?\nなんだか…そんな人がいるけど…。\n危ないんだからねっ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf9fd9494_605a",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s004.lbn",
+  "offset": 24666,
+  "ptr": [
+   24662
+  ],
+  "size": 260,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒][COL SYS_NAM]魅力[COL SYS_DEF]が高ければ高いほど、\n[COL SYS_NAM]パフォーマンス技[COL SYS_DEF]の威力が強くなるんだってー。\n[COL SYS_NAM]ぱふぉーまー[COL SYS_DEF]にとって、すごく大事な能力だね!!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf9fd9494_678a",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s004.lbn",
+  "offset": 26506,
+  "ptr": [
+   26502
+  ],
+  "size": 88,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒]あ…!　さっきの…!\nいえいえ♪　なんでもないですよ♪",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf9fd9494_68d8",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s004.lbn",
+  "offset": 26840,
+  "ptr": [
+   26836
+  ],
+  "size": 87,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒]さっきの人…。\nあれ?　今は優しい雰囲気がでてるね。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf9fd9494_6a38",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s004.lbn",
+  "offset": 27192,
+  "ptr": [
+   27188
+  ],
+  "size": 129,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒]気持ちが高ぶると、身体にそれが表れるよね!\nなんかこう…。力があふれてくる感じ!!!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf9fd9494_6acf",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s004.lbn",
+  "offset": 27343,
+  "ptr": [
+   27339
+  ],
+  "size": 119,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒]え?　言ってる意味がわかんない?\n要するに、気持ちで強くなれるってことだよ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf9fd9494_6c3f",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s004.lbn",
+  "offset": 27711,
+  "ptr": [
+   27707
+  ],
+  "size": 155,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒]よいこは定規を振りまわしたらいけないんだよ?\nなんだか…そんな人がいるけど…。\n危ないんだからねっ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lf9fd9494_6dd3",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s004.lbn",
+  "offset": 28115,
+  "ptr": [
+   28111
+  ],
+  "size": 260,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒][COL SYS_NAM]魅力[COL SYS_DEF]が高ければ高いほど、\n[COL SYS_NAM]パフォーマンス技[COL SYS_DEF]の威力が強くなるんだってー。\n[COL SYS_NAM]ぱふぉーまー[COL SYS_DEF]にとって、すごく大事な能力だね!!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l66f097a7_1b77",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s005.lbn",
+  "offset": 7031,
+  "ptr": [
+   7027
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l66f097a7_1bd3",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s005.lbn",
+  "offset": 7123,
+  "ptr": [
+   7119
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l66f097a7_1db1",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s005.lbn",
+  "offset": 7601,
+  "ptr": [
+   7597
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l66f097a7_1e04",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s005.lbn",
+  "offset": 7684,
+  "ptr": [
+   7680
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l66f097a7_1e10",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s005.lbn",
+  "offset": 7696,
+  "ptr": [
+   7692
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l66f097a7_42a6",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s005.lbn",
+  "offset": 17062,
+  "ptr": [
+   17058
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l23b5264f_1bc9",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s006.lbn",
+  "offset": 7113,
+  "ptr": [
+   7109
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l23b5264f_1c25",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s006.lbn",
+  "offset": 7205,
+  "ptr": [
+   7201
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l23b5264f_1e03",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s006.lbn",
+  "offset": 7683,
+  "ptr": [
+   7679
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l23b5264f_1e56",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s006.lbn",
+  "offset": 7766,
+  "ptr": [
+   7762
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l23b5264f_1e62",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s006.lbn",
+  "offset": 7778,
+  "ptr": [
+   7774
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l23b5264f_42f8",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s006.lbn",
+  "offset": 17144,
+  "ptr": [
+   17140
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l23b5264f_4cbd",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s006.lbn",
+  "offset": 19645,
+  "ptr": [
+   19641
+  ],
+  "size": 95,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒]今日の運勢は最悪って\nわたしの第六感がささやいてるわ…！",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l23b5264f_4e12",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s006.lbn",
+  "offset": 19986,
+  "ptr": [
+   19982
+  ],
+  "size": 134,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒]この子、さっき階段でコケちゃったんだって。\n運が悪いというより、ドジなだけじゃ…。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l23b5264f_5f77",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s006.lbn",
+  "offset": 24439,
+  "ptr": [
+   24435
+  ],
+  "size": 95,
+  "max": null,
+  "box": "lbn",
+  "speaker": "魔理沙",
+  "jp": "[TALK 魔理沙]お!　どうだコレ。\n上手く描けてるだろ?\nそう褒めるなよ。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l23b5264f_5ffb",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s006.lbn",
+  "offset": 24571,
+  "ptr": [
+   24567
+  ],
+  "size": 46,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ハルヒ",
+  "jp": "[TALK ハルヒ]誰も褒めてないわよ。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l23b5264f_6062",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s006.lbn",
+  "offset": 24674,
+  "ptr": [
+   24670
+  ],
+  "size": 114,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ブラック★ロックシューター",
+  "jp": "[TALK ブラック★ロックシューター]というか、そんなところに落書きしちゃ\nダメだよ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l23b5264f_611f",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s006.lbn",
+  "offset": 24863,
+  "ptr": [
+   24859
+  ],
+  "size": 120,
+  "max": null,
+  "box": "lbn",
+  "speaker": "魔理沙",
+  "jp": "[TALK 魔理沙]なんだよ!\n私の落書きにケチつけるつもりなのか?\nいいぜ、相手になってやる!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l23b5264f_6289",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s006.lbn",
+  "offset": 25225,
+  "ptr": [
+   25221
+  ],
+  "size": 166,
+  "max": null,
+  "box": "lbn",
+  "speaker": "魔理沙",
+  "jp": "[TALK 魔理沙]なんだよ!　落書きするのがダメってだけで、\n私の絵を貶してたわけじゃないのか。\n最初っから言ってくれよ。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l23b5264f_634b",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s006.lbn",
+  "offset": 25419,
+  "ptr": [
+   25415
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "アルフ",
+  "jp": "[TALK アルフ]言ってたけど。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l23b5264f_6383",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s006.lbn",
+  "offset": 25475,
+  "ptr": [
+   25471
+  ],
+  "size": 81,
+  "max": null,
+  "box": "lbn",
+  "speaker": "魔理沙",
+  "jp": "[TALK 魔理沙]じゃあ、この落書きは消しとくぜ。\n悪かったな!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l23b5264f_64ed",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s006.lbn",
+  "offset": 25837,
+  "ptr": [
+   25833
+  ],
+  "size": 88,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ブラック★ロックシューター",
+  "jp": "[TALK ブラック★ロックシューター]なんだったんだ、あの人……。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l23b5264f_6662",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s006.lbn",
+  "offset": 26210,
+  "ptr": [
+   26206
+  ],
+  "size": 105,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒]あの落書きはみちゃだめって、\nわたしの第六感がささやいてるわ…!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l23b5264f_67c1",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s006.lbn",
+  "offset": 26561,
+  "ptr": [
+   26557
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒]見ちゃダメって言われるとみたくなるよね。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l48d23d63_1b77",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s007.lbn",
+  "offset": 7031,
+  "ptr": [
+   7027
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l48d23d63_1bd3",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s007.lbn",
+  "offset": 7123,
+  "ptr": [
+   7119
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l48d23d63_1db1",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s007.lbn",
+  "offset": 7601,
+  "ptr": [
+   7597
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l48d23d63_1e04",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s007.lbn",
+  "offset": 7684,
+  "ptr": [
+   7680
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l48d23d63_1e10",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s007.lbn",
+  "offset": 7696,
+  "ptr": [
+   7692
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l48d23d63_42a6",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s007.lbn",
+  "offset": 17062,
+  "ptr": [
+   17058
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l922d237c_1cbb",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s009.lbn",
+  "offset": 7355,
+  "ptr": [
+   7351
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l922d237c_1d17",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s009.lbn",
+  "offset": 7447,
+  "ptr": [
+   7443
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l922d237c_1ef5",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s009.lbn",
+  "offset": 7925,
+  "ptr": [
+   7921
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l922d237c_1f48",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s009.lbn",
+  "offset": 8008,
+  "ptr": [
+   8004
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l922d237c_1f54",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s009.lbn",
+  "offset": 8020,
+  "ptr": [
+   8016
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l922d237c_43ea",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s009.lbn",
+  "offset": 17386,
+  "ptr": [
+   17382
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l922d237c_48b5",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s009.lbn",
+  "offset": 18613,
+  "ptr": [
+   18609
+  ],
+  "size": 61,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "開かない…。\nカギがかかっているみたいだ。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l922d237c_4a3e",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s009.lbn",
+  "offset": 19006,
+  "ptr": [
+   19002
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "エントランスに戻りますか?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l922d237c_4aa8",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s009.lbn",
+  "offset": 19112,
+  "ptr": [
+   19108
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l922d237c_4ab4",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s009.lbn",
+  "offset": 19124,
+  "ptr": [
+   19120
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l922d237c_4c7a",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s009.lbn",
+  "offset": 19578,
+  "ptr": [
+   19574
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "地下空洞の奥に進みますか?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l922d237c_4ce4",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s009.lbn",
+  "offset": 19684,
+  "ptr": [
+   19680
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l922d237c_4cf0",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s009.lbn",
+  "offset": 19696,
+  "ptr": [
+   19692
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l922d237c_5c0a",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s009.lbn",
+  "offset": 23562,
+  "ptr": [
+   23558
+  ],
+  "size": 187,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒][COL SYS_NAM]ハートクッキー[COL SYS_DEF]を食べると、幸せな気持ちになれるよね♪\n元気がなくなったときはこれって決めてるんだぁ。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l922d237c_5dbd",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s009.lbn",
+  "offset": 23997,
+  "ptr": [
+   23993
+  ],
+  "size": 286,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒]「[COL SYS_NAM]パフォーマンス技[COL SYS_DEF]で受ける、[COL SYS_NAM]精神ダメージ[COL SYS_DEF]は、\n　[COL SYS_NAM]心[COL SYS_DEF]を成長させると減らす事ができる…。」\n教室で落ちてた紙に書かれてたけど…何の事だろ?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l922d237c_5fd1",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s009.lbn",
+  "offset": 24529,
+  "ptr": [
+   24525
+  ],
+  "size": 152,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒][COL SYS_NAM]元気カプセル[COL SYS_DEF]って知ってる?\n疲れている時にこれを使うと、体力が回復するんだよ。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l922d237c_615f",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s009.lbn",
+  "offset": 24927,
+  "ptr": [
+   24923
+  ],
+  "size": 153,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒]この学校は不思議な事が\nしょっちゅう起こることで有名なんだよ♪\n毎日違う刺激があって、楽しいよ。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l922d237c_62ee",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s009.lbn",
+  "offset": 25326,
+  "ptr": [
+   25322
+  ],
+  "size": 104,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒]セーラー服もカワイイけど、\nわたしは動きやすい服が好きだなー。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l922d237c_6e6e",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s009.lbn",
+  "offset": 28270,
+  "ptr": [
+   28266
+  ],
+  "size": 187,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒][COL SYS_NAM]ハートクッキー[COL SYS_DEF]を食べると、幸せな気持ちになれるよね♪\n元気がなくなったときはこれって決めてるんだぁ。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l922d237c_7021",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s009.lbn",
+  "offset": 28705,
+  "ptr": [
+   28701
+  ],
+  "size": 286,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒]「[COL SYS_NAM]パフォーマンス技[COL SYS_DEF]で受ける、[COL SYS_NAM]精神ダメージ[COL SYS_DEF]は、\n　[COL SYS_NAM]心[COL SYS_DEF]を成長させると減らす事ができる…。」\n教室で落ちてた紙に書かれてたけど…何の事だろ?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l922d237c_7235",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s009.lbn",
+  "offset": 29237,
+  "ptr": [
+   29233
+  ],
+  "size": 152,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒][COL SYS_NAM]元気カプセル[COL SYS_DEF]って知ってる?\n疲れている時にこれを使うと、体力が回復するんだよ。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l922d237c_73c3",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s009.lbn",
+  "offset": 29635,
+  "ptr": [
+   29631
+  ],
+  "size": 153,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒]この学校は不思議な事が\nしょっちゅう起こることで有名なんだよ♪\n毎日違う刺激があって、楽しいよ。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l922d237c_7552",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s009.lbn",
+  "offset": 30034,
+  "ptr": [
+   30030
+  ],
+  "size": 104,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒]セーラー服もカワイイけど、\nわたしは動きやすい服が好きだなー。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "laf576000_1bf2",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s012.lbn",
+  "offset": 7154,
+  "ptr": [
+   7150
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "laf576000_1c4e",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s012.lbn",
+  "offset": 7246,
+  "ptr": [
+   7242
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "laf576000_1e2c",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s012.lbn",
+  "offset": 7724,
+  "ptr": [
+   7720
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "laf576000_1e7f",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s012.lbn",
+  "offset": 7807,
+  "ptr": [
+   7803
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "laf576000_1e8b",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s012.lbn",
+  "offset": 7819,
+  "ptr": [
+   7815
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "laf576000_4321",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s012.lbn",
+  "offset": 17185,
+  "ptr": [
+   17181
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "laf576000_4d2c",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s012.lbn",
+  "offset": 19756,
+  "ptr": [
+   19752
+  ],
+  "size": 119,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒]天気がいい日は屋上でご飯を食べるんだよ。\nこれがすごく気持ちいいんだー。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "laf576000_4e99",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s012.lbn",
+  "offset": 20121,
+  "ptr": [
+   20117
+  ],
+  "size": 94,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒][COL SYS_NAM]笑顔の像[COL SYS_DEF]は生徒達の元気のもとなんだよ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "laf576000_4fed",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s012.lbn",
+  "offset": 20461,
+  "ptr": [
+   20457
+  ],
+  "size": 130,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒][COL SYS_NAM]素早さ[COL SYS_DEF]が高い人ほど、\nバトルで早く行動する事ができるんだよー。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "laf576000_55a2",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s012.lbn",
+  "offset": 21922,
+  "ptr": [
+   21918
+  ],
+  "size": 96,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒]今日も[COL SYS_CHR]笑顔の像[COL SYS_DEF]をみて元気を出そうっと♪",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "laf576000_56f8",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s012.lbn",
+  "offset": 22264,
+  "ptr": [
+   22260
+  ],
+  "size": 94,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒][COL SYS_CHR]笑顔の像[COL SYS_DEF]は生徒達の元気のもとなんだよ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "laf576000_584c",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s012.lbn",
+  "offset": 22604,
+  "ptr": [
+   22600
+  ],
+  "size": 130,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK 生徒][COL SYS_NAM]素早さ[COL SYS_DEF]が高い人ほど、\nバトルで早く行動する事ができるんだよー。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l2c1e9bbf_1b77",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s013.lbn",
+  "offset": 7031,
+  "ptr": [
+   7027
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l2c1e9bbf_1bd3",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s013.lbn",
+  "offset": 7123,
+  "ptr": [
+   7119
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l2c1e9bbf_1db1",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s013.lbn",
+  "offset": 7601,
+  "ptr": [
+   7597
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l2c1e9bbf_1e04",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s013.lbn",
+  "offset": 7684,
+  "ptr": [
+   7680
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l2c1e9bbf_1e10",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s013.lbn",
+  "offset": 7696,
+  "ptr": [
+   7692
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l2c1e9bbf_42a6",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s013.lbn",
+  "offset": 17062,
+  "ptr": [
+   17058
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb93d6f66_1b87",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s014.lbn",
+  "offset": 7047,
+  "ptr": [
+   7043
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb93d6f66_1be3",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s014.lbn",
+  "offset": 7139,
+  "ptr": [
+   7135
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb93d6f66_1dc1",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s014.lbn",
+  "offset": 7617,
+  "ptr": [
+   7613
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb93d6f66_1e14",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s014.lbn",
+  "offset": 7700,
+  "ptr": [
+   7696
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb93d6f66_1e20",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s014.lbn",
+  "offset": 7712,
+  "ptr": [
+   7708
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb93d6f66_42b6",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s014.lbn",
+  "offset": 17078,
+  "ptr": [
+   17074
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb93d6f66_7c5a",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s014.lbn",
+  "offset": 31834,
+  "ptr": [
+   31830
+  ],
+  "size": 102,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ハルヒ",
+  "jp": "[TALK ハルヒ]やあ、[COL SYS_CHR]笑顔の像[COL SYS_DEF]ちゃん!\n今日もナイス笑顔ね!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb93d6f66_7d3a",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s014.lbn",
+  "offset": 32058,
+  "ptr": [
+   32054
+  ],
+  "size": 179,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ブラック★ロックシューター",
+  "jp": "[TALK ブラック★ロックシューター]いつもと同じ、[COL SYS_CHR]笑顔の像[COL SYS_DEF]だね。\nイタズラはされてないみたいだ。\nよかった……",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb93d6f66_7e4c",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s014.lbn",
+  "offset": 32332,
+  "ptr": [
+   32328
+  ],
+  "size": 165,
+  "max": null,
+  "box": "lbn",
+  "speaker": "アルフ",
+  "jp": "[TALK アルフ]安心するのはまだ早いよ。\nこの像に落書きされる前に、\nなんとしてもあの謎の生き物を捕まえないとね……。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb93d6f66_7f27",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s014.lbn",
+  "offset": 32551,
+  "ptr": [
+   32547
+  ],
+  "size": 52,
+  "max": null,
+  "box": "lbn",
+  "speaker": "???",
+  "jp": "[TALK ???]やっぱね!\n残しておいて大正解!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb93d6f66_8109",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s014.lbn",
+  "offset": 33033,
+  "ptr": [
+   33029
+  ],
+  "size": 130,
+  "max": null,
+  "box": "lbn",
+  "speaker": "???",
+  "jp": "[TALK ???]思ったとおり、このムカつく像は、\nお前らにとっては、かなり大事な\nものだったんだな!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb93d6f66_81c2",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s014.lbn",
+  "offset": 33218,
+  "ptr": [
+   33214
+  ],
+  "size": 79,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ハルヒ",
+  "jp": "[TALK ハルヒ]やった～～～!!!\nついに出たわよ!\n謎の生命体!!!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb93d6f66_822d",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s014.lbn",
+  "offset": 33325,
+  "ptr": [
+   33321
+  ],
+  "size": 125,
+  "max": null,
+  "box": "lbn",
+  "speaker": "アルフ",
+  "jp": "[TALK アルフ]気をつけな!\nあたしが見たのはあいつだよ。\n何をしてくるか、わかりゃしないよ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb93d6f66_82c6",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s014.lbn",
+  "offset": 33478,
+  "ptr": [
+   33474
+  ],
+  "size": 159,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ブラック★ロックシューター",
+  "jp": "[TALK ブラック★ロックシューター]人を操るチカラを持っているかもしれない、\nということか……。\n厄介な相手だな。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb93d6f66_8381",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s014.lbn",
+  "offset": 33665,
+  "ptr": [
+   33661
+  ],
+  "size": 142,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ハルヒ",
+  "jp": "[TALK ハルヒ]弱気になってる場合じゃないわ。\nせっかく見つけたんだから、\n絶対にあいつを捕まえるわよ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb93d6f66_8434",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s014.lbn",
+  "offset": 33844,
+  "ptr": [
+   33840
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "???",
+  "jp": "[TALK ???]お前らちょっとはオレの話も聞けよ!\nいきなりバトルを始めるつもりか?\n質問とかないのかよ!?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb93d6f66_84d8",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s014.lbn",
+  "offset": 34008,
+  "ptr": [
+   34004
+  ],
+  "size": 132,
+  "max": null,
+  "box": "lbn",
+  "speaker": "アルフ",
+  "jp": "[TALK アルフ]質問なら、あんたを捕まえた後に、\nたっぷりしてあげるから、\n安心して捕まりなよ。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb93d6f66_856f",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s014.lbn",
+  "offset": 34159,
+  "ptr": [
+   34155
+  ],
+  "size": 141,
+  "max": null,
+  "box": "lbn",
+  "speaker": "???",
+  "jp": "[TALK ???]ケッケッケッ……、バカだな。\nお前らなんかにオレを捕まえることなんて\nできるわけねーだろ。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb93d6f66_860f",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s014.lbn",
+  "offset": 34319,
+  "ptr": [
+   34315
+  ],
+  "size": 93,
+  "max": null,
+  "box": "lbn",
+  "speaker": "???",
+  "jp": "[TALK ???]それどころか、お前らは、\nオレに指一本出すことはできねぇ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb93d6f66_86c7",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s014.lbn",
+  "offset": 34503,
+  "ptr": [
+   34499
+  ],
+  "size": 86,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ブラック★ロックシューター",
+  "jp": "[TALK ブラック★ロックシューター]何……!?\n何が起こったの……!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb93d6f66_8730",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s014.lbn",
+  "offset": 34608,
+  "ptr": [
+   34604
+  ],
+  "size": 44,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ハルヒ",
+  "jp": "[TALK ハルヒ]き……、消えた……?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb93d6f66_876f",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s014.lbn",
+  "offset": 34671,
+  "ptr": [
+   34667
+  ],
+  "size": 47,
+  "max": null,
+  "box": "lbn",
+  "speaker": "???",
+  "jp": "[TALK ???]違うね。\n乗り移ったんだ!!!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb93d6f66_88a2",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s014.lbn",
+  "offset": 34978,
+  "ptr": [
+   34974
+  ],
+  "size": 83,
+  "max": null,
+  "box": "lbn",
+  "speaker": "アルフ",
+  "jp": "[TALK アルフ]そんな……!\n[COL SYS_CHR]笑顔の像[COL SYS_DEF]が……!!!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb93d6f66_892c",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s014.lbn",
+  "offset": 35116,
+  "ptr": [
+   35112
+  ],
+  "size": 76,
+  "max": null,
+  "box": "lbn",
+  "speaker": "???",
+  "jp": "[TALK ???]どうだ?\nお前らの大事な像には、手出しできまい!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb93d6f66_89af",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s014.lbn",
+  "offset": 35247,
+  "ptr": [
+   35243
+  ],
+  "size": 150,
+  "max": null,
+  "box": "lbn",
+  "speaker": "???",
+  "jp": "[TALK ???]お前たちにできることは、\n苦しむこと、悲しむこと、恐怖の悲鳴を\nあげること、そして、泣くことだ!!!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb93d6f66_8a61",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s014.lbn",
+  "offset": 35425,
+  "ptr": [
+   35421
+  ],
+  "size": 63,
+  "max": null,
+  "box": "lbn",
+  "speaker": "???",
+  "jp": "[TALK ???]さあ、泣け!\nオレを楽しませるために!!!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb93d6f66_8af3",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s014.lbn",
+  "offset": 35571,
+  "ptr": [
+   35567
+  ],
+  "size": 183,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ブラック★ロックシューター",
+  "jp": "[TALK ブラック★ロックシューター][COL SYS_CHR]笑顔の像[COL SYS_DEF]を……。\n大切な像を好き勝手されて、\n誰が泣いてなんかいられるか……!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb93d6f66_8bf2",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s014.lbn",
+  "offset": 35826,
+  "ptr": [
+   35822
+  ],
+  "size": 70,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ブラック★ロックシューター",
+  "jp": "[TALK ブラック★ロックシューター]わたしは、怒る!!!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb93d6f66_8c57",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s014.lbn",
+  "offset": 35927,
+  "ptr": [
+   35923
+  ],
+  "size": 119,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_CHR]ブラック★ロックシューター[COL SYS_DEF]は[COL SYS_NAM]★RockShoot[COL SYS_DEF]を覚えた!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb93d6f66_8d13",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s014.lbn",
+  "offset": 36115,
+  "ptr": [
+   36111
+  ],
+  "size": 113,
+  "max": null,
+  "box": "lbn",
+  "speaker": "???",
+  "jp": "[TALK ???]ケッケッケッ!\nだったらオレが泣かしてやるよ!\n思いッ切りブン殴ってなァ!!!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb93d6f66_8e0e",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s014.lbn",
+  "offset": 36366,
+  "ptr": [
+   36362
+  ],
+  "size": 92,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ハルヒ",
+  "jp": "[TALK ハルヒ]どう?　正義は必ず勝つの!\nあたしが負けることはないわ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb93d6f66_8e86",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s014.lbn",
+  "offset": 36486,
+  "ptr": [
+   36482
+  ],
+  "size": 98,
+  "max": null,
+  "box": "lbn",
+  "speaker": "???",
+  "jp": "[TALK ???]ち……畜生!\nなんだよ、お前ら\n大事な像に反撃してンじゃねーよ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb93d6f66_8efb",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s014.lbn",
+  "offset": 36603,
+  "ptr": [
+   36599
+  ],
+  "size": 155,
+  "max": null,
+  "box": "lbn",
+  "speaker": "アルフ",
+  "jp": "[TALK アルフ]勝手なこと言ってるんじゃないよ!\nこれ以上、お仕置きされたくなかったら、\nおとなしくお縄につきな!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb93d6f66_8fc4",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s014.lbn",
+  "offset": 36804,
+  "ptr": [
+   36800
+  ],
+  "size": 110,
+  "max": null,
+  "box": "lbn",
+  "speaker": "???",
+  "jp": "[TALK ???]うるせーよ!\n大事そうな像だったから、\n最後に残しておいたってのに……!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb93d6f66_9045",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s014.lbn",
+  "offset": 36933,
+  "ptr": [
+   36929
+  ],
+  "size": 176,
+  "max": null,
+  "box": "lbn",
+  "speaker": "???",
+  "jp": "[TALK ???]校舎への落書きとかはジャブ!\n最後にこの像にイタズラして、お前たちをショックで\n泣かせてやろうと思っていたのに……!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb93d6f66_9108",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s014.lbn",
+  "offset": 37128,
+  "ptr": [
+   37124
+  ],
+  "size": 115,
+  "max": null,
+  "box": "lbn",
+  "speaker": "???",
+  "jp": "[TALK ???]それを見て、大笑いしてやろうと\n思ってたのに!\nなんで反撃なんかすんだよ!!!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb93d6f66_91a9",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s014.lbn",
+  "offset": 37289,
+  "ptr": [
+   37285
+  ],
+  "size": 158,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ブラック★ロックシューター",
+  "jp": "[TALK ブラック★ロックシューター]なんて自分勝手な奴……。\nとにかく今すぐ[COL SYS_CHR]笑顔の像[COL SYS_DEF]から離れて!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb93d6f66_925a",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s014.lbn",
+  "offset": 37466,
+  "ptr": [
+   37462
+  ],
+  "size": 118,
+  "max": null,
+  "box": "lbn",
+  "speaker": "???",
+  "jp": "[TALK ???]いい気になるなよ!\nこうなったら、オレのこの手で\n直接お前らを泣かせてやる!!!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb93d6f66_9307",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s014.lbn",
+  "offset": 37639,
+  "ptr": [
+   37635
+  ],
+  "size": 76,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ハルヒ",
+  "jp": "[TALK ハルヒ]出てきたわね!\n絶対に捕まえてやるんだから!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb93d6f66_9366",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s014.lbn",
+  "offset": 37734,
+  "ptr": [
+   37730
+  ],
+  "size": 85,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ブラック★ロックシューター",
+  "jp": "[TALK ブラック★ロックシューター]ちょっと!\nみんな、あれ……!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb93d6f66_9407",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s014.lbn",
+  "offset": 37895,
+  "ptr": [
+   37891
+  ],
+  "size": 85,
+  "max": null,
+  "box": "lbn",
+  "speaker": "アルフ",
+  "jp": "[TALK アルフ]なんなんだよ、一体……!\n何が起きてるんだよ……!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb93d6f66_946f",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s014.lbn",
+  "offset": 37999,
+  "ptr": [
+   37995
+  ],
+  "size": 112,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ハルヒ",
+  "jp": "[TALK ハルヒ]えっ……、そんな……!\n[COL SYS_CHR]笑顔の像[COL SYS_DEF]が、泣き顔に……!?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb93d6f66_94f2",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s014.lbn",
+  "offset": 38130,
+  "ptr": [
+   38126
+  ],
+  "size": 70,
+  "max": null,
+  "box": "lbn",
+  "speaker": "???",
+  "jp": "[TALK ???]ウッ……!\nクク……ッ!\nウヒャハハハハハ!!!!!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb93d6f66_954b",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s014.lbn",
+  "offset": 38219,
+  "ptr": [
+   38215
+  ],
+  "size": 59,
+  "max": null,
+  "box": "lbn",
+  "speaker": "アルフ",
+  "jp": "[TALK アルフ]笑うな!!!\nこれもお前の仕業か!!!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb93d6f66_95a2",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s014.lbn",
+  "offset": 38306,
+  "ptr": [
+   38302
+  ],
+  "size": 100,
+  "max": null,
+  "box": "lbn",
+  "speaker": "???",
+  "jp": "[TALK ???]知らねーよ!\nなんだか知らねーけど、\n像が泣き顔になりやがった!!!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb93d6f66_9619",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s014.lbn",
+  "offset": 38425,
+  "ptr": [
+   38421
+  ],
+  "size": 121,
+  "max": null,
+  "box": "lbn",
+  "speaker": "???",
+  "jp": "[TALK ???]それを見て、そんなにショックを\n受けてるんだ!\nこれが笑わないでいられるかよ!!!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb93d6f66_96a5",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s014.lbn",
+  "offset": 38565,
+  "ptr": [
+   38561
+  ],
+  "size": 124,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ブラック★ロックシューター",
+  "jp": "[TALK ブラック★ロックシューター]知らない……?\n知らないって……!?\nじゃあ、どうして……?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb93d6f66_9734",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s014.lbn",
+  "offset": 38708,
+  "ptr": [
+   38704
+  ],
+  "size": 90,
+  "max": null,
+  "box": "lbn",
+  "speaker": "???",
+  "jp": "[TALK ???]ギャハハハハハ!\nあー、腹痛え!\nいいもん見せてもらったぜ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb93d6f66_97a1",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s014.lbn",
+  "offset": 38817,
+  "ptr": [
+   38813
+  ],
+  "size": 87,
+  "max": null,
+  "box": "lbn",
+  "speaker": "???",
+  "jp": "[TALK ???]さーて、今度は何して遊ぼうかなー。\nケッケッケッ……!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb93d6f66_981d",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s014.lbn",
+  "offset": 38941,
+  "ptr": [
+   38937
+  ],
+  "size": 41,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ハルヒ",
+  "jp": "[TALK ハルヒ]あ!　待ちなさい!!!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb93d6f66_985c",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s014.lbn",
+  "offset": 39004,
+  "ptr": [
+   39000
+  ],
+  "size": 120,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ブラック★ロックシューター",
+  "jp": "[TALK ブラック★ロックシューター]どうして、こんなことに……。\nどうしたらいいの……?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb93d6f66_98e7",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s014.lbn",
+  "offset": 39143,
+  "ptr": [
+   39139
+  ],
+  "size": 141,
+  "max": null,
+  "box": "lbn",
+  "speaker": "アルフ",
+  "jp": "[TALK アルフ]やることは決まっている。\n像を笑顔に戻すこと。\nでも、その方法がわからないなんて……。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb93d6f66_9987",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s014.lbn",
+  "offset": 39303,
+  "ptr": [
+   39299
+  ],
+  "size": 121,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ハルヒ",
+  "jp": "[TALK ハルヒ]わからないことなんてないわ。\nあの謎の生き物が原因に\n決まってるじゃない!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb93d6f66_9a13",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s014.lbn",
+  "offset": 39443,
+  "ptr": [
+   39439
+  ],
+  "size": 110,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ブラック★ロックシューター",
+  "jp": "[TALK ブラック★ロックシューター]でも、あの人も知らないって\n言っていたし……",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb93d6f66_9a94",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s014.lbn",
+  "offset": 39572,
+  "ptr": [
+   39568
+  ],
+  "size": 103,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ハルヒ",
+  "jp": "[TALK ハルヒ]そんなのきっと出まかせよ!\nあいつ以外に原因は考えられないわ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb93d6f66_9b0e",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s014.lbn",
+  "offset": 39694,
+  "ptr": [
+   39690
+  ],
+  "size": 118,
+  "max": null,
+  "box": "lbn",
+  "speaker": "アルフ",
+  "jp": "[TALK アルフ]そうだね……。\nとりあえず、あいつを放ってはおけないよ。\n追いかけよう!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lb93d6f66_9b97",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/st00_s014.lbn",
+  "offset": 39831,
+  "ptr": [
+   39827
+  ],
+  "size": 100,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ブラック★ロックシューター",
+  "jp": "[TALK ブラック★ロックシューター]わかった……!\n追いかけよう、みんなで!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l47f267b2_1af5",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/talk_00.lbn",
+  "offset": 6901,
+  "ptr": [
+   6897
+  ],
+  "size": 73,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l47f267b2_1b51",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/talk_00.lbn",
+  "offset": 6993,
+  "ptr": [
+   6989
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l47f267b2_1d2f",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/talk_00.lbn",
+  "offset": 7471,
+  "ptr": [
+   7467
+  ],
+  "size": 54,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "マップの外に出ますがよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l47f267b2_1d82",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/talk_00.lbn",
+  "offset": 7554,
+  "ptr": [
+   7550
+  ],
+  "size": 6,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "はい",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l47f267b2_1d8e",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/talk_00.lbn",
+  "offset": 7566,
+  "ptr": [
+   7562
+  ],
+  "size": 9,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "いいえ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l47f267b2_4224",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/talk_00.lbn",
+  "offset": 16932,
+  "ptr": [
+   16928
+  ],
+  "size": 37,
+  "max": null,
+  "box": "lbn",
+  "speaker": "",
+  "jp": "[TALK ]戦闘をやり直します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l47f267b2_5190",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/talk_00.lbn",
+  "offset": 20880,
+  "ptr": [
+   20876
+  ],
+  "size": 123,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ハルヒ",
+  "jp": "[TALK_L ハルヒ]あからさまにあたしたちを\n通らせないつもりね。\nこの先に何かあるのかしら?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l47f267b2_5263",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/talk_00.lbn",
+  "offset": 21091,
+  "ptr": [
+   21087
+  ],
+  "size": 141,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ブラック★ロックシューター",
+  "jp": "[TALK_R ブラック★ロックシューター]この先は屋上……。\nそして、[COL SYS_CHR]笑顔の像[COL SYS_DEF]があるね。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l47f267b2_5331",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/talk_00.lbn",
+  "offset": 21297,
+  "ptr": [
+   21293
+  ],
+  "size": 155,
+  "max": null,
+  "box": "lbn",
+  "speaker": "アルフ",
+  "jp": "[TALK_L アルフ]もしかして、学園のシンボルの[COL SYS_CHR]笑顔の像[COL SYS_DEF]に\n落書きをしているんじゃないだろうね!?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l47f267b2_53e8",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/talk_00.lbn",
+  "offset": 21480,
+  "ptr": [
+   21476
+  ],
+  "size": 79,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK_R 生徒]この先は立ち入り禁止です。\n誰も通しません。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l47f267b2_5485",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/talk_00.lbn",
+  "offset": 21637,
+  "ptr": [
+   21633
+  ],
+  "size": 139,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ブラック★ロックシューター",
+  "jp": "[TALK_L ブラック★ロックシューター]像の無事を確かめるには、\n無理やりにでも通るしかなさそうだ……",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l47f267b2_552c",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/talk_00.lbn",
+  "offset": 21804,
+  "ptr": [
+   21800
+  ],
+  "size": 92,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ハルヒ",
+  "jp": "[TALK_L ハルヒ]仕方ないわね。\nちゃっちゃとやっつけちゃいましょう!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l47f267b2_559b",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/talk_00.lbn",
+  "offset": 21915,
+  "ptr": [
+   21911
+  ],
+  "size": 63,
+  "max": null,
+  "box": "lbn",
+  "speaker": "アルフ",
+  "jp": "[TALK_L アルフ]気は進まないけど、勘弁してね。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l47f267b2_5624",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/talk_00.lbn",
+  "offset": 22052,
+  "ptr": [
+   22048
+  ],
+  "size": 136,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK_R 生徒]あれ……?\nわたし、ここで何をしてたんだろう?\n何か、不思議な生き物を見たような……。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l47f267b2_56e1",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/talk_00.lbn",
+  "offset": 22241,
+  "ptr": [
+   22237
+  ],
+  "size": 118,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ハルヒ",
+  "jp": "[TALK_L ハルヒ]この人たちも見てたのね!\nきっと、その謎の生物は、\nこの奥に違いないわ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l47f267b2_576a",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/talk_00.lbn",
+  "offset": 22378,
+  "ptr": [
+   22374
+  ],
+  "size": 130,
+  "max": null,
+  "box": "lbn",
+  "speaker": "アルフ",
+  "jp": "[TALK_L アルフ]ってことは、[COL SYS_CHR]笑顔の像[COL SYS_DEF]もピンチだね。\nグズグズしてらんないよ!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l47f267b2_5802",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/talk_00.lbn",
+  "offset": 22530,
+  "ptr": [
+   22526
+  ],
+  "size": 91,
+  "max": null,
+  "box": "lbn",
+  "speaker": "ブラック★ロックシューター",
+  "jp": "[TALK_L ブラック★ロックシューター]もう、ここを通ってもいいかな?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l47f267b2_5870",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/talk_00.lbn",
+  "offset": 22640,
+  "ptr": [
+   22636
+  ],
+  "size": 47,
+  "max": null,
+  "box": "lbn",
+  "speaker": "生徒",
+  "jp": "[TALK_R 生徒]え?\nあ、はい。どうぞ。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "l47f267b2_58bb",
+  "source": "pkdata/script/main_scenario/ch00_gakkou_main02.kpd::ch00_gakkou_main02/talk_00.lbn",
+  "offset": 22715,
+  "ptr": [
+   22711
+  ],
+  "size": 112,
+  "max": null,
+  "box": "lbn",
+  "speaker": "アルフ",
+  "jp": "[TALK_R アルフ]よーし!\nあの何だかわからない生き物め。\n必ずとっちめてやるからね!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ }
+]

@@ -1,0 +1,2388 @@
+[
+ {
+  "id": "e50035e6e_20d2d8",
+  "source": "EBOOT.ELF",
+  "offset": 2151128,
+  "ptr": [
+   2151244
+  ],
+  "size": 113,
+  "max": 113,
+  "box": "elf",
+  "speaker": "",
+  "jp": "記録メディアの空き容量が不足しています。\nセーブするためにはあと%dKB必要です。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_20d350",
+  "source": "EBOOT.ELF",
+  "offset": 2151248,
+  "ptr": [
+   2151376
+  ],
+  "size": 125,
+  "max": 125,
+  "box": "elf",
+  "speaker": "",
+  "jp": "セーブデータが見つかりません。\nセーブデータの入った記録メディアを\n挿入してください。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_20d3d4",
+  "source": "EBOOT.ELF",
+  "offset": 2151380,
+  "ptr": [
+   2151428
+  ],
+  "size": 45,
+  "max": 45,
+  "box": "elf",
+  "speaker": "",
+  "jp": "セーブデータが破損しています。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_20d424",
+  "source": "EBOOT.ELF",
+  "offset": 2151460,
+  "ptr": [
+   2151536
+  ],
+  "size": 72,
+  "max": 72,
+  "box": "elf",
+  "speaker": "",
+  "jp": "スリープモードに入ったため処理が中断されました。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_20d4b0",
+  "source": "EBOOT.ELF",
+  "offset": 2151600,
+  "ptr": [
+   2151724
+  ],
+  "size": 122,
+  "max": 122,
+  "box": "elf",
+  "speaker": "",
+  "jp": "記録メディアの空き容量が不足しています。\nインストールするためにはあと%dKB必要です。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_20d530",
+  "source": "EBOOT.ELF",
+  "offset": 2151728,
+  "ptr": [
+   2152024
+  ],
+  "size": 292,
+  "max": 292,
+  "box": "elf",
+  "speaker": "",
+  "jp": "データインストール\n\nインストールデータのロードに失敗しました。 \nインストールデータがロードできなかったため \nＵＭＤ®のみからロードを行います。 \n\nインストールデータの使用を「ＯＦＦ」に \n設定しました。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_20d65c",
+  "source": "EBOOT.ELF",
+  "offset": 2152028,
+  "ptr": [
+   2152292
+  ],
+  "size": 262,
+  "max": 262,
+  "box": "elf",
+  "speaker": "",
+  "jp": "インストールデータが見つかりませんでした。\nインストールデータがロードできなかったため \nＵＭＤ®のみからロードを行います。 \n\nインストールデータの使用を「ＯＦＦ」に \n設定しました。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_20d768",
+  "source": "EBOOT.ELF",
+  "offset": 2152296,
+  "ptr": [
+   2152552
+  ],
+  "size": 254,
+  "max": 254,
+  "box": "elf",
+  "speaker": "",
+  "jp": "インストールデータが破損しています。 \nインストールデータがロードできなかったため \nＵＭＤ®のみからロードを行います。 \n\nインストールデータの使用を「ＯＦＦ」に \n設定しました。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_20d874",
+  "source": "EBOOT.ELF",
+  "offset": 2152564,
+  "ptr": [
+   2152696
+  ],
+  "size": 131,
+  "max": 131,
+  "box": "elf",
+  "speaker": "",
+  "jp": "バッテリ残量が不足しています。\nインストールを開始するには\nバッテリが５０％以上必要です。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_20d908",
+  "source": "EBOOT.ELF",
+  "offset": 2152712,
+  "ptr": [
+   2152776
+  ],
+  "size": 60,
+  "max": 60,
+  "box": "elf",
+  "speaker": "",
+  "jp": "ダウンロードコンテンツが破損しています。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_20d94c",
+  "source": "EBOOT.ELF",
+  "offset": 2152780,
+  "ptr": [
+   2152884
+  ],
+  "size": 100,
+  "max": 100,
+  "box": "elf",
+  "speaker": "",
+  "jp": "記録メディアが挿入されていません。\n記録メディアを挿入してください。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_20d9b8",
+  "source": "EBOOT.ELF",
+  "offset": 2152888,
+  "ptr": [
+   2152980
+  ],
+  "size": 91,
+  "max": 91,
+  "box": "elf",
+  "speaker": "",
+  "jp": "記録メディアが抜かれました。\n記録メディアを挿入してください。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_20da18",
+  "source": "EBOOT.ELF",
+  "offset": 2152984,
+  "ptr": [
+   2153120
+  ],
+  "size": 134,
+  "max": 134,
+  "box": "elf",
+  "speaker": "",
+  "jp": "記録メディアがロックされています。\n記録メディアのロックを解除して\n挿入しなおしてください。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_20daa4",
+  "source": "EBOOT.ELF",
+  "offset": 2153124,
+  "ptr": [
+   2153236
+  ],
+  "size": 108,
+  "max": 108,
+  "box": "elf",
+  "speaker": "",
+  "jp": "記録メディアにアクセスできません。記録メディアを挿入しなおしてください。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_20db18",
+  "source": "EBOOT.ELF",
+  "offset": 2153240,
+  "ptr": [
+   2153340
+  ],
+  "size": 96,
+  "max": 96,
+  "box": "elf",
+  "speaker": "",
+  "jp": "ファイルが見つかりません。記録メディアを挿入しなおしてください。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_20db80",
+  "source": "EBOOT.ELF",
+  "offset": 2153344,
+  "ptr": [
+   2153432
+  ],
+  "size": 86,
+  "max": 86,
+  "box": "elf",
+  "speaker": "",
+  "jp": "ＵＭＤ®が挿入されていません。\nＵＭＤ®を挿入してください。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_20dbdc",
+  "source": "EBOOT.ELF",
+  "offset": 2153436,
+  "ptr": [
+   2153516
+  ],
+  "size": 77,
+  "max": 77,
+  "box": "elf",
+  "speaker": "",
+  "jp": "ＵＭＤ®が抜かれました。\nＵＭＤ®を挿入してください。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_20dc30",
+  "source": "EBOOT.ELF",
+  "offset": 2153520,
+  "ptr": [
+   2153560
+  ],
+  "size": 39,
+  "max": 39,
+  "box": "elf",
+  "speaker": "",
+  "jp": "内部エラーが発生しました。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_20dc5c",
+  "source": "EBOOT.ELF",
+  "offset": 2153564,
+  "ptr": [
+   2153600
+  ],
+  "size": 33,
+  "max": 33,
+  "box": "elf",
+  "speaker": "",
+  "jp": "エラーが発生しました。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_20dc88",
+  "source": "EBOOT.ELF",
+  "offset": 2153608,
+  "ptr": [
+   2153636
+  ],
+  "size": 27,
+  "max": 27,
+  "box": "elf",
+  "speaker": "",
+  "jp": "インストールデータ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_20dca8",
+  "source": "EBOOT.ELF",
+  "offset": 2153640,
+  "ptr": [
+   2153692
+  ],
+  "size": 48,
+  "max": 48,
+  "box": "elf",
+  "speaker": "",
+  "jp": "「%s」の\nインストールデータです。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_20ea74",
+  "source": "EBOOT.ELF",
+  "offset": 2157172,
+  "ptr": [
+   2157216
+  ],
+  "size": 43,
+  "max": 43,
+  "box": "elf",
+  "speaker": "",
+  "jp": "ねんどろいど じぇねれ～しょん",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21b7e0",
+  "source": "EBOOT.ELF",
+  "offset": 2209760,
+  "ptr": [
+   2210096
+  ],
+  "size": 332,
+  "max": 332,
+  "box": "elf",
+  "speaker": "",
+  "jp": "　　　～データインストールについて～\n\n記録メディアにデータの一部を\n「インストールデータ」としてセーブし、\nインストールデータとUMD®からのロードを\n使用することで、ロード時間を短縮する機能\n「データインストール」を使用できます。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21b934",
+  "source": "EBOOT.ELF",
+  "offset": 2210100,
+  "ptr": [
+   2210224
+  ],
+  "size": 123,
+  "max": 123,
+  "box": "elf",
+  "speaker": "",
+  "jp": "インストールデータをセーブするには\n%dMB以上の空き容量を持つ\n記録メディアが必要です。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21b9b4",
+  "source": "EBOOT.ELF",
+  "offset": 2210228,
+  "ptr": [
+   2210444
+  ],
+  "size": 212,
+  "max": 212,
+  "box": "elf",
+  "speaker": "",
+  "jp": "インストールデータをセーブしますか？\n\n※セーブには約%d分かかります。\n※十分に充電するか、ACアダプターを使用して\nセーブを行うことをお勧めします。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21ba90",
+  "source": "EBOOT.ELF",
+  "offset": 2210448,
+  "ptr": [
+   2210820
+  ],
+  "size": 368,
+  "max": 368,
+  "box": "elf",
+  "speaker": "",
+  "jp": "インストールデータのセーブが完了しました。\n\nインストールデータのロード中には\nメモリースティック™ アクセスランプが\n点滅しますので、その間は記録メディアを\n抜いたり、本体の電源を切ったりしないで下さい。\n\nインストールデータの使用を「ＯＮ」にしました。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21bc18",
+  "source": "EBOOT.ELF",
+  "offset": 2210840,
+  "ptr": [
+   2210936
+  ],
+  "size": 94,
+  "max": 94,
+  "box": "elf",
+  "speaker": "",
+  "jp": "インストールデータが破損しています。\n上書きしてよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21bc7c",
+  "source": "EBOOT.ELF",
+  "offset": 2210940,
+  "ptr": [
+   2211040
+  ],
+  "size": 97,
+  "max": 97,
+  "box": "elf",
+  "speaker": "",
+  "jp": "すでにインストールデータが存在します。\n上書きしてよろしいですか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21bcf0",
+  "source": "EBOOT.ELF",
+  "offset": 2211056,
+  "ptr": [
+   2211108
+  ],
+  "size": 51,
+  "max": 51,
+  "box": "elf",
+  "speaker": "",
+  "jp": "データインストールを中断しました。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21bd28",
+  "source": "EBOOT.ELF",
+  "offset": 2211112,
+  "ptr": [
+   2211244
+  ],
+  "size": 131,
+  "max": 131,
+  "box": "elf",
+  "speaker": "",
+  "jp": "インストール中に記録メディアが\n抜き差しされたため、データインストールが\n中断されました。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21bdb0",
+  "source": "EBOOT.ELF",
+  "offset": 2211248,
+  "ptr": [
+   2211352
+  ],
+  "size": 100,
+  "max": 100,
+  "box": "elf",
+  "speaker": "",
+  "jp": "スリープモードに移行したため、\nデータインストールが中断されました。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21be1c",
+  "source": "EBOOT.ELF",
+  "offset": 2211356,
+  "ptr": [
+   2211464
+  ],
+  "size": 106,
+  "max": 106,
+  "box": "elf",
+  "speaker": "",
+  "jp": "バッテリーの残量が不足しています。\nデータインストールが中断されました。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21be8c",
+  "source": "EBOOT.ELF",
+  "offset": 2211468,
+  "ptr": [
+   2211556
+  ],
+  "size": 87,
+  "max": 87,
+  "box": "elf",
+  "speaker": "",
+  "jp": "UMD®が入っていません。\nデータインストールが中断されました。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21bee8",
+  "source": "EBOOT.ELF",
+  "offset": 2211560,
+  "ptr": [
+   2211652
+  ],
+  "size": 88,
+  "max": 88,
+  "box": "elf",
+  "speaker": "",
+  "jp": "エラーが発生したため、\nデータインストールが中断されました。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21bf48",
+  "source": "EBOOT.ELF",
+  "offset": 2211656,
+  "ptr": [
+   2211752
+  ],
+  "size": 94,
+  "max": 94,
+  "box": "elf",
+  "speaker": "",
+  "jp": "記録メディアが見つかりません。\nデータインストールを中止します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21bfac",
+  "source": "EBOOT.ELF",
+  "offset": 2211756,
+  "ptr": [
+   2211808
+  ],
+  "size": 51,
+  "max": 51,
+  "box": "elf",
+  "speaker": "",
+  "jp": "記録メディアがロックされています。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21bfe4",
+  "source": "EBOOT.ELF",
+  "offset": 2211812,
+  "ptr": [
+   2211916
+  ],
+  "size": 100,
+  "max": 100,
+  "box": "elf",
+  "speaker": "",
+  "jp": "記録メディアにアクセスできません。\nデータインストールを中止します。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21c068",
+  "source": "EBOOT.ELF",
+  "offset": 2211944,
+  "ptr": [
+   2212168
+  ],
+  "size": 223,
+  "max": 223,
+  "box": "elf",
+  "speaker": "",
+  "jp": "記録メディアの容量が不足しています。\n\nデータインストールを行うには、\n%dMB以上の空き容量が必要です。\n\n削除メニューを起動して\n不要なデータを削除しますか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21c14c",
+  "source": "EBOOT.ELF",
+  "offset": 2212172,
+  "ptr": [
+   2212244
+  ],
+  "size": 69,
+  "max": 69,
+  "box": "elf",
+  "speaker": "",
+  "jp": "インストールデータの使用を「ＯＮ」にしました。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21c378",
+  "source": "EBOOT.ELF",
+  "offset": 2212728,
+  "ptr": [
+   2212812
+  ],
+  "size": 21,
+  "max": 21,
+  "box": "elf",
+  "speaker": "",
+  "jp": "システムデータ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21c3ec",
+  "source": "EBOOT.ELF",
+  "offset": 2212844,
+  "ptr": [
+   2212920
+  ],
+  "size": 21,
+  "max": 21,
+  "box": "elf",
+  "speaker": "",
+  "jp": "シナリオデータ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21c458",
+  "source": "EBOOT.ELF",
+  "offset": 2212952,
+  "ptr": [
+   2213044
+  ],
+  "size": 21,
+  "max": 21,
+  "box": "elf",
+  "speaker": "",
+  "jp": "リプレイデータ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21c4d4",
+  "source": "EBOOT.ELF",
+  "offset": 2213076,
+  "ptr": [
+   2213120
+  ],
+  "size": 42,
+  "max": 42,
+  "box": "elf",
+  "speaker": "",
+  "jp": "「%s」の\nシステムデータです。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21c504",
+  "source": "EBOOT.ELF",
+  "offset": 2213124,
+  "ptr": [
+   2213180
+  ],
+  "size": 52,
+  "max": 52,
+  "box": "elf",
+  "speaker": "",
+  "jp": "%s\n総プレイ時間 %d:%02d\n所持金 %dG\n%s LV %d",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21c540",
+  "source": "EBOOT.ELF",
+  "offset": 2213184,
+  "ptr": [
+   2213208
+  ],
+  "size": 22,
+  "max": 22,
+  "box": "elf",
+  "speaker": "",
+  "jp": "%d章 第%d話「%s」",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21c55c",
+  "source": "EBOOT.ELF",
+  "offset": 2213212,
+  "ptr": [
+   2213268
+  ],
+  "size": 52,
+  "max": 52,
+  "box": "elf",
+  "speaker": "",
+  "jp": "曲名「%s」\nステージ「%s」\n%s\nスコア %dP",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21c598",
+  "source": "EBOOT.ELF",
+  "offset": 2213272,
+  "ptr": [
+   2214080
+  ],
+  "size": 15,
+  "max": 15,
+  "box": "elf",
+  "speaker": "",
+  "jp": "不思議な噂",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21c5a8",
+  "source": "EBOOT.ELF",
+  "offset": 2213288,
+  "ptr": [
+   2214084
+  ],
+  "size": 21,
+  "max": 21,
+  "box": "elf",
+  "speaker": "",
+  "jp": "学校の怪奇現象",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21c5c0",
+  "source": "EBOOT.ELF",
+  "offset": 2213312,
+  "ptr": [
+   2214088
+  ],
+  "size": 21,
+  "max": 21,
+  "box": "elf",
+  "speaker": "",
+  "jp": "学園の屋上にて",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21c5d8",
+  "source": "EBOOT.ELF",
+  "offset": 2213336,
+  "ptr": [
+   2214092
+  ],
+  "size": 22,
+  "max": 22,
+  "box": "elf",
+  "speaker": "",
+  "jp": "ゲーム大会開催!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21c5f0",
+  "source": "EBOOT.ELF",
+  "offset": 2213360,
+  "ptr": [
+   2214096
+  ],
+  "size": 19,
+  "max": 19,
+  "box": "elf",
+  "speaker": "",
+  "jp": "仲良しクイズ?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21c604",
+  "source": "EBOOT.ELF",
+  "offset": 2213380,
+  "ptr": [
+   2214100
+  ],
+  "size": 25,
+  "max": 25,
+  "box": "elf",
+  "speaker": "",
+  "jp": "ゴールを目指して!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21c620",
+  "source": "EBOOT.ELF",
+  "offset": 2213408,
+  "ptr": [
+   2214104
+  ],
+  "size": 27,
+  "max": 27,
+  "box": "elf",
+  "speaker": "",
+  "jp": "ねんどろ洞窟のお宝",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21c63c",
+  "source": "EBOOT.ELF",
+  "offset": 2213436,
+  "ptr": [
+   2214108
+  ],
+  "size": 16,
+  "max": 16,
+  "box": "elf",
+  "speaker": "",
+  "jp": "お宝争奪戦!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21c650",
+  "source": "EBOOT.ELF",
+  "offset": 2213456,
+  "ptr": [
+   2214112
+  ],
+  "size": 19,
+  "max": 19,
+  "box": "elf",
+  "speaker": "",
+  "jp": "お宝の正体は?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21c664",
+  "source": "EBOOT.ELF",
+  "offset": 2213476,
+  "ptr": [
+   2214116
+  ],
+  "size": 18,
+  "max": 18,
+  "box": "elf",
+  "speaker": "",
+  "jp": "笑顔を願って",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21c678",
+  "source": "EBOOT.ELF",
+  "offset": 2213496,
+  "ptr": [
+   2214120
+  ],
+  "size": 20,
+  "max": 20,
+  "box": "elf",
+  "speaker": "",
+  "jp": "果物はどこだ!?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21c690",
+  "source": "EBOOT.ELF",
+  "offset": 2213520,
+  "ptr": [
+   2214124
+  ],
+  "size": 24,
+  "max": 24,
+  "box": "elf",
+  "speaker": "",
+  "jp": "聖なる樹に願いを",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21c6ac",
+  "source": "EBOOT.ELF",
+  "offset": 2213548,
+  "ptr": [
+   2214128
+  ],
+  "size": 27,
+  "max": 27,
+  "box": "elf",
+  "speaker": "",
+  "jp": "ねんどろ学園の異変",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21c6c8",
+  "source": "EBOOT.ELF",
+  "offset": 2213576,
+  "ptr": [
+   2214132
+  ],
+  "size": 27,
+  "max": 27,
+  "box": "elf",
+  "speaker": "",
+  "jp": "学園内の怪しい人影",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21c6e4",
+  "source": "EBOOT.ELF",
+  "offset": 2213604,
+  "ptr": [
+   2214136
+  ],
+  "size": 18,
+  "max": 18,
+  "box": "elf",
+  "speaker": "",
+  "jp": "聖石を求めて",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21c6f8",
+  "source": "EBOOT.ELF",
+  "offset": 2213624,
+  "ptr": [
+   2214140
+  ],
+  "size": 15,
+  "max": 15,
+  "box": "elf",
+  "speaker": "",
+  "jp": "黒金の剣士",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21c708",
+  "source": "EBOOT.ELF",
+  "offset": 2213640,
+  "ptr": [
+   2214144
+  ],
+  "size": 23,
+  "max": 23,
+  "box": "elf",
+  "speaker": "",
+  "jp": "ネガクライ軍団!!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21c720",
+  "source": "EBOOT.ELF",
+  "offset": 2213664,
+  "ptr": [
+   2214148
+  ],
+  "size": 30,
+  "max": 30,
+  "box": "elf",
+  "speaker": "",
+  "jp": "ねんどろの森の女の子",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21c740",
+  "source": "EBOOT.ELF",
+  "offset": 2213696,
+  "ptr": [
+   2214152
+  ],
+  "size": 18,
+  "max": 18,
+  "box": "elf",
+  "speaker": "",
+  "jp": "聖樹で祈りを",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21c754",
+  "source": "EBOOT.ELF",
+  "offset": 2213716,
+  "ptr": [
+   2214156
+  ],
+  "size": 21,
+  "max": 21,
+  "box": "elf",
+  "speaker": "",
+  "jp": "ナゾの魔法使い",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21c76c",
+  "source": "EBOOT.ELF",
+  "offset": 2213740,
+  "ptr": [
+   2214160
+  ],
+  "size": 24,
+  "max": 24,
+  "box": "elf",
+  "speaker": "",
+  "jp": "消しイシのパワー",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21c788",
+  "source": "EBOOT.ELF",
+  "offset": 2213768,
+  "ptr": [
+   2214164
+  ],
+  "size": 12,
+  "max": 12,
+  "box": "elf",
+  "speaker": "",
+  "jp": "洞窟の光",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21c798",
+  "source": "EBOOT.ELF",
+  "offset": 2213784,
+  "ptr": [
+   2214168
+  ],
+  "size": 12,
+  "max": 12,
+  "box": "elf",
+  "speaker": "",
+  "jp": "神殿の噂",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21c7a8",
+  "source": "EBOOT.ELF",
+  "offset": 2213800,
+  "ptr": [
+   2214172
+  ],
+  "size": 28,
+  "max": 28,
+  "box": "elf",
+  "speaker": "",
+  "jp": "激突!ネガクライ軍団",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21c7c8",
+  "source": "EBOOT.ELF",
+  "offset": 2213832,
+  "ptr": [
+   2214176
+  ],
+  "size": 30,
+  "max": 30,
+  "box": "elf",
+  "speaker": "",
+  "jp": "知らない世界のトビラ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21c7e8",
+  "source": "EBOOT.ELF",
+  "offset": 2213864,
+  "ptr": [
+   2214180
+  ],
+  "size": 14,
+  "max": 14,
+  "box": "elf",
+  "speaker": "",
+  "jp": "巨人の森!?",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21c7f8",
+  "source": "EBOOT.ELF",
+  "offset": 2213880,
+  "ptr": [
+   2214184
+  ],
+  "size": 21,
+  "max": 21,
+  "box": "elf",
+  "speaker": "",
+  "jp": "偽者にはご用心",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21c810",
+  "source": "EBOOT.ELF",
+  "offset": 2213904,
+  "ptr": [
+   2214188
+  ],
+  "size": 19,
+  "max": 19,
+  "box": "elf",
+  "speaker": "",
+  "jp": "ネガクライ城!",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21c824",
+  "source": "EBOOT.ELF",
+  "offset": 2213924,
+  "ptr": [
+   2214192
+  ],
+  "size": 27,
+  "max": 27,
+  "box": "elf",
+  "speaker": "",
+  "jp": "ネガクライ城の戦い",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21c840",
+  "source": "EBOOT.ELF",
+  "offset": 2213952,
+  "ptr": [
+   2214196
+  ],
+  "size": 18,
+  "max": 18,
+  "box": "elf",
+  "speaker": "",
+  "jp": "笑顔ある限り",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21c854",
+  "source": "EBOOT.ELF",
+  "offset": 2213972,
+  "ptr": [
+   2214200
+  ],
+  "size": 27,
+  "max": 27,
+  "box": "elf",
+  "speaker": "",
+  "jp": "異世界のラビリンス",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21c870",
+  "source": "EBOOT.ELF",
+  "offset": 2214000,
+  "ptr": [
+   2214204
+  ],
+  "size": 21,
+  "max": 21,
+  "box": "elf",
+  "speaker": "",
+  "jp": "力を振り絞って",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21c888",
+  "source": "EBOOT.ELF",
+  "offset": 2214024,
+  "ptr": [
+   2214208
+  ],
+  "size": 18,
+  "max": 18,
+  "box": "elf",
+  "speaker": "",
+  "jp": "笑顔のチカイ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21c89c",
+  "source": "EBOOT.ELF",
+  "offset": 2214044,
+  "ptr": [
+   2214212
+  ],
+  "size": 33,
+  "max": 33,
+  "box": "elf",
+  "speaker": "",
+  "jp": "シナリオクリアーデータ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21c948",
+  "source": "EBOOT.ELF",
+  "offset": 2214216,
+  "ptr": [
+   2214644
+  ],
+  "size": 39,
+  "max": 39,
+  "box": "elf",
+  "speaker": "",
+  "jp": "ブラック★ロックシューター",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21c970",
+  "source": "EBOOT.ELF",
+  "offset": 2214256,
+  "ptr": [
+   2214648
+  ],
+  "size": 12,
+  "max": 12,
+  "box": "elf",
+  "speaker": "",
+  "jp": "セイバー",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21c980",
+  "source": "EBOOT.ELF",
+  "offset": 2214272,
+  "ptr": [
+   2214652
+  ],
+  "size": 21,
+  "max": 21,
+  "box": "elf",
+  "speaker": "",
+  "jp": "デッドマスター",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21c998",
+  "source": "EBOOT.ELF",
+  "offset": 2214296,
+  "ptr": [
+   2214656
+  ],
+  "size": 15,
+  "max": 15,
+  "box": "elf",
+  "speaker": "",
+  "jp": "高町なのは",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21c9a8",
+  "source": "EBOOT.ELF",
+  "offset": 2214312,
+  "ptr": [
+   2214660
+  ],
+  "size": 33,
+  "max": 33,
+  "box": "elf",
+  "speaker": "",
+  "jp": "フェイト・テスタロッサ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21c9cc",
+  "source": "EBOOT.ELF",
+  "offset": 2214348,
+  "ptr": [
+   2214664
+  ],
+  "size": 12,
+  "max": 12,
+  "box": "elf",
+  "speaker": "",
+  "jp": "ライダー",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21c9dc",
+  "source": "EBOOT.ELF",
+  "offset": 2214364,
+  "ptr": [
+   2214668
+  ],
+  "size": 9,
+  "max": 9,
+  "box": "elf",
+  "speaker": "",
+  "jp": "ルイズ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21c9e8",
+  "source": "EBOOT.ELF",
+  "offset": 2214376,
+  "ptr": [
+   2214672
+  ],
+  "size": 30,
+  "max": 30,
+  "box": "elf",
+  "speaker": "",
+  "jp": "ブラックゴールドソー",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21ca08",
+  "source": "EBOOT.ELF",
+  "offset": 2214408,
+  "ptr": [
+   2214676
+  ],
+  "size": 9,
+  "max": 9,
+  "box": "elf",
+  "speaker": "",
+  "jp": "遠坂凛",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21ca18",
+  "source": "EBOOT.ELF",
+  "offset": 2214424,
+  "ptr": [
+   2214684
+  ],
+  "size": 9,
+  "max": 9,
+  "box": "elf",
+  "speaker": "",
+  "jp": "ぐま子",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21ca24",
+  "source": "EBOOT.ELF",
+  "offset": 2214436,
+  "ptr": [
+   2214688
+  ],
+  "size": 15,
+  "max": 15,
+  "box": "elf",
+  "speaker": "",
+  "jp": "涼宮ハルヒ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21ca34",
+  "source": "EBOOT.ELF",
+  "offset": 2214452,
+  "ptr": [
+   2214692
+  ],
+  "size": 12,
+  "max": 12,
+  "box": "elf",
+  "speaker": "",
+  "jp": "長門有希",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21ca44",
+  "source": "EBOOT.ELF",
+  "offset": 2214468,
+  "ptr": [
+   2214696
+  ],
+  "size": 18,
+  "max": 18,
+  "box": "elf",
+  "speaker": "",
+  "jp": "朝比奈みくる",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21ca58",
+  "source": "EBOOT.ELF",
+  "offset": 2214488,
+  "ptr": [
+   2214700
+  ],
+  "size": 9,
+  "max": 9,
+  "box": "elf",
+  "speaker": "",
+  "jp": "アルフ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21ca64",
+  "source": "EBOOT.ELF",
+  "offset": 2214500,
+  "ptr": [
+   2214704
+  ],
+  "size": 9,
+  "max": 9,
+  "box": "elf",
+  "speaker": "",
+  "jp": "間桐桜",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21ca70",
+  "source": "EBOOT.ELF",
+  "offset": 2214512,
+  "ptr": [
+   2214708
+  ],
+  "size": 9,
+  "max": 9,
+  "box": "elf",
+  "speaker": "",
+  "jp": "イリヤ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21ca7c",
+  "source": "EBOOT.ELF",
+  "offset": 2214524,
+  "ptr": [
+   2214712
+  ],
+  "size": 12,
+  "max": 12,
+  "box": "elf",
+  "speaker": "",
+  "jp": "博麗霊夢",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21ca8c",
+  "source": "EBOOT.ELF",
+  "offset": 2214540,
+  "ptr": [
+   2214716
+  ],
+  "size": 15,
+  "max": 15,
+  "box": "elf",
+  "speaker": "",
+  "jp": "霧雨魔理沙",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21ca9c",
+  "source": "EBOOT.ELF",
+  "offset": 2214556,
+  "ptr": [
+   2214720
+  ],
+  "size": 15,
+  "max": 15,
+  "box": "elf",
+  "speaker": "",
+  "jp": "牧瀬紅莉栖",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21caac",
+  "source": "EBOOT.ELF",
+  "offset": 2214572,
+  "ptr": [
+   2214724
+  ],
+  "size": 15,
+  "max": 15,
+  "box": "elf",
+  "speaker": "",
+  "jp": "椎名まゆり",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21cabc",
+  "source": "EBOOT.ELF",
+  "offset": 2214588,
+  "ptr": [
+   2214732
+  ],
+  "size": 33,
+  "max": 33,
+  "box": "elf",
+  "speaker": "",
+  "jp": "レミリア・スカーレット",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21cae0",
+  "source": "EBOOT.ELF",
+  "offset": 2214624,
+  "ptr": [
+   2214736
+  ],
+  "size": 18,
+  "max": 18,
+  "box": "elf",
+  "speaker": "",
+  "jp": "ミルヒオーレ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21cb54",
+  "source": "EBOOT.ELF",
+  "offset": 2214740,
+  "ptr": [
+   2215060
+  ],
+  "size": 16,
+  "max": 16,
+  "box": "elf",
+  "speaker": "",
+  "jp": "NEN・DO・ROIDO",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21cb68",
+  "source": "EBOOT.ELF",
+  "offset": 2214760,
+  "ptr": [
+   2215084
+  ],
+  "size": 36,
+  "max": 36,
+  "box": "elf",
+  "speaker": "",
+  "jp": "すてきなじぇねれ～しょん",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21cb90",
+  "source": "EBOOT.ELF",
+  "offset": 2214800,
+  "ptr": [
+   2215088
+  ],
+  "size": 12,
+  "max": 12,
+  "box": "elf",
+  "speaker": "",
+  "jp": "アネモネ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21cba0",
+  "source": "EBOOT.ELF",
+  "offset": 2214816,
+  "ptr": [
+   2215092
+  ],
+  "size": 15,
+  "max": 15,
+  "box": "elf",
+  "speaker": "",
+  "jp": "Beautiful World",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21cbb0",
+  "source": "EBOOT.ELF",
+  "offset": 2214832,
+  "ptr": [
+   2215096
+  ],
+  "size": 27,
+  "max": 27,
+  "box": "elf",
+  "speaker": "",
+  "jp": "からふるシンセシス",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21cbcc",
+  "source": "EBOOT.ELF",
+  "offset": 2214860,
+  "ptr": [
+   2215100
+  ],
+  "size": 15,
+  "max": 15,
+  "box": "elf",
+  "speaker": "",
+  "jp": "クロニクル",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21cbdc",
+  "source": "EBOOT.ELF",
+  "offset": 2214876,
+  "ptr": [
+   2215104
+  ],
+  "size": 21,
+  "max": 21,
+  "box": "elf",
+  "speaker": "",
+  "jp": "ミノリノワルツ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21cbf4",
+  "source": "EBOOT.ELF",
+  "offset": 2214900,
+  "ptr": [
+   2215108
+  ],
+  "size": 49,
+  "max": 49,
+  "box": "elf",
+  "speaker": "",
+  "jp": "恋色マスタースパーク - Generation Edit.",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21cc28",
+  "source": "EBOOT.ELF",
+  "offset": 2214952,
+  "ptr": [
+   2215112
+  ],
+  "size": 34,
+  "max": 34,
+  "box": "elf",
+  "speaker": "",
+  "jp": "少女綺想曲 - Generation Edit.",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21ccd4",
+  "source": "EBOOT.ELF",
+  "offset": 2215124,
+  "ptr": [
+   2215228
+  ],
+  "size": 18,
+  "max": 18,
+  "box": "elf",
+  "speaker": "",
+  "jp": "星のスタジオ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21cce8",
+  "source": "EBOOT.ELF",
+  "offset": 2215144,
+  "ptr": [
+   2215232
+  ],
+  "size": 21,
+  "max": 21,
+  "box": "elf",
+  "speaker": "",
+  "jp": "切り株ステージ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21cd00",
+  "source": "EBOOT.ELF",
+  "offset": 2215168,
+  "ptr": [
+   2215236
+  ],
+  "size": 18,
+  "max": 18,
+  "box": "elf",
+  "speaker": "",
+  "jp": "民家ステージ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21cd14",
+  "source": "EBOOT.ELF",
+  "offset": 2215188,
+  "ptr": [
+   2215240
+  ],
+  "size": 18,
+  "max": 18,
+  "box": "elf",
+  "speaker": "",
+  "jp": "虹のスタジオ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21cd28",
+  "source": "EBOOT.ELF",
+  "offset": 2215208,
+  "ptr": [
+   2215244
+  ],
+  "size": 18,
+  "max": 18,
+  "box": "elf",
+  "speaker": "",
+  "jp": "公園ステージ",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21ce08",
+  "source": "EBOOT.ELF",
+  "offset": 2215432,
+  "ptr": [
+   2215528,
+   2218056
+  ],
+  "size": 95,
+  "max": 95,
+  "box": "elf",
+  "speaker": "",
+  "jp": "システムデータが見つかりません。\n\nシステムデータを作成しますか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21ce6c",
+  "source": "EBOOT.ELF",
+  "offset": 2215532,
+  "ptr": [
+   2215700,
+   2218060
+  ],
+  "size": 165,
+  "max": 165,
+  "box": "elf",
+  "speaker": "",
+  "jp": "システムデータが破損しているため、\nシステムデータのロードに失敗しました。\n\n新しいシステムデータを作成しますか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21cf18",
+  "source": "EBOOT.ELF",
+  "offset": 2215704,
+  "ptr": [
+   2215812
+  ],
+  "size": 104,
+  "max": 104,
+  "box": "elf",
+  "speaker": "",
+  "jp": "記録メディアが見つかりません。\n\n記録メディアのチェックを終了しますか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21cf88",
+  "source": "EBOOT.ELF",
+  "offset": 2215816,
+  "ptr": [
+   2215876
+  ],
+  "size": 57,
+  "max": 57,
+  "box": "elf",
+  "speaker": "",
+  "jp": "記録メディアのチェックを終了しますか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21cfc8",
+  "source": "EBOOT.ELF",
+  "offset": 2215880,
+  "ptr": [
+   2216036
+  ],
+  "size": 153,
+  "max": 153,
+  "box": "elf",
+  "speaker": "",
+  "jp": "エラーが発生したため、\nシステムデータのロードに失敗しました。\n\nシステムデータのチェックを終了しますか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21d068",
+  "source": "EBOOT.ELF",
+  "offset": 2216040,
+  "ptr": [
+   2216268
+  ],
+  "size": 227,
+  "max": 227,
+  "box": "elf",
+  "speaker": "",
+  "jp": "記録メディアの容量が不足しています。\n\nシステムデータを作成するには、\n%dＫＢ以上の空き容量が必要です。\n\n削除メニューを起動して\n不要なデータを削除しますか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21d150",
+  "source": "EBOOT.ELF",
+  "offset": 2216272,
+  "ptr": [
+   2216328
+  ],
+  "size": 54,
+  "max": 54,
+  "box": "elf",
+  "speaker": "",
+  "jp": "システムデータの作成を終了しますか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21d18c",
+  "source": "EBOOT.ELF",
+  "offset": 2216332,
+  "ptr": [
+   2216560
+  ],
+  "size": 224,
+  "max": 224,
+  "box": "elf",
+  "speaker": "",
+  "jp": "記録メディアが見つかりません。\n\nシステムデータを作成するには、\n%dＫＢ以上の空き容量がある\n記録メディアが必要です。\n\nシステムデータの作成を終了しますか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21d274",
+  "source": "EBOOT.ELF",
+  "offset": 2216564,
+  "ptr": [
+   2216808
+  ],
+  "size": 243,
+  "max": 243,
+  "box": "elf",
+  "speaker": "",
+  "jp": "記録メディアがロックされています。\n\nシステムデータを作成するには、\n記録メディアのロックを解除して\n本体に挿入し直してください。\n\nシステムデータの作成を終了しますか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21d36c",
+  "source": "EBOOT.ELF",
+  "offset": 2216812,
+  "ptr": [
+   2216960
+  ],
+  "size": 144,
+  "max": 144,
+  "box": "elf",
+  "speaker": "",
+  "jp": "エラーが発生したため、\nシステムデータの作成に失敗しました。\n\nシステムデータの作成を終了しますか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21d404",
+  "source": "EBOOT.ELF",
+  "offset": 2216964,
+  "ptr": [
+   2217132
+  ],
+  "size": 165,
+  "max": 165,
+  "box": "elf",
+  "speaker": "",
+  "jp": "スリープモードに移行したため、\n記録メディアのチェックが中断されました。\n\n記録メディアのチェックを終了しますか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21d4b0",
+  "source": "EBOOT.ELF",
+  "offset": 2217136,
+  "ptr": [
+   2217296
+  ],
+  "size": 159,
+  "max": 159,
+  "box": "elf",
+  "speaker": "",
+  "jp": "スリープモードに移行したため、\nシステムデータの作成が中断されました。\n\nシステムデータの作成を終了しますか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21d554",
+  "source": "EBOOT.ELF",
+  "offset": 2217300,
+  "ptr": [
+   2217532
+  ],
+  "size": 230,
+  "max": 230,
+  "box": "elf",
+  "speaker": "",
+  "jp": "記録メディアの容量が不足しています。\n\nシナリオデータをセーブするには、\n%dＫＢ以上の空き容量が必要です。\n\n削除メニューを起動して\n不要なデータを削除しますか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21d640",
+  "source": "EBOOT.ELF",
+  "offset": 2217536,
+  "ptr": [
+   2217596
+  ],
+  "size": 57,
+  "max": 57,
+  "box": "elf",
+  "speaker": "",
+  "jp": "シナリオデータのセーブを終了しますか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21d680",
+  "source": "EBOOT.ELF",
+  "offset": 2217600,
+  "ptr": [
+   2217768
+  ],
+  "size": 165,
+  "max": 165,
+  "box": "elf",
+  "speaker": "",
+  "jp": "スリープモードに移行したため、\nシナリオデータのセーブが中断されました。\n\nシナリオデータのセーブを終了しますか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21d72c",
+  "source": "EBOOT.ELF",
+  "offset": 2217772,
+  "ptr": [
+   2217940
+  ],
+  "size": 165,
+  "max": 165,
+  "box": "elf",
+  "speaker": "",
+  "jp": "スリープモードに移行したため、\nシナリオデータのロードが中断されました。\n\nシナリオデータのロードを終了しますか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21d7d8",
+  "source": "EBOOT.ELF",
+  "offset": 2217944,
+  "ptr": [
+   2218052
+  ],
+  "size": 107,
+  "max": 107,
+  "box": "elf",
+  "speaker": "",
+  "jp": "記録メディアが見つかりません。\n\nシステムデータのチェックを終了しますか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21d850",
+  "source": "EBOOT.ELF",
+  "offset": 2218064,
+  "ptr": [
+   2218180
+  ],
+  "size": 113,
+  "max": 113,
+  "box": "elf",
+  "speaker": "",
+  "jp": "システムデータが更新されています。\n\n更新されたシステムデータを保存しますか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21d8c8",
+  "source": "EBOOT.ELF",
+  "offset": 2218184,
+  "ptr": [
+   2218248
+  ],
+  "size": 60,
+  "max": 60,
+  "box": "elf",
+  "speaker": "",
+  "jp": "システムデータのチェックを終了しますか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21d90c",
+  "source": "EBOOT.ELF",
+  "offset": 2218252,
+  "ptr": [
+   2218544
+  ],
+  "size": 54,
+  "max": 54,
+  "box": "elf",
+  "speaker": "",
+  "jp": "システムデータの更新を終了しますか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21d948",
+  "source": "EBOOT.ELF",
+  "offset": 2218312,
+  "ptr": [
+   2218540
+  ],
+  "size": 227,
+  "max": 227,
+  "box": "elf",
+  "speaker": "",
+  "jp": "記録メディアの容量が不足しています。\n\nシステムデータを更新するには、\n%dＫＢ以上の空き容量が必要です。\n\n削除メニューを起動して\n不要なデータを削除しますか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21da34",
+  "source": "EBOOT.ELF",
+  "offset": 2218548,
+  "ptr": [
+   2218776
+  ],
+  "size": 224,
+  "max": 224,
+  "box": "elf",
+  "speaker": "",
+  "jp": "記録メディアが見つかりません。\n\nシステムデータを更新するには、\n%dＫＢ以上の空き容量がある\n記録メディアが必要です。\n\nシステムデータの更新を終了しますか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21db1c",
+  "source": "EBOOT.ELF",
+  "offset": 2218780,
+  "ptr": [
+   2219024
+  ],
+  "size": 243,
+  "max": 243,
+  "box": "elf",
+  "speaker": "",
+  "jp": "記録メディアがロックされています。\n\nシステムデータを更新するには、\n記録メディアのロックを解除して\n本体に挿入し直してください。\n\nシステムデータの更新を終了しますか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21dc14",
+  "source": "EBOOT.ELF",
+  "offset": 2219028,
+  "ptr": [
+   2219176
+  ],
+  "size": 144,
+  "max": 144,
+  "box": "elf",
+  "speaker": "",
+  "jp": "エラーが発生したため、\nシステムデータの更新に失敗しました。\n\nシステムデータの更新を終了しますか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21dcac",
+  "source": "EBOOT.ELF",
+  "offset": 2219180,
+  "ptr": [
+   2219352
+  ],
+  "size": 171,
+  "max": 171,
+  "box": "elf",
+  "speaker": "",
+  "jp": "スリープモードに移行したため、\nシステムデータのチェックが中断されました。\n\nシステムデータのチェックを終了しますか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21dd5c",
+  "source": "EBOOT.ELF",
+  "offset": 2219356,
+  "ptr": [
+   2219516
+  ],
+  "size": 159,
+  "max": 159,
+  "box": "elf",
+  "speaker": "",
+  "jp": "スリープモードに移行したため、\nシステムデータの更新が中断されました。\n\nシステムデータの更新を終了しますか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21de00",
+  "source": "EBOOT.ELF",
+  "offset": 2219520,
+  "ptr": [
+   2219752
+  ],
+  "size": 230,
+  "max": 230,
+  "box": "elf",
+  "speaker": "",
+  "jp": "記録メディアの容量が不足しています。\n\nリプレイデータをセーブするには、\n%dＫＢ以上の空き容量が必要です。\n\n削除メニューを起動して\n不要なデータを削除しますか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21deec",
+  "source": "EBOOT.ELF",
+  "offset": 2219756,
+  "ptr": [
+   2219816
+  ],
+  "size": 57,
+  "max": 57,
+  "box": "elf",
+  "speaker": "",
+  "jp": "リプレイデータのセーブを終了しますか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21df2c",
+  "source": "EBOOT.ELF",
+  "offset": 2219820,
+  "ptr": [
+   2219988
+  ],
+  "size": 165,
+  "max": 165,
+  "box": "elf",
+  "speaker": "",
+  "jp": "スリープモードに移行したため、\nリプレイデータのセーブが中断されました。\n\nリプレイデータのセーブを終了しますか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_21dfd8",
+  "source": "EBOOT.ELF",
+  "offset": 2219992,
+  "ptr": [
+   2220160
+  ],
+  "size": 165,
+  "max": 165,
+  "box": "elf",
+  "speaker": "",
+  "jp": "スリープモードに移行したため、\nリプレイデータのロードが中断されました。\n\nリプレイデータのロードを終了しますか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_220348",
+  "source": "EBOOT.ELF",
+  "offset": 2229064,
+  "ptr": [
+   2229188
+  ],
+  "size": 120,
+  "max": 120,
+  "box": "elf",
+  "speaker": "",
+  "jp": "ダウンロードコンテンツの\n読み込みに失敗しました。\n\nもう一度、読み込み直しますか？",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_2203c8",
+  "source": "EBOOT.ELF",
+  "offset": 2229192,
+  "ptr": [
+   2229380
+  ],
+  "size": 187,
+  "max": 187,
+  "box": "elf",
+  "speaker": "",
+  "jp": "ダウンロードコンテンツの\n読み込みに失敗しました。\n\n一部の装備品が使用できなくなりました。\n※装備中の一部装備品を解除しました。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "e50035e6e_220488",
+  "source": "EBOOT.ELF",
+  "offset": 2229384,
+  "ptr": [
+   2229592
+  ],
+  "size": 205,
+  "max": 205,
+  "box": "elf",
+  "speaker": "",
+  "jp": "ダウンロードコンテンツの\n読み込みに失敗しました。\n\n一部の装備品が装備できなくなりました。\n※装備できない装備品は、初期装備に変更されます。",
+  "status": "new",
+  "notes": "",
+  "en": ""
+ }
+]
