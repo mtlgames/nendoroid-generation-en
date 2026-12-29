@@ -100,6 +100,8 @@ def has_term(jp, term):
         return False
     for m in re.finditer(re.escape(term), jp):
         a, b = m.start(), m.end()
+        if term == "なのは" and a and kind(jp[a - 1]) == kind("要"):
+            continue  # 重要なのは is grammar, not Nanoha
         if (a == 0 or kind(jp[a - 1]) != kind(term[0])) and (b == len(jp) or kind(jp[b]) != kind(term[-1])):
             return True
     return False
@@ -144,7 +146,10 @@ def shown(row, stored):
 def width_problems(row, stored):
     wide, high = compose.box(row)
     lines = shown(row, stored)
-    out = [f"{compose.width(x)} px over the {wide} px line: {x!r}" for x in lines if compose.width(x) > wide]
+    out = [f"{compose.width(x)} px over the {wide} px line: {x!r}" for x in map(str.rstrip, lines) if compose.width(x) > wide]
+    bar = compose.limits()["help"][0]
+    if compose.in_help_bar(row) and compose.width("".join(lines)) > max(bar, wide):
+        out.append(f"{compose.width(''.join(lines))} px over the {bar} px help bar, which joins the lines")
     if len(lines) > high:
         out.append(f"{len(lines)} lines, the box holds {high}")
     if row["max"] and row["offset"] - 0xa0 in compose.PINNED and len(stored.encode()) > row["max"]:
@@ -171,7 +176,8 @@ def problems(row, stored, terms):
         out.append("escape sequence or tab in the English")
     if compose.bare(text) and not compose.bare(compose.body(row)):
         out.append("only a variable left: the game hangs on this (docs/re/text.md)")
-    if not compose.CENTRED.match(compose.body_raw(row)) and not compose.bare(text.strip(" ")) and re.search(r"  |(?:^|\n) | (?:\n|$)", plain.strip("\n")):
+    prose = plain.replace(" \n", "\n") if compose.in_help_bar(row) else plain
+    if not compose.CENTRED.match(compose.body_raw(row)) and not compose.bare(text.strip(" ")) and re.search(r"  |(?:^|\n) | (?:\n|$)", prose.strip("\n")):
         out.append("stray blank (double, leading or trailing)")
     if codes(row["jp"]) != codes(stored):
         out.append(f"control codes differ: JP {dict(codes(row['jp']))} EN {dict(codes(stored))}")

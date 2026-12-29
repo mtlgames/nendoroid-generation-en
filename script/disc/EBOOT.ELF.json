@@ -11,9 +11,9 @@
   "box": "elf",
   "speaker": "",
   "jp": "記録メディアの空き容量が不足しています。\nセーブするためにはあと%dKB必要です。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "There is not enough free space on the\nstorage media.\nYou need %dKB more to save."
  },
  {
   "id": "e50035e6e_20d350",
@@ -27,9 +27,9 @@
   "box": "elf",
   "speaker": "",
   "jp": "セーブデータが見つかりません。\nセーブデータの入った記録メディアを\n挿入してください。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "No save data was found.\nPlease insert the storage media that\ncontains your save data."
  },
  {
   "id": "e50035e6e_20d3d4",
@@ -43,9 +43,9 @@
   "box": "elf",
   "speaker": "",
   "jp": "セーブデータが破損しています。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The save data is corrupted."
  },
  {
   "id": "e50035e6e_20d424",
@@ -59,9 +59,9 @@
   "box": "elf",
   "speaker": "",
   "jp": "スリープモードに入ったため処理が中断されました。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The process was interrupted because\nthe system entered Sleep Mode."
  },
  {
   "id": "e50035e6e_20d4b0",
@@ -75,9 +75,9 @@
   "box": "elf",
   "speaker": "",
   "jp": "記録メディアの空き容量が不足しています。\nインストールするためにはあと%dKB必要です。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "There is not enough free space on the\nstorage media.\nYou need %dKB more to install."
  },
  {
   "id": "e50035e6e_20d530",
@@ -91,9 +91,9 @@
   "box": "elf",
   "speaker": "",
   "jp": "データインストール\n\nインストールデータのロードに失敗しました。 \nインストールデータがロードできなかったため \nＵＭＤ®のみからロードを行います。 \n\nインストールデータの使用を「ＯＦＦ」に \n設定しました。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Data Install\nThe install data could not be loaded.\nThe game will load from the UMD™ only.\nThe use of install data\nhas been set to OFF."
  },
  {
   "id": "e50035e6e_20d65c",
@@ -107,9 +107,9 @@
   "box": "elf",
   "speaker": "",
   "jp": "インストールデータが見つかりませんでした。\nインストールデータがロードできなかったため \nＵＭＤ®のみからロードを行います。 \n\nインストールデータの使用を「ＯＦＦ」に \n設定しました。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "No install data was found. The game will\nload from the UMD™ only.\n\nThe use of install data\nhas been set to OFF."
  },
  {
   "id": "e50035e6e_20d768",
@@ -123,9 +123,9 @@
   "box": "elf",
   "speaker": "",
   "jp": "インストールデータが破損しています。 \nインストールデータがロードできなかったため \nＵＭＤ®のみからロードを行います。 \n\nインストールデータの使用を「ＯＦＦ」に \n設定しました。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The install data is corrupted. The game\nwill load from the UMD™ only.\n\nThe use of install data\nhas been set to OFF."
  },
  {
   "id": "e50035e6e_20d874",
@@ -139,9 +139,9 @@
   "box": "elf",
   "speaker": "",
   "jp": "バッテリ残量が不足しています。\nインストールを開始するには\nバッテリが５０％以上必要です。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The battery charge is too low.\nThe battery must be at least 50%\ncharged to begin installation."
  },
  {
   "id": "e50035e6e_20d908",
@@ -155,9 +155,9 @@
   "box": "elf",
   "speaker": "",
   "jp": "ダウンロードコンテンツが破損しています。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The downloadable content is corrupted."
  },
  {
   "id": "e50035e6e_20d94c",
@@ -171,9 +171,9 @@
   "box": "elf",
   "speaker": "",
   "jp": "記録メディアが挿入されていません。\n記録メディアを挿入してください。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "No storage media is inserted.\nPlease insert the storage media."
  },
  {
   "id": "e50035e6e_20d9b8",
@@ -187,9 +187,9 @@
   "box": "elf",
   "speaker": "",
   "jp": "記録メディアが抜かれました。\n記録メディアを挿入してください。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The storage media was removed.\nPlease insert the storage media."
  },
  {
   "id": "e50035e6e_20da18",
@@ -203,9 +203,9 @@
   "box": "elf",
   "speaker": "",
   "jp": "記録メディアがロックされています。\n記録メディアのロックを解除して\n挿入しなおしてください。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The storage media is locked.\nPlease unlock the storage media and\ninsert it again."
  },
  {
   "id": "e50035e6e_20daa4",
@@ -219,9 +219,9 @@
   "box": "elf",
   "speaker": "",
   "jp": "記録メディアにアクセスできません。記録メディアを挿入しなおしてください。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The storage media cannot be accessed.\nPlease insert the storage media again."
  },
  {
   "id": "e50035e6e_20db18",
@@ -235,9 +235,9 @@
   "box": "elf",
   "speaker": "",
   "jp": "ファイルが見つかりません。記録メディアを挿入しなおしてください。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The file was not found. Please insert\nthe storage media again."
  },
  {
   "id": "e50035e6e_20db80",
@@ -251,9 +251,9 @@
   "box": "elf",
   "speaker": "",
   "jp": "ＵＭＤ®が挿入されていません。\nＵＭＤ®を挿入してください。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "No UMD™ is inserted.\nPlease insert the UMD™."
  },
  {
   "id": "e50035e6e_20dbdc",
@@ -267,9 +267,9 @@
   "box": "elf",
   "speaker": "",
   "jp": "ＵＭＤ®が抜かれました。\nＵＭＤ®を挿入してください。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The UMD™ was removed.\nPlease insert the UMD™."
  },
  {
   "id": "e50035e6e_20dc30",
@@ -283,9 +283,9 @@
   "box": "elf",
   "speaker": "",
   "jp": "内部エラーが発生しました。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "An internal error has occurred."
  },
  {
   "id": "e50035e6e_20dc5c",
@@ -299,9 +299,9 @@
   "box": "elf",
   "speaker": "",
   "jp": "エラーが発生しました。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "An error has occurred."
  },
  {
   "id": "e50035e6e_20dc88",
@@ -315,9 +315,9 @@
   "box": "elf",
   "speaker": "",
   "jp": "インストールデータ",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Install Data"
  },
  {
   "id": "e50035e6e_20dca8",
@@ -331,9 +331,9 @@
   "box": "elf",
   "speaker": "",
   "jp": "「%s」の\nインストールデータです。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Install data for\n\"%s\"."
  },
  {
   "id": "e50035e6e_20ea74",
@@ -363,9 +363,9 @@
   "box": "elf",
   "speaker": "",
   "jp": "　　　～データインストールについて～\n\n記録メディアにデータの一部を\n「インストールデータ」としてセーブし、\nインストールデータとUMD®からのロードを\n使用することで、ロード時間を短縮する機能\n「データインストール」を使用できます。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "About Data Install\n\nData Install saves part of the game to\nthe storage media as install data.\nLoading from both the install data and\nthe UMD™ shortens loading times."
  },
  {
   "id": "e50035e6e_21b934",
@@ -379,9 +379,9 @@
   "box": "elf",
   "speaker": "",
   "jp": "インストールデータをセーブするには\n%dMB以上の空き容量を持つ\n記録メディアが必要です。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "To save the install data, you\nneed storage media with at\nleast %dMB of free space."
  },
  {
   "id": "e50035e6e_21b9b4",
@@ -395,9 +395,9 @@
   "box": "elf",
   "speaker": "",
   "jp": "インストールデータをセーブしますか？\n\n※セーブには約%d分かかります。\n※十分に充電するか、ACアダプターを使用して\nセーブを行うことをお勧めします。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Do you want to save the install data?\n\n* Saving takes about %d minutes.\n* We recommend charging the battery\nfully or using the AC adapter."
  },
  {
   "id": "e50035e6e_21ba90",
@@ -411,9 +411,9 @@
   "box": "elf",
   "speaker": "",
   "jp": "インストールデータのセーブが完了しました。\n\nインストールデータのロード中には\nメモリースティック™ アクセスランプが\n点滅しますので、その間は記録メディアを\n抜いたり、本体の電源を切ったりしないで下さい。\n\nインストールデータの使用を「ＯＮ」にしました。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The install data has been saved.\nThe Memory Stick™ access indicator\nflashes while loading install data.\nDo not remove the storage media or\nturn off the system while it flashes.\nUse of install data is now ON."
  },
  {
   "id": "e50035e6e_21bc18",
@@ -427,9 +427,9 @@
   "box": "elf",
   "speaker": "",
   "jp": "インストールデータが破損しています。\n上書きしてよろしいですか？",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The install data is corrupted.\nDo you want to overwrite it?"
  },
  {
   "id": "e50035e6e_21bc7c",
@@ -443,9 +443,9 @@
   "box": "elf",
   "speaker": "",
   "jp": "すでにインストールデータが存在します。\n上書きしてよろしいですか？",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Install data already exists.\nDo you want to overwrite it?"
  },
  {
   "id": "e50035e6e_21bcf0",
@@ -459,9 +459,9 @@
   "box": "elf",
   "speaker": "",
   "jp": "データインストールを中断しました。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Data Install was stopped."
  },
  {
   "id": "e50035e6e_21bd28",
@@ -475,9 +475,9 @@
   "box": "elf",
   "speaker": "",
   "jp": "インストール中に記録メディアが\n抜き差しされたため、データインストールが\n中断されました。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Data Install was interrupted because the\nstorage media was removed or inserted\nduring installation."
  },
  {
   "id": "e50035e6e_21bdb0",
@@ -491,9 +491,9 @@
   "box": "elf",
   "speaker": "",
   "jp": "スリープモードに移行したため、\nデータインストールが中断されました。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Data Install was interrupted because the\nsystem entered Sleep Mode."
  },
  {
   "id": "e50035e6e_21be1c",
@@ -507,9 +507,9 @@
   "box": "elf",
   "speaker": "",
   "jp": "バッテリーの残量が不足しています。\nデータインストールが中断されました。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Data Install was interrupted because the\nbattery charge is too low."
  },
  {
   "id": "e50035e6e_21be8c",
@@ -523,9 +523,9 @@
   "box": "elf",
   "speaker": "",
   "jp": "UMD®が入っていません。\nデータインストールが中断されました。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Data Install was interrupted because no\nUMD™ is inserted."
  },
  {
   "id": "e50035e6e_21bee8",
@@ -539,9 +539,9 @@
   "box": "elf",
   "speaker": "",
   "jp": "エラーが発生したため、\nデータインストールが中断されました。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Data Install was interrupted because an\nerror occurred."
  },
  {
   "id": "e50035e6e_21bf48",
@@ -555,9 +555,9 @@
   "box": "elf",
   "speaker": "",
   "jp": "記録メディアが見つかりません。\nデータインストールを中止します。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "No storage media was found.\nData Install will stop."
  },
  {
   "id": "e50035e6e_21bfac",
@@ -571,9 +571,9 @@
   "box": "elf",
   "speaker": "",
   "jp": "記録メディアがロックされています。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The storage media is locked."
  },
  {
   "id": "e50035e6e_21bfe4",
@@ -587,9 +587,9 @@
   "box": "elf",
   "speaker": "",
   "jp": "記録メディアにアクセスできません。\nデータインストールを中止します。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The storage media cannot be accessed.\nData Install will stop."
  },
  {
   "id": "e50035e6e_21c068",
@@ -603,9 +603,9 @@
   "box": "elf",
   "speaker": "",
   "jp": "記録メディアの容量が不足しています。\n\nデータインストールを行うには、\n%dMB以上の空き容量が必要です。\n\n削除メニューを起動して\n不要なデータを削除しますか？",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "There is not enough free space on the\nstorage media.\nData Install needs at least\n%dMB of free space.\nDo you want to open the delete menu\nand delete unneeded data?"
  },
  {
   "id": "e50035e6e_21c14c",
@@ -619,9 +619,9 @@
   "box": "elf",
   "speaker": "",
   "jp": "インストールデータの使用を「ＯＮ」にしました。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The use of install data\nhas been set to ON."
  },
  {
   "id": "e50035e6e_21c378",
@@ -717,7 +717,7 @@
   "jp": "%d章 第%d話「%s」",
   "status": "done",
   "notes": "",
-  "en": "Chapter %d-%d: \"%s\""
+  "en": "Chapter %d, Episode %d: \"%s\""
  },
  {
   "id": "e50035e6e_21c55c",
@@ -1277,7 +1277,7 @@
   "jp": "シナリオクリアーデータ",
   "status": "done",
   "notes": "",
-  "en": "Scenario Clear Data"
+  "en": "Completed Scenario Data"
  },
  {
   "id": "e50035e6e_21c948",
@@ -1868,9 +1868,9 @@
   "box": "elf",
   "speaker": "",
   "jp": "システムデータが見つかりません。\n\nシステムデータを作成しますか？",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "No system data was found.\n\nDo you want to create system data?"
  },
  {
   "id": "e50035e6e_21ce6c",
@@ -1885,9 +1885,9 @@
   "box": "elf",
   "speaker": "",
   "jp": "システムデータが破損しているため、\nシステムデータのロードに失敗しました。\n\n新しいシステムデータを作成しますか？",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The system data could not be loaded\nbecause it is corrupted.\n\nDo you want to create\nnew system data?"
  },
  {
   "id": "e50035e6e_21cf18",
@@ -1901,9 +1901,9 @@
   "box": "elf",
   "speaker": "",
   "jp": "記録メディアが見つかりません。\n\n記録メディアのチェックを終了しますか？",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "No storage media was found.\n\nDo you want to stop checking the\nstorage media?"
  },
  {
   "id": "e50035e6e_21cf88",
@@ -1917,9 +1917,9 @@
   "box": "elf",
   "speaker": "",
   "jp": "記録メディアのチェックを終了しますか？",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Do you want to stop checking the\nstorage media?"
  },
  {
   "id": "e50035e6e_21cfc8",
@@ -1933,9 +1933,9 @@
   "box": "elf",
   "speaker": "",
   "jp": "エラーが発生したため、\nシステムデータのロードに失敗しました。\n\nシステムデータのチェックを終了しますか？",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The system data could not be loaded\nbecause an error occurred.\n\nDo you want to stop checking the\nsystem data?"
  },
  {
   "id": "e50035e6e_21d068",
@@ -1949,9 +1949,9 @@
   "box": "elf",
   "speaker": "",
   "jp": "記録メディアの容量が不足しています。\n\nシステムデータを作成するには、\n%dＫＢ以上の空き容量が必要です。\n\n削除メニューを起動して\n不要なデータを削除しますか？",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "There is not enough free space on the\nstorage media.\nCreating system data needs at least\n%dKB of free space.\nDo you want to open the delete menu\nand delete unneeded data?"
  },
  {
   "id": "e50035e6e_21d150",
@@ -1965,9 +1965,9 @@
   "box": "elf",
   "speaker": "",
   "jp": "システムデータの作成を終了しますか？",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Do you want to stop creating the\nsystem data?"
  },
  {
   "id": "e50035e6e_21d18c",
@@ -1981,9 +1981,9 @@
   "box": "elf",
   "speaker": "",
   "jp": "記録メディアが見つかりません。\n\nシステムデータを作成するには、\n%dＫＢ以上の空き容量がある\n記録メディアが必要です。\n\nシステムデータの作成を終了しますか？",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "No storage media was found.\nTo create system data, you\nneed storage media with at\nleast %dKB of free space.\nDo you want to stop creating the\nsystem data?"
  },
  {
   "id": "e50035e6e_21d274",
@@ -1997,9 +1997,9 @@
   "box": "elf",
   "speaker": "",
   "jp": "記録メディアがロックされています。\n\nシステムデータを作成するには、\n記録メディアのロックを解除して\n本体に挿入し直してください。\n\nシステムデータの作成を終了しますか？",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The storage media is locked.\nTo create system data, unlock the\nstorage media and insert it again.\nDo you want to stop creating the\nsystem data?"
  },
  {
   "id": "e50035e6e_21d36c",
@@ -2013,9 +2013,9 @@
   "box": "elf",
   "speaker": "",
   "jp": "エラーが発生したため、\nシステムデータの作成に失敗しました。\n\nシステムデータの作成を終了しますか？",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The system data could not be created\nbecause an error occurred.\n\nDo you want to stop creating the\nsystem data?"
  },
  {
   "id": "e50035e6e_21d404",
@@ -2029,9 +2029,9 @@
   "box": "elf",
   "speaker": "",
   "jp": "スリープモードに移行したため、\n記録メディアのチェックが中断されました。\n\n記録メディアのチェックを終了しますか？",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The storage media check was\ninterrupted because the system entered\nSleep Mode.\n\nDo you want to stop checking the\nstorage media?"
  },
  {
   "id": "e50035e6e_21d4b0",
@@ -2045,9 +2045,9 @@
   "box": "elf",
   "speaker": "",
   "jp": "スリープモードに移行したため、\nシステムデータの作成が中断されました。\n\nシステムデータの作成を終了しますか？",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Creating the system data was\ninterrupted because the system entered\nSleep Mode.\n\nDo you want to stop creating the\nsystem data?"
  },
  {
   "id": "e50035e6e_21d554",
@@ -2061,9 +2061,9 @@
   "box": "elf",
   "speaker": "",
   "jp": "記録メディアの容量が不足しています。\n\nシナリオデータをセーブするには、\n%dＫＢ以上の空き容量が必要です。\n\n削除メニューを起動して\n不要なデータを削除しますか？",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "There is not enough free space on the\nstorage media.\nSaving scenario data needs at least\n%dKB of free space.\nDo you want to open the delete menu\nand delete unneeded data?"
  },
  {
   "id": "e50035e6e_21d640",
@@ -2077,9 +2077,9 @@
   "box": "elf",
   "speaker": "",
   "jp": "シナリオデータのセーブを終了しますか？",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Do you want to stop saving the\nscenario data?"
  },
  {
   "id": "e50035e6e_21d680",
@@ -2093,9 +2093,9 @@
   "box": "elf",
   "speaker": "",
   "jp": "スリープモードに移行したため、\nシナリオデータのセーブが中断されました。\n\nシナリオデータのセーブを終了しますか？",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Saving the scenario data was\ninterrupted because the system entered\nSleep Mode.\n\nDo you want to stop saving the\nscenario data?"
  },
  {
   "id": "e50035e6e_21d72c",
@@ -2109,9 +2109,9 @@
   "box": "elf",
   "speaker": "",
   "jp": "スリープモードに移行したため、\nシナリオデータのロードが中断されました。\n\nシナリオデータのロードを終了しますか？",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Loading the scenario data was\ninterrupted because the system entered\nSleep Mode.\n\nDo you want to stop loading the\nscenario data?"
  },
  {
   "id": "e50035e6e_21d7d8",
@@ -2125,9 +2125,9 @@
   "box": "elf",
   "speaker": "",
   "jp": "記録メディアが見つかりません。\n\nシステムデータのチェックを終了しますか？",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "No storage media was found.\n\nDo you want to stop checking the\nsystem data?"
  },
  {
   "id": "e50035e6e_21d850",
@@ -2141,9 +2141,9 @@
   "box": "elf",
   "speaker": "",
   "jp": "システムデータが更新されています。\n\n更新されたシステムデータを保存しますか？",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The system data has been updated.\n\nDo you want to save the updated\nsystem data?"
  },
  {
   "id": "e50035e6e_21d8c8",
@@ -2157,9 +2157,9 @@
   "box": "elf",
   "speaker": "",
   "jp": "システムデータのチェックを終了しますか？",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Do you want to stop checking the\nsystem data?"
  },
  {
   "id": "e50035e6e_21d90c",
@@ -2173,9 +2173,9 @@
   "box": "elf",
   "speaker": "",
   "jp": "システムデータの更新を終了しますか？",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Do you want to stop updating the\nsystem data?"
  },
  {
   "id": "e50035e6e_21d948",
@@ -2189,9 +2189,9 @@
   "box": "elf",
   "speaker": "",
   "jp": "記録メディアの容量が不足しています。\n\nシステムデータを更新するには、\n%dＫＢ以上の空き容量が必要です。\n\n削除メニューを起動して\n不要なデータを削除しますか？",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "There is not enough free space on the\nstorage media.\nUpdating the system data needs at\nleast %dKB of free space.\nDo you want to open the delete menu\nand delete unneeded data?"
  },
  {
   "id": "e50035e6e_21da34",
@@ -2205,9 +2205,9 @@
   "box": "elf",
   "speaker": "",
   "jp": "記録メディアが見つかりません。\n\nシステムデータを更新するには、\n%dＫＢ以上の空き容量がある\n記録メディアが必要です。\n\nシステムデータの更新を終了しますか？",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "No storage media was found.\nTo update the system data,\nyou need storage media with\nat least %dKB of free space.\nDo you want to stop updating the\nsystem data?"
  },
  {
   "id": "e50035e6e_21db1c",
@@ -2221,9 +2221,9 @@
   "box": "elf",
   "speaker": "",
   "jp": "記録メディアがロックされています。\n\nシステムデータを更新するには、\n記録メディアのロックを解除して\n本体に挿入し直してください。\n\nシステムデータの更新を終了しますか？",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The storage media is locked.\nTo update the system data, unlock the\nstorage media and insert it again.\nDo you want to stop updating the\nsystem data?"
  },
  {
   "id": "e50035e6e_21dc14",
@@ -2237,9 +2237,9 @@
   "box": "elf",
   "speaker": "",
   "jp": "エラーが発生したため、\nシステムデータの更新に失敗しました。\n\nシステムデータの更新を終了しますか？",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The system data could not be updated\nbecause an error occurred.\n\nDo you want to stop updating the\nsystem data?"
  },
  {
   "id": "e50035e6e_21dcac",
@@ -2253,9 +2253,9 @@
   "box": "elf",
   "speaker": "",
   "jp": "スリープモードに移行したため、\nシステムデータのチェックが中断されました。\n\nシステムデータのチェックを終了しますか？",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The system data check was\ninterrupted because the\nsystem entered Sleep Mode.\n\nDo you want to stop checking the\nsystem data?"
  },
  {
   "id": "e50035e6e_21dd5c",
@@ -2269,9 +2269,9 @@
   "box": "elf",
   "speaker": "",
   "jp": "スリープモードに移行したため、\nシステムデータの更新が中断されました。\n\nシステムデータの更新を終了しますか？",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Updating the system data was\ninterrupted because the system entered\nSleep Mode.\n\nDo you want to stop updating the\nsystem data?"
  },
  {
   "id": "e50035e6e_21de00",
@@ -2285,9 +2285,9 @@
   "box": "elf",
   "speaker": "",
   "jp": "記録メディアの容量が不足しています。\n\nリプレイデータをセーブするには、\n%dＫＢ以上の空き容量が必要です。\n\n削除メニューを起動して\n不要なデータを削除しますか？",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "There is not enough free space on the\nstorage media.\nSaving replay data needs at least %dKB\nof free space.\nDo you want to open the delete menu\nand delete unneeded data?"
  },
  {
   "id": "e50035e6e_21deec",
@@ -2301,9 +2301,9 @@
   "box": "elf",
   "speaker": "",
   "jp": "リプレイデータのセーブを終了しますか？",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Do you want to stop\nsaving the replay data?"
  },
  {
   "id": "e50035e6e_21df2c",
@@ -2317,9 +2317,9 @@
   "box": "elf",
   "speaker": "",
   "jp": "スリープモードに移行したため、\nリプレイデータのセーブが中断されました。\n\nリプレイデータのセーブを終了しますか？",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Saving the replay data was\ninterrupted because the\nsystem entered Sleep Mode.\n\nDo you want to stop\nsaving the replay data?"
  },
  {
   "id": "e50035e6e_21dfd8",
@@ -2333,9 +2333,9 @@
   "box": "elf",
   "speaker": "",
   "jp": "スリープモードに移行したため、\nリプレイデータのロードが中断されました。\n\nリプレイデータのロードを終了しますか？",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Loading the replay data was\ninterrupted because the\nsystem entered Sleep Mode.\n\nDo you want to stop\nloading the replay data?"
  },
  {
   "id": "e50035e6e_220348",
@@ -2349,9 +2349,9 @@
   "box": "elf",
   "speaker": "",
   "jp": "ダウンロードコンテンツの\n読み込みに失敗しました。\n\nもう一度、読み込み直しますか？",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The downloadable content\ncould not be loaded.\n\nDo you want to try loading it again?"
  },
  {
   "id": "e50035e6e_2203c8",
@@ -2365,9 +2365,9 @@
   "box": "elf",
   "speaker": "",
   "jp": "ダウンロードコンテンツの\n読み込みに失敗しました。\n\n一部の装備品が使用できなくなりました。\n※装備中の一部装備品を解除しました。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The downloadable content\ncould not be loaded.\n\nSome gear can no longer be used.\n* Some gear was automatically\nunequipped."
  },
  {
   "id": "e50035e6e_220488",
@@ -2381,8 +2381,8 @@
   "box": "elf",
   "speaker": "",
   "jp": "ダウンロードコンテンツの\n読み込みに失敗しました。\n\n一部の装備品が装備できなくなりました。\n※装備できない装備品は、初期装備に変更されます。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The downloadable content\ncould not be loaded.\n\nSome gear can no longer be equipped.\n* It will be replaced\nwith the starting gear."
  }
 ]

@@ -21,7 +21,12 @@ quality. Return the report as your final message; the controller saves it.
 - Naturalness: spoken English, no calques.
 
 Settled, not findings: honorifics are kept; stat codes (ATK, DEF ...) beside numbers in menus; "Eraser Stone" for 消しイシ; "Pumpkina",
-"Isekotts", "Barizogarn", "Bysteria", "Kokurei" for the villains; "Millhi" on Millhiore's nameplate.
+"Isekotts", "Barizogarn", "Bysteria", "Kokurei" for the villains; "Millhi" on Millhiore's nameplate; everything
+in the glossary's last section, "Decisions from earlier batches".
+
+Boxes are fixed: gear, item, enemy and skill names sit in one cell of about 20 letters, menu buttons in 8, field labels in 6,
+gear descriptions in 60. A shorter name there is a finding only when it is wrong or misleading, or when you can suggest a
+better one that is no longer than the current line.
 
 ## Report
 ### Issues

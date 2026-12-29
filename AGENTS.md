@@ -6,6 +6,10 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Build:    `python -X utf8 tools/build.py` -> build/nendoroid_generation_en.iso (currently Japanese). `--identity` checks the unmodified rebuild and available DLC. Keep `check_rom.check()` first.
 - Marker:   `python -X utf8 tools/marker.py --check` -> build/marker/marker.iso and work/qa/marker/. Leave Data Install off (NG-1). See docs/re/marker.md.
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
+- Text:     `python -X utf8 tools/batches.py lint | fix FILE [--dry] | fit "text" --id ID` (review fixes are id<TAB>English rows; `tools/compose.py` adds tags, wrap and codes)
+- Graphics: `python -X utf8 tools/gfx.py draw | check` (work/gfx/out/ is redrawn from the disc by `tools/gfx_*.py` and `gfx/`)
+- Reviews:  `python -X utf8 tools/review.py batch bNNN | story NN | open`; `tools/translated.py` is the whole phase 6 check
+- Draft:    `python -X utf8 tools/draft.py` -> build/draft/draft.iso, every English line and graphic so far, for looking at in the emulator
 - Smoke:    `python -X utf8 tools/smoke.py` (built ISO, cold boot to the title menu); `tools/smoke.py rom` does the original
 - Emulator: `python -X utf8 tools/skill.py emu.py IMAGE --out work/qa/NAME --route tools/routes/boot.txt --sheet` (never pipe it: the exit code is the result)
 - Warp:     `python -X utf8 tools/debug/warp.py regen tools/debug/scenes.tsv --rom ISO --out work/states --jobs 4 --sav-cases "work/saves/sav_*" --verify-viewer` (never ask the user to play to a scene; save editor: `tools/debug/save.py`; string viewer: `tools/debug/viewer.py`)

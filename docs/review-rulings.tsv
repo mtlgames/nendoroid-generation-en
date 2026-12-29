@@ -1,0 +1,3 @@
+# Critical and Important review findings answered without a change to the line: id<TAB>why. Read by tools/review.py open.
+mb561e48c_f0	The four names are on separate lines; only the review listing joins them with spaces.
+m92ebbedc_e0	"Effects Volume" is 142 px, the tab holds 131. Settled in glossary.md: Sound Volume, beside Music Volume and Voice Volume.

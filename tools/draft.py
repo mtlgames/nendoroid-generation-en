@@ -5,30 +5,27 @@ are listed. `python -X utf8 tools/draft.py`
 """
 import check_rom
 import compose
+import credits
 import extract
 import font
+import gfx
 import insert
 from paths import ROOT
 
 ISO = ROOT / "build/draft/draft.iso"
 
 
-def extras():
-    """{archive member: bytes} besides text: the font, and redrawn graphics once there are any."""
-    out = {font.LAYOUT: font.tightened()}
-    try:
-        import gfx
-    except ImportError:
-        return out
-    out.update(gfx.replacements())
-    return out
+def extras(rows):
+    """{archive member: bytes} besides text: the font, credit sizes and redrawn graphics."""
+    return {font.LAYOUT: font.tightened(), **credits.files(rows), **gfx.replacements()}
 
 
 def build(output=ISO):
     check_rom.check()
     blocks = extract.collect(extract.originals(), "en")
     extract.scripts(ROOT / "script", blocks, "en", True)
-    english = {r["id"]: r["en"] for _, rows in compose.blocks() for r in rows}
+    script = [r for _, rows in compose.blocks() for r in rows]
+    english = {r["id"]: r["en"] for r in script}
     texts, long = {}, []
     for rows in blocks.values():
         for row in rows:
@@ -37,7 +34,7 @@ def build(output=ISO):
                 long.append(f"{row['id']}: {len(text.encode())} bytes, slot {row['max']}: {text!r}")
                 text = row["jp"]
             texts[row["id"]] = text
-    insert.write(output, blocks, texts, extras())
+    insert.write(output, blocks, texts, extras(script))
     print(f"{output}: {sum(map(bool, english.values()))} of {len(texts)} rows in English")
     print(f"{len(long)} executable strings wait for relocation")
     return long

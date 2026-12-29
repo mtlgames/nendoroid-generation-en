@@ -11,9 +11,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Obtained [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF].\n"
  },
  {
   "id": "l303575a7_1ba2",
@@ -27,9 +27,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Found [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]...\nbut you can't carry any more of this item."
  },
  {
   "id": "l303575a7_1d80",
@@ -43,9 +43,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "マップの外に出ますがよろしいですか？",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You are about to leave the\nmap. Is that all right?"
  },
  {
   "id": "l303575a7_1dd3",
@@ -59,9 +59,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "はい",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "l303575a7_1ddf",
@@ -75,9 +75,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "いいえ",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "l303575a7_4275",
@@ -91,9 +91,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[TALK ]戦闘をやり直します。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK ]Restarting the battle."
  },
  {
   "id": "l303575a7_5edb",
@@ -107,9 +107,9 @@
   "box": "lbn",
   "speaker": "メイド",
   "jp": "[TALK メイド]さて……。\n私は普段、そこの[COL SYS_NAM]カウンター[COL SYS_DEF]におりますので、\n御用の際はいつでもお申しつけ下さい。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Maid]Now then... I can usually be found at the\n[COL SYS_NAM]counter[COL SYS_DEF] over there, so please call on me\nwhenever you need anything."
  },
  {
   "id": "l303575a7_601a",
@@ -123,9 +123,9 @@
   "box": "lbn",
   "speaker": "メイド",
   "jp": "[TALK メイド]炊事洗濯はもちろんのこと、\n皆様の冒険([COL SYS_NAM]ミッション[COL SYS_DEF])のお手伝いも\nさせていただきます。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Maid]Besides cooking and laundry, of course, I\nshall also assist with everyone's\nadventures ([COL SYS_NAM]missions[COL SYS_DEF])."
  },
  {
   "id": "l303575a7_60ef",
@@ -139,9 +139,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM]“ミッション”[COL SYS_DEF]について",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "About [COL SYS_NAM]\"Missions\"[COL SYS_DEF]"
  },
  {
   "id": "l303575a7_613c",
@@ -155,9 +155,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "メイドさんに話しかけることで、\n新たな冒険(ミッション)のプランを\n選択することができます。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Talk to the Maid to choose a plan for a\nnew adventure (mission)."
  },
  {
   "id": "l303575a7_61d0",
@@ -171,9 +171,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "ミッションをクリアしていくことで\n次のストーリーが開放されたり、",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "As you clear missions, the next part of\nthe story may open up..."
  },
  {
   "id": "l303575a7_6240",
@@ -187,9 +187,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "ねんどろいどの[COL SYS_NAM]レベルアップ[COL SYS_DEF]や\nアイテムなどの[COL SYS_NAM]ごほうび[COL SYS_DEF]を\nもらえたりする場合があります。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "...and you may receive [COL SYS_NAM]rewards[COL SYS_DEF] such as\nitems, or your Nendoroids may [COL SYS_NAM]level up[COL SYS_DEF]."
  },
  {
   "id": "l303575a7_6303",
@@ -203,9 +203,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "また、今選択しているミッションを\n途中でやめたい([COL SYS_NAM]リタイア[COL SYS_DEF]したい)場合も、\nメイドさんに話しかけてください。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Also talk to the Maid if you want\nto quit ([COL SYS_NAM]give up[COL SYS_DEF]) the mission you\nhave currently selected."
  },
  {
   "id": "l303575a7_640b",
@@ -219,9 +219,9 @@
   "box": "lbn",
   "speaker": "メイド",
   "jp": "[TALK メイド]そして、あちらの[COL SYS_NAM]本[COL SYS_DEF]に皆様の\n冒険の記録を残す([COL SYS_NAM]セーブ[COL SYS_DEF])ことができます。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Maid]And in the [COL SYS_NAM]book[COL SYS_DEF] over there,\nyou may leave a record of\neveryone's adventures ([COL SYS_NAM]save[COL SYS_DEF])."
  },
  {
   "id": "l303575a7_64c4",
@@ -235,9 +235,9 @@
   "box": "lbn",
   "speaker": "メイド",
   "jp": "[TALK メイド]記録はこまめに残すことを\nオススメいたします。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Maid]I recommend that you record your\nprogress frequently."
  },
  {
   "id": "l303575a7_6532",
@@ -251,9 +251,9 @@
   "box": "lbn",
   "speaker": "メイド",
   "jp": "[TALK メイド]それから、あのお部屋について\nご説明させていただきます。\nこちらへどうぞ。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Maid]Next, allow me to show you what that\nroom is for. This way, please."
  },
  {
   "id": "l303575a7_66d0",
@@ -267,9 +267,9 @@
   "box": "lbn",
   "speaker": "メイド",
   "jp": "[TALK メイド]こちらの[COL SYS_NAM]クローゼット[COL SYS_DEF]を開くことで\n皆様が冒険中に集めた衣装を\n自由に着替えることができます。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Maid]Open this [COL SYS_NAM]closet[COL SYS_DEF], and you may change\ninto any of the outfits you've collected\non your adventures."
  },
  {
   "id": "l303575a7_6792",
@@ -283,9 +283,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM]“装備変更”[COL SYS_DEF]について",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "About [COL SYS_NAM]\"Equipment\"[COL SYS_DEF]"
  },
  {
   "id": "l303575a7_67dc",
@@ -299,9 +299,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM]クローゼット[COL SYS_DEF]を調べることで、\n持っている[COL SYS_NAM]武器[COL SYS_DEF]や[COL SYS_NAM]衣装[COL SYS_DEF]を\n付け替えることができます。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Check the [COL SYS_NAM]closet[COL SYS_DEF] to change the [COL SYS_NAM]weapons[COL SYS_DEF]\nand [COL SYS_NAM]outfits[COL SYS_DEF] you own."
  },
  {
   "id": "l303575a7_68b0",
@@ -315,9 +315,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM]衣装[COL SYS_DEF]によっては特殊なチカラを\n秘めたものがあります。\nいろいろと付け替えてみましょう。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Some [COL SYS_NAM]outfits[COL SYS_DEF] hold special powers. Try on\na few different ones!"
  },
  {
   "id": "l303575a7_69d5",
@@ -331,9 +331,9 @@
   "box": "lbn",
   "speaker": "メイド",
   "jp": "[TALK メイド]最後でございますが、\nあちらをご覧ください。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Maid]Lastly, please look over there."
  },
  {
   "id": "l303575a7_6a77",
@@ -347,9 +347,9 @@
   "box": "lbn",
   "speaker": "メイド",
   "jp": "[TALK メイド]あの[COL SYS_NAM]エレベーター[COL SYS_DEF]は\n現在使用することができません。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Maid]That [COL SYS_NAM]elevator[COL SYS_DEF] is currently out of service."
  },
  {
   "id": "l303575a7_6afc",
@@ -363,9 +363,9 @@
   "box": "lbn",
   "speaker": "メイド",
   "jp": "[TALK メイド]修理の相談は済ませておりますので、\n近いうちに使用できるように\nなるはずでございます。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Maid]Repairs have already been\narranged, so it should be ready\nfor use in the near future."
  },
  {
   "id": "l303575a7_6b9b",
@@ -379,9 +379,9 @@
   "box": "lbn",
   "speaker": "メイド",
   "jp": "[TALK メイド]そうですね…この館を利用される方、\nつまりお仲間の方がある程度\n集まる頃には修理が終わると思われます。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Maid]Let me see... Repairs should be done by\nthe time a fair number of guests, that is,\nyour companions, have gathered."
  },
  {
   "id": "l303575a7_6c52",
@@ -395,9 +395,9 @@
   "box": "lbn",
   "speaker": "メイド",
   "jp": "[TALK メイド]今しばらくお待ちくださいませ。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Maid]Please bear with us a little longer."
  },
  {
   "id": "l303575a7_6caa",
@@ -411,9 +411,9 @@
   "box": "lbn",
   "speaker": "メイド",
   "jp": "[TALK メイド]以上でこの館の簡単な説明を\n終わりとさせていただきます。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Maid]That concludes my brief\nintroduction to the Manor."
  },
  {
   "id": "l303575a7_6d1e",
@@ -427,9 +427,9 @@
   "box": "lbn",
   "speaker": "メイド",
   "jp": "[TALK メイド]これからもこの館より\n皆様のご無事をお祈りしております。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Maid]From here at the Manor, I shall continue\nto pray for everyone's safety."
  },
  {
   "id": "l318b547b_1cbb",
@@ -443,9 +443,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Obtained [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF].\n"
  },
  {
   "id": "l318b547b_1d17",
@@ -459,9 +459,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Found [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]...\nbut you can't carry any more of this item."
  },
  {
   "id": "l318b547b_1ef5",
@@ -475,9 +475,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "マップの外に出ますがよろしいですか？",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You are about to leave the\nmap. Is that all right?"
  },
  {
   "id": "l318b547b_1f48",
@@ -491,9 +491,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "はい",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "l318b547b_1f54",
@@ -507,9 +507,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "いいえ",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "l318b547b_43ea",
@@ -523,9 +523,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[TALK ]戦闘をやり直します。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK ]Restarting the battle."
  },
  {
   "id": "l318b547b_48b5",
@@ -539,9 +539,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "開かない…。\nカギがかかっているみたいだ。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "It won't open...\nIt seems to be locked."
  },
  {
   "id": "l318b547b_4a3e",
@@ -555,9 +555,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "エントランスに戻りますか?",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Return to the entrance?"
  },
  {
   "id": "l318b547b_4aa8",
@@ -571,9 +571,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "はい",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "l318b547b_4ab4",
@@ -587,9 +587,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "いいえ",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "l318b547b_4c7a",
@@ -603,9 +603,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "地下空洞の奥に進みますか?",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Go deeper into the cavern?"
  },
  {
   "id": "l318b547b_4ce4",
@@ -619,9 +619,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "はい",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "l318b547b_4cf0",
@@ -635,9 +635,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "いいえ",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "l318b547b_5a43",
@@ -651,9 +651,9 @@
   "box": "lbn",
   "speaker": "生徒",
   "jp": "[TALK 生徒]こんにちは!\n[COL SYS_NAM]ねんどろ学園[COL SYS_DEF]にようこそ!",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Student]Hello! Welcome to [COL SYS_NAM]Nendoro Academy[COL SYS_DEF]!"
  },
  {
   "id": "l318b547b_5b96",
@@ -667,9 +667,9 @@
   "box": "lbn",
   "speaker": "生徒",
   "jp": "[TALK 生徒]今日はお客さんが多いなぁ",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Student]We sure have a lot of visitors today."
  },
  {
   "id": "l318b547b_5cc0",
@@ -683,9 +683,9 @@
   "box": "lbn",
   "speaker": "生徒",
   "jp": "[TALK 生徒]あなたの衣装、素敵ですね!\nわたしもそんな服きてみたいなー。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Student]Your outfit is lovely! I wish I could wear\nclothes like that."
  },
  {
   "id": "l318b547b_5e1c",
@@ -699,9 +699,9 @@
   "box": "lbn",
   "speaker": "生徒",
   "jp": "[TALK 生徒]今回のテスト…だめだった…。\n自信あったのにー。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Student]I bombed this test... And I\nwas so sure of myself, too."
  },
  {
   "id": "l318b547b_5f68",
@@ -715,9 +715,9 @@
   "box": "lbn",
   "speaker": "生徒",
   "jp": "[TALK 生徒]剣道の先生が、\n「強い攻撃を出すにはとにかく[COL SYS_NAM]力[COL SYS_DEF]が必要だ!!!」\nって言ってたよ。　ほんとかなー?",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Student]Our kendo teacher said, \"To\nstrike hard, what you need is\n[COL SYS_NAM]Strength[COL SYS_DEF]!!!\" I wonder if that's true."
  },
  {
   "id": "l318b547b_7f92",
@@ -731,9 +731,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[TALK]ここは、[COL SYS_NAM]ねんどろわーるど[COL SYS_DEF]\nねんどろいどたちが自由に生きる\n不思議で楽しく可愛い世界",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK]This is [COL SYS_NAM]Nendoro World[COL SYS_DEF], a strange, fun and\ncute world where Nendoroids live free."
  },
  {
   "id": "l318b547b_803c",
@@ -747,9 +747,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[TALK]しかし、その平和な世界に、\n小さな異変が起こっていた……",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK]But in that peaceful world, something was\nstarting to go just a little wrong..."
  },
  {
   "id": "l318b547b_80bc",
@@ -763,9 +763,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[TALK]　　　　　　　[COL SYS_NAM]ねんどろ学園～花壇～[COL SYS_DEF]",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK]     [COL SYS_NAM]Nendoro Academy ~Flower Bed~[COL SYS_DEF]"
  },
  {
   "id": "l318b547b_81ce",
@@ -779,9 +779,9 @@
   "box": "lbn",
   "speaker": "ぐま子",
   "jp": "[TALK ぐま子]ぐ……、ぐ……!",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Gumako]Gu... Gu...!"
  },
  {
   "id": "l318b547b_8257",
@@ -795,9 +795,9 @@
   "box": "lbn",
   "speaker": "ぐま子",
   "jp": "[TALK ぐま子]ぐまーーーーーーーーーーー!!!!!",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Gumako]Gumaaaaaaaaaaaaa!!!!!"
  },
  {
   "id": "l318b547b_83b3",
@@ -811,9 +811,9 @@
   "box": "lbn",
   "speaker": "ブラック★ロックシューター",
   "jp": "[TALK ブラック★ロックシューター]ど、どうしたの!?\n何があったの?",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Black★Rock Shooter]Wh-What's wrong!? Did\nsomething happen?"
  },
  {
   "id": "l318b547b_8437",
@@ -827,9 +827,9 @@
   "box": "lbn",
   "speaker": "ぐま子",
   "jp": "[TALK ぐま子]あ。[COL SYS_CHR]ブラック★ロックシューター[COL SYS_DEF]ちゃん!\n見てぐまよ、このお花。\n可愛いぐま～?",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Gumako]Ah. [COL SYS_CHR]Black★Rock Shooter[COL SYS_DEF]-chan! Look at\nthis flower, guma. Isn't it cute, guma~?"
  },
  {
   "id": "l318b547b_85f2",
@@ -843,9 +843,9 @@
   "box": "lbn",
   "speaker": "ブラック★ロックシューター",
   "jp": "[TALK ブラック★ロックシューター]え、うん。可愛いけど……。\nそれがどうしたの?\nさっきの叫び声と何か関係が?",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Black★Rock Shooter]Huh? Yeah, it's cute... But what\nabout it? Does it have something\nto do with that scream?"
  },
  {
   "id": "l318b547b_869d",
@@ -859,9 +859,9 @@
   "box": "lbn",
   "speaker": "ぐま子",
   "jp": "[TALK ぐま子]この子、[COL SYS_CHR]ぐま子[COL SYS_DEF]が育てたぐまよ。\nあんまり可愛く咲いたから、見てたら嬉しく\nなっちゃって、叫ばずにはいられなかったぐまよ……",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Gumako][COL SYS_CHR]Gumako[COL SYS_DEF] grew this one, guma. It bloomed\nsooo cute! Just looking at it made me so\nhappy I had to scream, guma..."
  },
  {
   "id": "l318b547b_87aa",
@@ -875,9 +875,9 @@
   "box": "lbn",
   "speaker": "ぐま子",
   "jp": "[TALK ぐま子]ああ、可愛い……!\n可愛いぐまーーーーーーーー!!!!!",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Gumako]Ahh, so cute...! It's so cute,\ngumaaaaaaaa!!!!!"
  },
  {
   "id": "l318b547b_8813",
@@ -891,9 +891,9 @@
   "box": "lbn",
   "speaker": "ブラック★ロックシューター",
   "jp": "[TALK ブラック★ロックシューター]そ、そうなんだ。\nなんというか、よかったね。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Black★Rock Shooter]O-Oh, I see. Well... I'm glad you're happy."
  },
  {
   "id": "l318b547b_88ec",
@@ -907,9 +907,9 @@
   "box": "lbn",
   "speaker": "ぐま子",
   "jp": "[TALK ぐま子]だから、神様にも見てもらおうと思って、\nこれから[COL SYS_NAM]神殿[COL SYS_DEF]に行くぐまよ。この花を見れば、\n神様だってきっと笑顔になるはずぐま!",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Gumako]So I'm off to the [COL SYS_NAM]temple[COL SYS_DEF] to show god\ntoo, guma! One look at this flower, and\neven god is sure to smile, guma!"
  },
  {
   "id": "l318b547b_89d7",
@@ -923,9 +923,9 @@
   "box": "lbn",
   "speaker": "ブラック★ロックシューター",
   "jp": "[TALK ブラック★ロックシューター]神様……。そうか……。\n最近、おかしな噂を耳にするのも、笑顔の\nチカラが減っているせいかもしれないからな……。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Black★Rock Shooter]God... I see... Maybe we've been hearing\nstrange rumors lately because the power\nof smiles is fading..."
  },
  {
   "id": "l318b547b_8ab9",
@@ -939,9 +939,9 @@
   "box": "lbn",
   "speaker": "ブラック★ロックシューター",
   "jp": "[TALK ブラック★ロックシューター]神様を笑顔にすることで、\n学園の異変を止められるかもしれない。\nキミはそう思ったんだね。偉いよ。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Black★Rock Shooter]Make god smile, and it might stop the\ntrouble at the academy. That's what you\nthought, right? You're pretty great."
  },
  {
   "id": "l318b547b_8ba3",
@@ -955,9 +955,9 @@
   "box": "lbn",
   "speaker": "ぐま子",
   "jp": "[TALK ぐま子]え?　よくわからないけど、\nぐま子はエライぐま!\n嬉しいぐまー!",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Gumako]Huh? I don't really get it, but Gumako is\ngreat, guma! I'm so happy, gumaaa!"
  },
  {
   "id": "l318b547b_8c25",
@@ -971,9 +971,9 @@
   "box": "lbn",
   "speaker": "ブラック★ロックシューター",
   "jp": "[TALK ブラック★ロックシューター]引き止めて悪かったね。\nその花を、早く[COL SYS_NAM]神殿[COL SYS_DEF]に供えに行くといい。わたしも\nキミを見習って学園のために頑張ることにするよ",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Black★Rock Shooter]Sorry to hold you up. Go on, take that\nflower to the [COL SYS_NAM]temple[COL SYS_DEF]. I'll follow your lead\nand do my best for the academy."
  },
  {
   "id": "l318b547b_8d2a",
@@ -987,9 +987,9 @@
   "box": "lbn",
   "speaker": "ぐま子",
   "jp": "[TALK ぐま子]うん!　よくわからないけど頑張るぐま!\nぐま子も張り切って行ってくるぐまよ!\nじゃあぐまねー!",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Gumako]Okay! I don't really get it, but let's do\nour best, guma! Gumako's all fired up to\ngo too, guma! Bye-bye, gumaaa!"
  },
  {
   "id": "l318b547b_8e36",
@@ -1003,9 +1003,9 @@
   "box": "lbn",
   "speaker": "ブラック★ロックシューター",
   "jp": "[TALK ブラック★ロックシューター]とは言ったものの……。\nこれから何をしよう?",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Black★Rock Shooter]That's what I said, but...\nwhat do I do now?"
  },
  {
   "id": "l318b547b_8eb5",
@@ -1019,9 +1019,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_CHR]ブラック★ロックシューター[COL SYS_DEF]の言う『おかしな噂』とは、\n[COL SYS_NAM]ねんどろ学園[COL SYS_DEF]で怪奇現象が発生しているという噂である",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The 'strange rumors' [COL SYS_CHR]Black★Rock Shooter[COL SYS_DEF]\nmentioned were about strange phenomena\nat [COL SYS_NAM]Nendoro Academy[COL SYS_DEF]."
  },
  {
   "id": "l318b547b_8f96",
@@ -1035,9 +1035,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_CHR]ぐま子[COL SYS_DEF]が[COL SYS_NAM]神殿[COL SYS_DEF]に花を供えようとしているのは\nその怪奇現象をとめるためだと思い込んだ",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Convinced that [COL SYS_CHR]Gumako[COL SYS_DEF] was taking her\nflower to the [COL SYS_NAM]temple[COL SYS_DEF] to stop those\nstrange phenomena..."
  },
  {
   "id": "l318b547b_9056",
@@ -1051,9 +1051,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_CHR]ブラック★ロックシューター[COL SYS_DEF]は、\n自分も学園のために何かをしたくなったのだ",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "...[COL SYS_CHR]Black★Rock Shooter[COL SYS_DEF] wanted to do\nsomething for the academy as well."
  },
  {
   "id": "l318b547b_9101",
@@ -1067,9 +1067,9 @@
   "box": "lbn",
   "speaker": "ブラック★ロックシューター",
   "jp": "[TALK ブラック★ロックシューター]とりあえず、学園に起きている怪奇現象の\n情報を集めることにしよう。\n考えるのは、それからだ。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Black★Rock Shooter]For now, I'll gather information on the\nstrange phenomena at the academy. Then\nI'll figure out what to do."
  },
  {
   "id": "l318b547b_920a",
@@ -1083,9 +1083,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "こうして、ねんどろいど達の冒険が始まる!",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "And so the Nendoroids' adventure begins!"
  },
  {
   "id": "l318b547b_9333",
@@ -1099,9 +1099,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "\n　　　　　　　  [COL SYS_NAM]ねんどろ学園[COL SYS_DEF]",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\n              [COL SYS_NAM]Nendoro Academy[COL SYS_DEF]"
  },
  {
   "id": "l318b547b_95e3",
@@ -1115,9 +1115,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "落書きと怪しい人影。\n[COL SYS_CHR]ブラック★ロックシューター[COL SYS_DEF]は[COL SYS_NAM]ねんどろ学園[COL SYS_DEF]の\n謎を突き止めるために調査を開始したのだった。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Graffiti and a suspicious figure.\n[COL SYS_CHR]Black★Rock Shooter[COL SYS_DEF] began to investigate\nthe mystery of [COL SYS_NAM]Nendoro Academy[COL SYS_DEF]."
  },
  {
   "id": "l318b547b_96f5",
@@ -1131,9 +1131,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "はじめてのミッションを完了しました。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You completed your first mission."
  },
  {
   "id": "l318b547b_983b",
@@ -1147,9 +1147,9 @@
   "box": "lbn",
   "speaker": "生徒",
   "jp": "[TALK 生徒]こんにちは!\n[COL SYS_NAM]ねんどろ学園[COL SYS_DEF]にようこそ!",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Student]Hello! Welcome to [COL SYS_NAM]Nendoro Academy[COL SYS_DEF]!"
  },
  {
   "id": "l318b547b_998b",
@@ -1163,9 +1163,9 @@
   "box": "lbn",
   "speaker": "生徒",
   "jp": "[TALK 生徒]今日はお客さんが多いなぁ",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Student]We sure have a lot of visitors today."
  },
  {
   "id": "l318b547b_9ab2",
@@ -1179,9 +1179,9 @@
   "box": "lbn",
   "speaker": "生徒",
   "jp": "[TALK 生徒]あなたの衣装、素敵ですね!\nわたしもそんな服きてみたいなー。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Student]Your outfit is lovely! I wish I could wear\nclothes like that."
  },
  {
   "id": "l318b547b_9c0b",
@@ -1195,9 +1195,9 @@
   "box": "lbn",
   "speaker": "生徒",
   "jp": "[TALK 生徒]今回のテスト…だめだった…。\n自信あったのにー。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Student]I bombed this test... And I\nwas so sure of myself, too."
  },
  {
   "id": "l318b547b_9d54",
@@ -1211,9 +1211,9 @@
   "box": "lbn",
   "speaker": "生徒",
   "jp": "[TALK 生徒]職員室にだれか入っていったけど…。\n何の用事で入ったんだろ…?",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Student]Someone went into the staff room... I\nwonder what they wanted in there."
  },
  {
   "id": "l67d2934e_1bd2",
@@ -1227,9 +1227,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Obtained [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF].\n"
  },
  {
   "id": "l67d2934e_1c2e",
@@ -1243,9 +1243,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Found [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]...\nbut you can't carry any more of this item."
  },
  {
   "id": "l67d2934e_1e0c",
@@ -1259,9 +1259,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "マップの外に出ますがよろしいですか？",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You are about to leave the\nmap. Is that all right?"
  },
  {
   "id": "l67d2934e_1e5f",
@@ -1275,9 +1275,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "はい",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "l67d2934e_1e6b",
@@ -1291,9 +1291,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "いいえ",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "l67d2934e_4301",
@@ -1307,9 +1307,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[TALK ]戦闘をやり直します。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK ]Restarting the battle."
  },
  {
   "id": "l67d2934e_4e01",
@@ -1323,9 +1323,9 @@
   "box": "lbn",
   "speaker": "生徒",
   "jp": "[TALK 生徒]なにか落書きしよっかなー♪\n何描こうかなー♪",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Student]Maybe I'll scribble something~♪ What\nshould I draw~♪"
  },
  {
   "id": "l67d2934e_4f57",
@@ -1339,9 +1339,9 @@
   "box": "lbn",
   "speaker": "生徒",
   "jp": "[TALK 生徒]せんせーい。\n黒板に落書きしている人がいまーす。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Student]Teacherrr. Somebody's\nscribbling on the blackboard."
  },
  {
   "id": "l67d2934e_4fc0",
@@ -1355,9 +1355,9 @@
   "box": "lbn",
   "speaker": "生徒",
   "jp": "[TALK 生徒]あれ?先生じゃなかった。\nごめんね。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Student]Huh? You're not the teacher. Sorry."
  },
  {
   "id": "l67d2934e_61ac",
@@ -1371,9 +1371,9 @@
   "box": "lbn",
   "speaker": "ブラック★ロックシューター",
   "jp": "[TALK ブラック★ロックシューター]誰!?\n誰かいるの……?",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Black★Rock Shooter]Who's there!? Is somebody there...?"
  },
  {
   "id": "l67d2934e_627e",
@@ -1387,9 +1387,9 @@
   "box": "lbn",
   "speaker": "ブラック★ロックシューター",
   "jp": "[TALK ブラック★ロックシューター]あ!　ちょっと……!",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Black★Rock Shooter]Ah! Hey, wait...!"
  },
  {
   "id": "l67d2934e_62f3",
@@ -1403,9 +1403,9 @@
   "box": "lbn",
   "speaker": "ブラック★ロックシューター",
   "jp": "[TALK ブラック★ロックシューター]なんだか、あからさまに怪しいなぁ。\nこの落書きと関係あるのかもしれない。\n後を追ってみよう。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Black★Rock Shooter]That person sure looks\nsuspicious. Maybe they're behind\nthis graffiti. I'll follow them."
  },
  {
   "id": "l67d2934e_66b4",
@@ -1419,9 +1419,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "謎の落書きだ。\n見てると悲しい気持ちになってくる…。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "It's some mysterious graffiti.\nLooking at it makes you feel sad..."
  },
  {
   "id": "l4b583e3d_1ba0",
@@ -1435,9 +1435,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Obtained [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF].\n"
  },
  {
   "id": "l4b583e3d_1bfc",
@@ -1451,9 +1451,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Found [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]...\nbut you can't carry any more of this item."
  },
  {
   "id": "l4b583e3d_1dda",
@@ -1467,9 +1467,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "マップの外に出ますがよろしいですか？",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You are about to leave the\nmap. Is that all right?"
  },
  {
   "id": "l4b583e3d_1e2d",
@@ -1483,9 +1483,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "はい",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "l4b583e3d_1e39",
@@ -1499,9 +1499,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "いいえ",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "l4b583e3d_42cf",
@@ -1515,9 +1515,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[TALK ]戦闘をやり直します。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK ]Restarting the battle."
  },
  {
   "id": "l4b583e3d_4b4d",
@@ -1531,9 +1531,9 @@
   "box": "lbn",
   "speaker": "生徒",
   "jp": "[TALK 生徒]ふわぁ…。気持ちよく寝てたのに…。\nなんだか騒がしいですね。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Student]Fwaaah... And I was sleeping so well,\ntoo... It's kind of noisy around here."
  },
  {
   "id": "l4b583e3d_4f26",
@@ -1547,9 +1547,9 @@
   "box": "lbn",
   "speaker": "生徒",
   "jp": "[TALK 生徒]ふわぁ…。気持ちよく寝てたのに…。\nなんだか騒がしいですね。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Student]Fwaaah... And I was sleeping so well,\ntoo... It's kind of noisy around here."
  },
  {
   "id": "l580c6f34_1af5",
@@ -1563,9 +1563,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Obtained [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF].\n"
  },
  {
   "id": "l580c6f34_1b51",
@@ -1579,9 +1579,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Found [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]...\nbut you can't carry any more of this item."
  },
  {
   "id": "l580c6f34_1d2f",
@@ -1595,9 +1595,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "マップの外に出ますがよろしいですか？",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You are about to leave the\nmap. Is that all right?"
  },
  {
   "id": "l580c6f34_1d82",
@@ -1611,9 +1611,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "はい",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "l580c6f34_1d8e",
@@ -1627,9 +1627,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "いいえ",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "l580c6f34_4224",
@@ -1643,9 +1643,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[TALK ]戦闘をやり直します。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK ]Restarting the battle."
  },
  {
   "id": "l580c6f34_4c8e",
@@ -1659,9 +1659,9 @@
   "box": "lbn",
   "speaker": "ぐま子",
   "jp": "[TALK_R ぐま子]このゲームはフィクションぐま。\n実在の人物や団体とは関係ないぐま。\n登場キャラも全員ねんどろいどで、\n原作の設定とかとは全く関係ないぐまよ!",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_R Gumako]This game is fiction, guma. No\nrelation to real people or groups,\nguma. We're all Nendoroids, so\nforget our original stories, guma!"
  },
  {
   "id": "l580c6f34_4db2",
@@ -1675,9 +1675,9 @@
   "box": "lbn",
   "speaker": "ぐま子",
   "jp": "[TALK_R ぐま子]そこんとこ、ヨロシクぐま!",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_R Gumako]So keep that in mind, guma!"
  },
  {
   "id": "lccd5f6dd_1af5",
@@ -1691,9 +1691,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Obtained [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF].\n"
  },
  {
   "id": "lccd5f6dd_1b51",
@@ -1707,9 +1707,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Found [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]...\nbut you can't carry any more of this item."
  },
  {
   "id": "lccd5f6dd_1d2f",
@@ -1723,9 +1723,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "マップの外に出ますがよろしいですか？",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You are about to leave the\nmap. Is that all right?"
  },
  {
   "id": "lccd5f6dd_1d82",
@@ -1739,9 +1739,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "はい",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "lccd5f6dd_1d8e",
@@ -1755,9 +1755,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "いいえ",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "lccd5f6dd_4224",
@@ -1771,9 +1771,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[TALK ]戦闘をやり直します。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK ]Restarting the battle."
  },
  {
   "id": "lccd5f6dd_4a68",
@@ -1787,9 +1787,9 @@
   "box": "lbn",
   "speaker": "ブラック★ロックシューター",
   "jp": "[TALK_R ブラック★ロックシューター]なんだろう、この落書き……?\n見てると悲しい気持ちになるけど……。\n誰がこんな落書きを……?",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_R Black★Rock Shooter]What's this graffiti...? Looking at\nit makes me feel sad... Who would\ndraw something like this...?"
  },
  {
   "id": "lccd5f6dd_4c0d",
@@ -1803,9 +1803,9 @@
   "box": "lbn",
   "speaker": "ブラック★ロックシューター",
   "jp": "[TALK_R ブラック★ロックシューター]あれ……?\nこの落書き、消えないぞ……?\n何で描いてあるんだ……?",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_R Black★Rock Shooter]Huh...? This graffiti won't come\noff... What was it drawn with...?"
  },
  {
   "id": "l7b10e235_1af5",
@@ -1819,9 +1819,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Obtained [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF].\n"
  },
  {
   "id": "l7b10e235_1b51",
@@ -1835,9 +1835,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Found [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]...\nbut you can't carry any more of this item."
  },
  {
   "id": "l7b10e235_1d2f",
@@ -1851,9 +1851,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "マップの外に出ますがよろしいですか？",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You are about to leave the\nmap. Is that all right?"
  },
  {
   "id": "l7b10e235_1d82",
@@ -1867,9 +1867,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "はい",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "l7b10e235_1d8e",
@@ -1883,9 +1883,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "いいえ",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "l7b10e235_4224",
@@ -1899,9 +1899,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[TALK ]戦闘をやり直します。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK ]Restarting the battle."
  },
  {
   "id": "l7b10e235_512e",
@@ -1915,9 +1915,9 @@
   "box": "lbn",
   "speaker": "ブラック★ロックシューター",
   "jp": "[TALK_R ブラック★ロックシューター]えっと……、邪魔だった……?\n怪しい人を探してるんだけど、\n見なかったかな……?",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_R Black★Rock Shooter]Um... Am I in your way...? I'm\nlooking for a suspicious person.\nHave you seen anyone like that...?"
  },
  {
   "id": "l7b10e235_524b",
@@ -1931,9 +1931,9 @@
   "box": "lbn",
   "speaker": "生徒",
   "jp": "[TALK_L 生徒]怪しい人?　何それ?\nわたしたちのことを言ってるの?",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_L Student]A suspicious person? What's that\nsupposed to mean? Are you\ntalking about us?"
  },
  {
   "id": "l7b10e235_52e8",
@@ -1947,9 +1947,9 @@
   "box": "lbn",
   "speaker": "ブラック★ロックシューター",
   "jp": "[TALK_R ブラック★ロックシューター]え?　いや……。\n全然そんなつもりはないんだけど……",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_R Black★Rock Shooter]Huh? No... I didn't mean it like\nthat at all..."
  },
  {
   "id": "l7b10e235_53a1",
@@ -1963,9 +1963,9 @@
   "box": "lbn",
   "speaker": "生徒",
   "jp": "[TALK_L 生徒]ウソ!　誤魔化す気!?\nムカつくー!\n許せないんですけどー!",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_L Student]Liar! Trying to dodge the\nquestion!? You make me so mad!\nThat is, like, unforgivable!"
  },
  {
   "id": "l7b10e235_542a",
@@ -1979,9 +1979,9 @@
   "box": "lbn",
   "speaker": "ブラック★ロックシューター",
   "jp": "[TALK_R ブラック★ロックシューター]お、落ち着いて!　誤解だから!\nわたしが探しているのは、\nあなたたちじゃなくて……!",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_R Black★Rock Shooter]C-Calm down! You've\ngot it wrong! It's not\nyou I'm looking for...!"
  },
  {
   "id": "l7b10e235_54f3",
@@ -1995,9 +1995,9 @@
   "box": "lbn",
   "speaker": "生徒",
   "jp": "[TALK_L 生徒]うるさいなー!\nやっつけちゃうんだから!",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_L Student]Oh, shut up! We're\ngonna beat you up!"
  },
  {
   "id": "l7b10e235_55aa",
@@ -2011,9 +2011,9 @@
   "box": "lbn",
   "speaker": "ブラック★ロックシューター",
   "jp": "[TALK_R ブラック★ロックシューター]ちょ、ちょっとー!!!?",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_R Black★Rock Shooter]H-Hey, wait!!!?"
  },
  {
   "id": "l7b10e235_56af",
@@ -2027,9 +2027,9 @@
   "box": "lbn",
   "speaker": "ブラック★ロックシューター",
   "jp": "[TALK_R ブラック★ロックシューター]やった!　勝った!\n…って、しまった!!!\nついやり返しちゃった!\nゴメン、大丈夫?",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_R Black★Rock Shooter]Yes! I won! ...Wait, oh no!!! I\nfought back without thinking!\nSorry, are you okay?"
  },
  {
   "id": "l7b10e235_5775",
@@ -2043,9 +2043,9 @@
   "box": "lbn",
   "speaker": "生徒",
   "jp": "[TALK_L 生徒]うぅ……、あいたた……。\nあれ?　わたし、何をしていたんだろう?",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_L Student]Ugh... Owww... Huh?\nWhat was I doing?"
  },
  {
   "id": "l7b10e235_57f1",
@@ -2059,9 +2059,9 @@
   "box": "lbn",
   "speaker": "ブラック★ロックシューター",
   "jp": "[TALK_R ブラック★ロックシューター]何って……?\n突然私に襲いかかってきたんだ。\n覚えてないの?",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_R Black★Rock Shooter]What do you mean...? You\nattacked me out of nowhere.\nDon't you remember?"
  },
  {
   "id": "l7b10e235_588f",
@@ -2075,9 +2075,9 @@
   "box": "lbn",
   "speaker": "生徒",
   "jp": "[TALK_L 生徒]わたしが……?\nそういわれると、ついさっきまで\nすごくムシャクシャしてた気が……。\nどうしてだろう?",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_L Student]I did...? Now that you mention it, I\nthink I was really irritated until\njust now... I wonder why."
  },
  {
   "id": "l7b10e235_593d",
@@ -2091,9 +2091,9 @@
   "box": "lbn",
   "speaker": "ブラック★ロックシューター",
   "jp": "[TALK_R ブラック★ロックシューター]それは……。\nわたしにはわからないけど。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_R Black★Rock Shooter]Well... I wouldn't know, either."
  },
  {
   "id": "l7b10e235_59c3",
@@ -2107,9 +2107,9 @@
   "box": "lbn",
   "speaker": "生徒",
   "jp": "[TALK_L 生徒]そ、そうよね……。ごめんなさい……。\n少し気分が悪いから、わたしはこれで……。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_L Student]N-No, of course not... I'm\nsorry... I feel a little sick,\nso I'll be going now..."
  },
  {
   "id": "l7b10e235_5a79",
@@ -2123,9 +2123,9 @@
   "box": "lbn",
   "speaker": "ブラック★ロックシューター",
   "jp": "[TALK_R ブラック★ロックシューター]一体なんだったんだろう?\nさっぱりわからない……。\n今日のところは、わたしも帰ろうかな……",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_R Black★Rock Shooter]What was that all about? I don't\nget it at all... Maybe I should\nhead home for today, too..."
  },
  {
   "id": "l7b10e235_5b46",
@@ -2139,9 +2139,9 @@
   "box": "lbn",
   "speaker": "ブラック★ロックシューター",
   "jp": "[TALK_R ブラック★ロックシューター]…じゃなかった!\n怪しい人影を追っていたんだ!\n危うく忘れちゃうところだった……。\nもう少し調べてみよう。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_R Black★Rock Shooter]...No, wait! I was chasing that\nsuspicious figure! I almost forgot\nall about it... I'll look around a\nlittle more."
  },
  {
   "id": "lf7f94762_1af5",
@@ -2155,9 +2155,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Obtained [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF].\n"
  },
  {
   "id": "lf7f94762_1b51",
@@ -2171,9 +2171,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Found [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]...\nbut you can't carry any more of this item."
  },
  {
   "id": "lf7f94762_1d2f",
@@ -2187,9 +2187,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "マップの外に出ますがよろしいですか？",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You are about to leave the\nmap. Is that all right?"
  },
  {
   "id": "lf7f94762_1d82",
@@ -2203,9 +2203,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "はい",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "lf7f94762_1d8e",
@@ -2219,9 +2219,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "いいえ",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "lf7f94762_4224",
@@ -2235,9 +2235,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[TALK ]戦闘をやり直します。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK ]Restarting the battle."
  },
  {
   "id": "lf7f94762_4e29",
@@ -2251,9 +2251,9 @@
   "box": "lbn",
   "speaker": "メイド",
   "jp": "[TALK_L メイド]おかえりなさいませ、\n[COL SYS_CHR]ブラック★ロックシューター[COL SYS_DEF]様。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_L Maid]Welcome back, [COL SYS_CHR]Black★Rock\nShooter[COL SYS_DEF]-sama."
  },
  {
   "id": "lf7f94762_4eee",
@@ -2267,9 +2267,9 @@
   "box": "lbn",
   "speaker": "メイド",
   "jp": "[TALK_L メイド]?",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_L Maid]?"
  },
  {
   "id": "lf7f94762_4f53",
@@ -2283,9 +2283,9 @@
   "box": "lbn",
   "speaker": "メイド",
   "jp": "[TALK_L メイド]どうか…、なさいましたか?",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_L Maid]Is something... the matter?"
  },
  {
   "id": "lf7f94762_4fe8",
@@ -2299,9 +2299,9 @@
   "box": "lbn",
   "speaker": "メイド",
   "jp": "[TALK_L メイド]えっ?　ここがどこかおわかりにならない…",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_L Maid]Pardon? You don't know where\nyou are...?"
  },
  {
   "id": "lf7f94762_5074",
@@ -2315,9 +2315,9 @@
   "box": "lbn",
   "speaker": "メイド",
   "jp": "[TALK_L メイド]ご冗談はおやめになってください。\n先ほどもここからお出かけに…",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_L Maid]Please, you mustn't joke.\nYou set out from here\nonly a short while ago..."
  },
  {
   "id": "lf7f94762_5139",
@@ -2331,9 +2331,9 @@
   "box": "lbn",
   "speaker": "メイド",
   "jp": "[TALK_L メイド]……。\nそうですか…。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_L Maid]...... I see..."
  },
  {
   "id": "lf7f94762_518e",
@@ -2347,9 +2347,9 @@
   "box": "lbn",
   "speaker": "メイド",
   "jp": "[TALK_L メイド]…わかりました。\nすぐに思い出されるとは思いますが\n改めてご説明させていただきます。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_L Maid]...Very well. I'm sure it will come\nback to you soon, but allow me\nto explain once more."
  },
  {
   "id": "lf7f94762_522c",
@@ -2363,9 +2363,9 @@
   "box": "lbn",
   "speaker": "メイド",
   "jp": "[TALK_L メイド]ここはねんどろいどの笑顔が集う館\n[COL SYS_NAM]『ねんどろの館』[COL SYS_DEF]でございます。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_L Maid]This is [COL SYS_NAM]'Nendoro Manor'[COL SYS_DEF],\nwhere the smiles of the\nNendoroids gather."
  },
  {
   "id": "lf7f94762_52d1",
@@ -2379,9 +2379,9 @@
   "box": "lbn",
   "speaker": "メイド",
   "jp": "[TALK_L メイド]私は、この館にて“皆様”の身の回りの\nお世話をさせていただく、\nメイドでございます。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_L Maid]I am the Maid, and it is my duty\nto look after \"everyone\" here at\nthe Manor."
  },
  {
   "id": "lf7f94762_536f",
@@ -2395,9 +2395,9 @@
   "box": "lbn",
   "speaker": "メイド",
   "jp": "[TALK_L メイド]……?\n“皆様”とは誰か、でございますか?",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_L Maid]...? Who is \"everyone\", you ask?"
  },
  {
   "id": "lf7f94762_53d5",
@@ -2411,9 +2411,9 @@
   "box": "lbn",
   "speaker": "メイド",
   "jp": "[TALK_L メイド]それはこの館に呼ばれ、共に行動する\n心優しいすべての方々でございます。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_L Maid]That would be all the\nkind-hearted people who are\ncalled to the Manor and join\nforces with you."
  },
  {
   "id": "lf7f94762_5460",
@@ -2427,8 +2427,8 @@
   "box": "lbn",
   "speaker": "メイド",
   "jp": "[TALK_L メイド]いずれ時が来れば他の方々も\nこの館にいらっしゃると思います。\nここは、そういう場所でございますから…。\n",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_L Maid]When the time comes, I\nbelieve the others will arrive\nat the Manor as well. It is\nthat kind of place, you see...\n"
  }
 ]

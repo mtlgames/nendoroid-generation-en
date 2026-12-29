@@ -17,3 +17,16 @@ D1-D9 are the owner's standing answers, given with the unattended run on 2026-12
 | D7 | 2026-12-30 | Existing saves | user supplies, none | None provided; build the debug tool as usual. |
 | D8 | 2026-12-30 | Review agent | claude, codex, opencode, antigravity | codex, for every independent review. |
 | D9 | 2026-12-30 | Publishing | - | Commit and push to main. Never `gh release create`, never change the repo's visibility; the run ends at a built and verified release zip. |
+
+Made by the agent during phase 6 under D6 (pre-approved, sensible defaults). The owner can overrule any of them.
+
+| # | Date | Question | Options | Decision and reason |
+|---|---|---|---|---|
+| A1 | 2026-12-30 | Text wider than its box | shorten, narrower letter spacing, smaller size | The game's font keeps its shapes but gets tighter advances (`tools/font.py`). Staff-roll lines that are still too wide use the roll's own smaller sizes (`tools/credits.py`), so no credit is shortened. |
+| A2 | 2026-12-30 | Stat names on narrow panels | full words, codes | Codes only on the cramped stat panels beside a number (ATK, DEF and the others in the glossary's "Stats" table), full words in every sentence. D4 asks for full terms, so this is listed under "Waiting on the user". |
+| A3 | 2026-12-30 | Gear effect grades (S, M, L) | letters, words, signs | Plus and minus signs: "Accuracy ++", "Slash Resist -". Words don't fit the cell. |
+| A4 | 2026-12-30 | Song titles in the song list and save details | drop part, abbreviate | "Generation Edit." is dropped there; the credits keep it. Phase 7 puts it back if the list gets more room. |
+| A5 | 2026-12-30 | Repeated source strings | translate each copy, share | Equal strings in the same kind of window share one translation (6,768 units). |
+| A6 | 2026-12-30 | Help texts of two lines | two lines, one | Written as one row of at most 592 px, because the menu bar draws the lines end to end. |
+| A7 | 2026-12-30 | Title logo (g0426) and Nendoroid brand logo (g0004) | redraw, keep | Kept. D5 covers the title logo; the other is the official mark and already reads NENDOROID. |
+| A8 | 2026-12-30 | リタイア, 装備 | retire / give up; equipment / gear | "Give up" and "Gear". |

@@ -92,6 +92,10 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 聖樹の広場 | Holy Tree Plaza | | | |
 | 聖樹 | Holy Tree | | | Sacred Tree |
 | 花壇 | flower bed / flower beds / Flower Bed | | | |
+| 保健室 | infirmary / Infirmary | |  |  |
+| ゲストルーム | Guest Room | |  |  |
+| エレベーター | elevator | |  |  |
+| 伝説の巨大迷宮 | legendary giant labyrinth | | the Negakurai Labyrinth, before it is named |  |
 
 ## Story terms
 | JP | EN | max | notes | Avoid |
@@ -123,6 +127,22 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | ネガクラインジャー | Negakuranger | | sentai parody | |
 | 地獄の門番 | Hell's Gatekeeper | | | |
 | 全てはネガクライ様の笑顔のために | All for Negakurai-sama's smile | | the army's oath | |
+| 本体かもしれない | original body | | the possessed girl's own body |  |
+| 承諾 | consent | | Negakurai's demand; every refusal repeats the word | accept |
+| 原住民 | native / natives | | the villains' word for Nendoroids |  |
+| 試練 | trial / trials | |  |  |
+| ネガクライ軍団四天王 | Four Heavenly Kings | | the army's four officers | Elite Four |
+| 四天王戦隊 | Heavenly King Squadron | | sentai joke |  |
+| 偽フェイト | Fake Fate | |  |  |
+| 精神攻撃 | mental attack / mental attacks | | works on crystals; "physical" is its opposite |  |
+| 虚無 | the Void | | Louise's magic |  |
+| 秘伝書 | secret scroll / secret scrolls / scrolls | | the shrine's Pine, Bamboo and Plum Scrolls |  |
+| くのいち | kunoichi / Kunoichi | | capital only in a name |  |
+| 番長 | gang boss | | バンカラ is Bankara, a clothing style, not a gang boss | bancho |
+| 中華の伝道師 | Evangelist of Chinese Cuisine | | Blazing Cooking Coliseum |  |
+| ドルチェの魔術師 | Dessert Wizard | | Blazing Cooking Coliseum |  |
+| コロシアム | Coliseum | |  | Colosseum |
+| 中佐 | Lieutenant Colonel | |  |  |
 
 ## System
 | JP | EN | max | notes | Avoid |
@@ -136,7 +156,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | さぶめんばー | Sub Member | | | |
 | パーティー / パーティ / ぱーてぃー | party / Party / members | | | team |
 | クリスタル | crystal / crystals / Crystals / Crystal | | a character's mental gauge, drawn as crystals | |
-| テンション | Tension | | gauge for Union Skills | |
+| テンション | Tension / hyper / mood / spirits | | "Tension" for the gauge for Union Skills; plain English when a character talks about how they feel | |
 | テンションゲージ | Tension Gauge | | | |
 | ゴキゲン度 | Mood | | how happy a character is | |
 | フルパワー | Full Power | | state at full crystals | |
@@ -162,7 +182,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | ヤル気 / やる気 | Motivated / motivation / motivated / feel like / mood / bother | | the buff is "Motivated"; in talk, plain English | |
 | 戦闘不能 | KO / KO'd | | | |
 | 状態異常 | ailments / ailment | | | status effects |
-| 衣装 | outfit / outfits / Outfits / Outfit / clothes / costume / costumes | | "outfit" by default; DLC packs say costume | |
+| 衣装 | outfit / outfits / Outfits / Outfit / clothes / costume / costumes / uniform / dress | | "outfit" by default, the garment's own name where the text gives it; DLC packs say costume | |
 | 装備変更 | Equipment | | menu | |
 | 装備品 | gear / Gear / equipment | | | |
 | アクセサリ / アクセサリー | accessory / accessories / Accessory / Accessories | | | |
@@ -182,6 +202,12 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | はたあげ | Flag Game | | minigame | |
 | 表情当てゲーム | Face Quiz | | minigame | |
 | ハイスコア | High Score / Best | | | Hi-Score |
+| 仲間になった | joined the party | | narration |  |
+| 習得した | learned | |  |  |
+| 全体コマンド | Team Commands | | graphics |  |
+| ためる | Charge | | command; restores crystals |  |
+| にげる | Run | | command |  |
+| ダンスモード | Dance Mode | |  |  |
 
 ## Stats
 Beside a number (menus): LV, HP, ATK (攻撃力), CHM (魅力), DEF (防御力), STR (力), CUTE (可愛さ), VIT (頑丈さ), AGI (素早さ), MIND (心), LUCK (運). Everywhere else in full, as below.
@@ -199,6 +225,11 @@ Beside a number (menus): LV, HP, ATK (攻撃力), CHM (魅力), DEF (防御力),
 | 命中率 | Accuracy / accuracy | | | |
 | 回避率 | Evasion / evasion | | | |
 | クリティカル率 | Critical Rate / critical rate | | | |
+| アップ・小 / アップ・中 / アップ・大 | + / ++ / +++ | | gear effects: "Accuracy ++" |  |
+| ダウン・小 / ダウン・中 / ダウン・大 | - / -- / --- | | gear effects: "Evasion -" |  |
+| 被ダメージ減【斬・小】 | Slash Resist + | | also Shot, Strike, Pierce, Mental |  |
+| 被ダメージ増【斬・小】 | Slash Resist - | | takes more damage |  |
+| 金運アップ | Fortune Up | | more money after battle |  |
 
 ## Episode titles (missions and save files; one wording in both)
 | JP | EN | max | notes | Avoid |
@@ -298,6 +329,26 @@ A spell card may drop its sign prefix (霊符, 恋符, 神槍) when the full nam
 | サイクロプス | Cyclops / Cyclopes | | enemy | |
 | ホワイトオーガ | White Ogre / White Ogres | | enemy | |
 | スケルトン | Skeleton / Skeletons | | enemy | |
+| 学生証 | Student ID / Student IDs | |  |  |
+| ペンダント | Pendant / Pendants | |  |  |
+| イニシエの土器 | Ancient Pottery | | uncountable: a piece of Ancient Pottery | Ancient Pot |
+| カードキー | Key Card / Key Cards / key card | |  |  |
+| パワーストーン | Power Stone / Power Stones | |  |  |
+| せんべい | senbei / Senbei | |  |  |
+| 巫女鈴 | Miko Bells | | the NPC and the job are "shrine maiden", clothes and gear say Miko | Shrine Bells |
+| バンカラ学ラン | Bankara Coat | |  | Bancho Coat |
+| 学生帽 | School Cap | |  |  |
+| 世紀末戦士 | Road Warrior | |  |  |
+| 青竜刀 | Dragon Sword | | Sky and Heaven versions: "Dragon Sword: Sky" |  |
 
 ## Decisions from earlier batches
 - Speaker nameplates live in `tbl/speakers.tsv`; the tool writes the [TALK ..] tag, translators never do.
+- Gear effects show their size as plus and minus signs ("Accuracy ++", "Slash Resist -"): the full words don't fit the cell.
+- Gear names may drop the garment word when the cell is full; the picture beside it shows the garment (Road Warrior, Blue
+  Stewardess, Small-Wing Lolita Devil).
+- Menu labels in cells too narrow for the usual word: Prize (報酬), Terms (条件), Switch (キャラ選択, キャラ変更), Members
+  (メンバー変更), Details (スキル説明), Own (所持), Full Outfit (上下セット), Use X (X必須), Sound Volume (SE音量, beside
+  Music Volume and Voice Volume), Bikini Pants (ビキニ・下).
+- Song titles in the song list and the save details drop "Generation Edit."; the credits keep it.
+- Settled short forms: Fire Flamberge, Flame Prometheus, Shrine Shakedown, Rock Shooter Face, Gold Saw Face.
+- 経験値 is "experience" in text and "EXP" only on the drawn labels of the battle result.

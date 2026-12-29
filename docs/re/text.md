@@ -76,6 +76,20 @@ The extra scan for kana runs in other archive members found developer comments i
   - **Pointer and padding check** — all 148 Japanese strings and the ASCII track title at `0x21cb00` have direct `R_MIPS_32` references. Two messages have two pointers each. The checker rejects interior direct pointers and compares an independent UTF-8 byte scan of the full ranges with the extracted spans. The only unmatched runs are 12 unreferenced suffixes and two binary sequences that resemble `濂` (see `RESIDUE` in `tools/text_sources.py`).
   - **printf format specifiers:** Preserve `%d`, `%s`, etc. in exact count and order.
 
+- **Pool space (phase 6, `tools/insert.py`):** 13 English strings are longer than their slot and stay Japanese in the draft
+  until phase 7 relocates them. The rows in `compose.PINNED` have addresses built in code, so they can't move and their
+  English must fit in the original bytes.
+
+## 4b. How the windows draw text (phase 6, seen in the draft build)
+- **verified** (the shop's buy list froze, and stopped freezing after the change): a message whose Japanese has text
+  besides its variable must not become only a variable. `[STR ITEM_NUM]コ` translated as `[STR ITEM_NUM]` hangs the
+  game. A trailing space is enough; `compose.build` adds it (`compose.bare`).
+- **verified** (screenshots): the menus' bottom help bar draws the lines of a help text end to end on one row, with no
+  scrolling, so the lines need a space at each join and the whole text has to fit 592 px. Battle windows show the same
+  message on separate lines. `compose.in_help_bar` and `batches.py` handle both.
+- **verified** (screenshots): `staffroll/bin/staffroll_00.bin` holds the staff roll, one record per line; layout and
+  sizes are in `tools/credits.py`. A line break inside a credit works and the roll spaces the next line correctly.
+
 ## 5. Control Codes & Markup Tags
 - **verified** (exhaustive scan of every `.mwm` and `.lbn` string across disc + all 11 DLCs, plus MIPS disassembly of the tag parser at `0xd2468..0xd2584`):
   - The engine compares UTF-16LE code units directly against hardcoded ASCII immediates (`0x5b` `'['`, `0x5d` `']'`, `P A G E`, `C O L`, etc.).

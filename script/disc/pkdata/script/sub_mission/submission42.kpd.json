@@ -11,9 +11,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Obtained [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF].\n"
  },
  {
   "id": "ld46d21d4_1c21",
@@ -27,9 +27,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Found [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]...\nbut you can't carry any more of this item."
  },
  {
   "id": "ld46d21d4_1dff",
@@ -43,9 +43,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "マップの外に出ますがよろしいですか？",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You are about to leave the\nmap. Is that all right?"
  },
  {
   "id": "ld46d21d4_1e52",
@@ -59,9 +59,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "はい",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "ld46d21d4_1e5e",
@@ -75,9 +75,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "いいえ",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "ld46d21d4_42f4",
@@ -91,9 +91,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[TALK ]戦闘をやり直します。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK ]Restarting the battle."
  },
  {
   "id": "ld46d21d4_4b48",
@@ -107,9 +107,9 @@
   "box": "lbn",
   "speaker": "シスター",
   "jp": "[TALK シスター]ここは[COL SYS_NAM]神殿[COL SYS_DEF]です。\nあなたもお祈りに来たのですか?",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Sister]This is the [COL SYS_NAM]temple[COL SYS_DEF]. Have you come to\npray as well?"
  },
  {
   "id": "ld46d21d4_54c7",
@@ -123,9 +123,9 @@
   "box": "lbn",
   "speaker": "シスター",
   "jp": "[TALK シスター]依頼を受けてくださり、ありがとうございます。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Sister]Thank you for accepting my request."
  },
  {
   "id": "ld46d21d4_554b",
@@ -139,9 +139,9 @@
   "box": "lbn",
   "speaker": "シスター",
   "jp": "[TALK シスター]実は、古代人が作ったと思われる\n古の装置が何かのひょうしに作動してしまい、",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Sister]The truth is, an old device, thought to\nhave been made by the ancients, was\nsomehow set in motion,"
  },
  {
   "id": "ld46d21d4_55de",
@@ -155,9 +155,9 @@
   "box": "lbn",
   "speaker": "シスター",
   "jp": "[TALK シスター][COL SYS_NAM]「無限回廊」[COL SYS_DEF]という\n時空のねじれが発生したんです。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Sister]and a warp in space and time called the\n[COL SYS_NAM]\"Endless Corridor\"[COL SYS_DEF] has formed."
  },
  {
   "id": "ld46d21d4_5687",
@@ -171,9 +171,9 @@
   "box": "lbn",
   "speaker": "シスター",
   "jp": "[TALK シスター][COL SYS_NAM]「無限回廊」[COL SYS_DEF]のせいで\n入口と出口がぐちゃぐちゃになってしまって…",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Sister]Because of the [COL SYS_NAM]\"Endless\nCorridor\"[COL SYS_DEF], the entrances and\nexits are in a dreadful jumble..."
  },
  {
   "id": "ld46d21d4_572e",
@@ -187,9 +187,9 @@
   "box": "lbn",
   "speaker": "シスター",
   "jp": "[TALK シスター]古代人の残した伝承では、\n各エリアの出入口に立っているモンスターと戦った際、",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Sister]The lore left by the ancients says that\nwhen you fight the monsters at each\narea's entrances and exits,"
  },
  {
   "id": "ld46d21d4_57c4",
@@ -203,9 +203,9 @@
   "box": "lbn",
   "speaker": "シスター",
   "jp": "[TALK シスター]他のモンスターとは違う敵が出てきたら\nそこが正しいルートだと記されています。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Sister]if an enemy appears that\ndiffers from the other monsters,\nthen that is the correct route."
  },
  {
   "id": "ld46d21d4_585a",
@@ -219,9 +219,9 @@
   "box": "lbn",
   "speaker": "シスター",
   "jp": "[TALK シスター]そして、そのルートをたどった先にいる\n敵を倒せば、わざわいは断たれる…と。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Sister]And if you follow that route and defeat\nthe enemy awaiting you there, the\ncalamity shall cease..."
  },
  {
   "id": "ld46d21d4_58ed",
@@ -235,9 +235,9 @@
   "box": "lbn",
   "speaker": "シスター",
   "jp": "[TALK シスター]おねがいします。\n[COL SYS_NAM]「無限回廊」[COL SYS_DEF]発生の原因を断ち、\n[COL SYS_NAM]神殿[COL SYS_DEF]を元に戻してください!",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Sister]Please, eliminate the source\nof the [COL SYS_NAM]\"Endless Corridor\"[COL SYS_DEF] and\nrestore the [COL SYS_NAM]temple[COL SYS_DEF] to normal!"
  },
  {
   "id": "ld46d21d4_5b80",
@@ -251,9 +251,9 @@
   "box": "lbn",
   "speaker": "シスター",
   "jp": "[TALK シスター]わざわいの元となっている敵の元へ\nたどり着くには、敵と戦闘を行い、\n特殊な敵がいるルートを進むしかないようです。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Sister]To reach the enemy behind the calamity,\nit seems you must fight, and take the\nroutes where a special enemy waits."
  },
  {
   "id": "ld46d21d4_5c4d",
@@ -267,9 +267,9 @@
   "box": "lbn",
   "speaker": "シスター",
   "jp": "[TALK シスター]よろしくお願いいたします。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Sister]I humbly ask for your help."
  },
  {
   "id": "l3421aef0_1bf5",
@@ -283,9 +283,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Obtained [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF].\n"
  },
  {
   "id": "l3421aef0_1c51",
@@ -299,9 +299,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Found [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]...\nbut you can't carry any more of this item."
  },
  {
   "id": "l3421aef0_1e2f",
@@ -315,9 +315,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "マップの外に出ますがよろしいですか？",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You are about to leave the\nmap. Is that all right?"
  },
  {
   "id": "l3421aef0_1e82",
@@ -331,9 +331,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "はい",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "l3421aef0_1e8e",
@@ -347,9 +347,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "いいえ",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "l3421aef0_4324",
@@ -363,9 +363,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[TALK ]戦闘をやり直します。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK ]Restarting the battle."
  },
  {
   "id": "l91008f7c_1bd4",
@@ -379,9 +379,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Obtained [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF].\n"
  },
  {
   "id": "l91008f7c_1c30",
@@ -395,9 +395,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Found [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]...\nbut you can't carry any more of this item."
  },
  {
   "id": "l91008f7c_1e0e",
@@ -411,9 +411,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "マップの外に出ますがよろしいですか？",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You are about to leave the\nmap. Is that all right?"
  },
  {
   "id": "l91008f7c_1e61",
@@ -427,9 +427,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "はい",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "l91008f7c_1e6d",
@@ -443,9 +443,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "いいえ",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "l91008f7c_4303",
@@ -459,9 +459,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[TALK ]戦闘をやり直します。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK ]Restarting the battle."
  },
  {
   "id": "ladde479a_1b98",
@@ -475,9 +475,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Obtained [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF].\n"
  },
  {
   "id": "ladde479a_1bf4",
@@ -491,9 +491,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Found [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]...\nbut you can't carry any more of this item."
  },
  {
   "id": "ladde479a_1dd2",
@@ -507,9 +507,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "マップの外に出ますがよろしいですか？",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You are about to leave the\nmap. Is that all right?"
  },
  {
   "id": "ladde479a_1e25",
@@ -523,9 +523,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "はい",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "ladde479a_1e31",
@@ -539,9 +539,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "いいえ",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "ladde479a_42c7",
@@ -555,9 +555,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[TALK ]戦闘をやり直します。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK ]Restarting the battle."
  },
  {
   "id": "ladde479a_4f86",
@@ -571,9 +571,9 @@
   "box": "lbn",
   "speaker": "シスター",
   "jp": "[TALK シスター]許さない……!\nこの[COL SYS_NAM]神殿[COL SYS_DEF]は私のもの!!\n勝手に入ってこないで……!!",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Sister]Unforgivable...! This [COL SYS_NAM]temple[COL SYS_DEF] is mine!! Don't\nyou come in here as you please...!!"
  },
  {
   "id": "ladde479a_518c",
@@ -587,9 +587,9 @@
   "box": "lbn",
   "speaker": "シスター",
   "jp": "[TALK シスター]先ほどの方は……。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Sister]The one we just saw..."
  },
  {
   "id": "ladde479a_5201",
@@ -603,9 +603,9 @@
   "box": "lbn",
   "speaker": "シスター",
   "jp": "[TALK シスター]どうやら、はるか昔に\nこの[COL SYS_NAM]神殿[COL SYS_DEF]を守っていたシスターのようですね。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Sister]It would seem she was a sister who\nprotected this [COL SYS_NAM]temple[COL SYS_DEF] long, long ago."
  },
  {
   "id": "ladde479a_529f",
@@ -619,9 +619,9 @@
   "box": "lbn",
   "speaker": "シスター",
   "jp": "[TALK シスター]時空のねじれのせいで、\n彼女の思念のみ具現化してしまったんでしょう…。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Sister]The warp in space and time\nmust have given form to her\nthoughts, and to them alone..."
  },
  {
   "id": "ladde479a_532c",
@@ -635,9 +635,9 @@
   "box": "lbn",
   "speaker": "シスター",
   "jp": "[TALK シスター]ともかく、これで\n[COL SYS_NAM]神殿[COL SYS_DEF]の異変はおさまりました。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Sister]In any case, the trouble at\nthe [COL SYS_NAM]temple[COL SYS_DEF] is now settled."
  },
  {
   "id": "ladde479a_53af",
@@ -651,8 +651,8 @@
   "box": "lbn",
   "speaker": "シスター",
   "jp": "[TALK シスター]ありがとうございました。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Sister]Thank you very much."
  }
 ]

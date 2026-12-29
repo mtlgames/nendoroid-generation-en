@@ -1,0 +1,23 @@
+# g0385: every word sprite is in ana/menu.ana only (ana/shop.ana shows none of them).
+# "Party Members": two sprites, the other pieces hidden.
+g0385	112,24,54,14	112,23,56,16	1,0
+g0385	118,216,24,16	78,112,44,14	14,0
+g0385	240,48,16,16	hide	0,0
+g0385	162,188,12,10	hide	0,0
+g0385	162,188,12,8	hide	0,0
+# "Main Mission" / "Sub Mission"
+g0385	116,216,14,16	106,216,36,16	7,-1
+g0385	4,24,24,8	hide	0,0
+g0385	4,80,28,8	hide	0,0
+g0385	206,24,50,16	204,24,52,16	0,0	-86,100
+g0385	206,24,50,16	204,24,52,16	4,0	-92,100
+g0385	30,112,26,16	28,112,28,16	-4,0
+# tab "Skills"
+g0385	214,50,22,20	214,50,36,20	0,0
+# battle roles; "Performer" had its long vowel as a second sprite, so it moves right to stay centred
+g0385	116,184,58,16	110,184,64,16	0,0
+g0385	114,200,58,16	106,200,68,16	5,0
+g0385	116,200,56,16	106,200,68,16	5,0
+# field HUD: the shared last kana of "Climb Up" / "Climb Down" goes, "Down" gets 4 px more
+g0379	42,12,14,16	hide	0,0
+g0379	56,28,28,16	56,28,32,16	2,0

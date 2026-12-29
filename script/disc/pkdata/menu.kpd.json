@@ -490,7 +490,7 @@
   "jp": "上下セット",
   "status": "done",
   "notes": "",
-  "en": "One-Piece"
+  "en": "Full Outfit"
  },
  {
   "id": "mff3a8f60_1f0",
@@ -1068,7 +1068,7 @@
   "jp": "所持[NUM ITEM_NUM]([NUM EQ_NUM])",
   "status": "done",
   "notes": "",
-  "en": "×[NUM ITEM_NUM]([NUM EQ_NUM])"
+  "en": "x[NUM ITEM_NUM]([NUM EQ_NUM])"
  },
  {
   "id": "mff3a8f60_410",
@@ -1306,7 +1306,7 @@
   "jp": "クリスタルが[NUM REC_NUM]つ回復した!",
   "status": "done",
   "notes": "",
-  "en": "Recovered [NUM REC_NUM] crystals!"
+  "en": "Crystals +[NUM REC_NUM]!"
  },
  {
   "id": "mff3a8f60_4f0",
@@ -1408,7 +1408,7 @@
   "jp": "[STR SKILL_NAME](Lv.[NUM LV])",
   "status": "done",
   "notes": "",
-  "en": "[STR SKILL_NAME] Lv [NUM LV]"
+  "en": "[STR SKILL_NAME] LV [NUM LV]"
  },
  {
   "id": "mff3a8f60_550",
@@ -1697,7 +1697,7 @@
   "jp": "[STR CHARA_NAME]必須",
   "status": "done",
   "notes": "",
-  "en": "With [STR CHARA_NAME]"
+  "en": "Use [STR CHARA_NAME]"
  },
  {
   "id": "m49152664_f0",
@@ -1748,7 +1748,7 @@
   "jp": "パーティ[NUM PARTY_MAX]人以下",
   "status": "done",
   "notes": "",
-  "en": "Up to [NUM PARTY_MAX] members"
+  "en": "Maximum party: [NUM PARTY_MAX]"
  },
  {
   "id": "m49152664_120",
@@ -1816,7 +1816,7 @@
   "jp": "このミッションをリタイアしますか?",
   "status": "done",
   "notes": "",
-  "en": "Give up this mission?"
+  "en": "Give up on this mission?"
  },
  {
   "id": "m49152664_160",
@@ -1884,7 +1884,7 @@
   "jp": "◆経験値ボーナス◆",
   "status": "done",
   "notes": "",
-  "en": "◆EXP Bonus◆"
+  "en": "◆Experience Bonus◆"
  },
  {
   "id": "m49152664_1a0",
@@ -2088,7 +2088,7 @@
   "jp": "緊急回避",
   "status": "done",
   "notes": "",
-  "en": "Quick Dodge"
+  "en": "Emergency Dodge"
  },
  {
   "id": "m8a752dd3_90",
@@ -2207,7 +2207,7 @@
   "jp": "経験値操作",
   "status": "done",
   "notes": "",
-  "en": "EXP Control"
+  "en": "Experience Control"
  },
  {
   "id": "m8a752dd3_100",
@@ -2258,7 +2258,7 @@
   "jp": "助手の分析",
   "status": "done",
   "notes": "",
-  "en": "Assistant's Eye"
+  "en": "Assistant's Analysis"
  },
  {
   "id": "m8a752dd3_130",
@@ -2292,7 +2292,7 @@
   "jp": "賽銭取り立て",
   "status": "done",
   "notes": "",
-  "en": "Alms Collector"
+  "en": "Shrine Shakedown"
  },
  {
   "id": "m8a752dd3_150",
@@ -2428,7 +2428,7 @@
   "jp": "先制攻撃率がアップし不意打ちを無効化。\nさらに「逃げる」が必ず成功する。",
   "status": "done",
   "notes": "",
-  "en": "More First Strikes, no Surprise\nAttacks, sure escapes."
+  "en": "More First Strikes, no Surprise\nAttacks. Run never fails."
  },
  {
   "id": "m8a752dd3_1d0",
@@ -2598,7 +2598,7 @@
   "jp": "戦闘後にもらえる経験値が増える。",
   "status": "done",
   "notes": "",
-  "en": "Raises the EXP you\nget after battle."
+  "en": "Increases experience earned\nafter battle."
  },
  {
   "id": "m8a752dd3_270",
@@ -2615,7 +2615,7 @@
   "jp": "戦闘中、味方全員の\nクリスタル回復値がアップする。",
   "status": "done",
   "notes": "",
-  "en": "Raises the crystals all allies\nrecover in battle."
+  "en": "Increases crystal recovery for\nall allies in battle."
  },
  {
   "id": "m8a752dd3_280",
@@ -2683,7 +2683,7 @@
   "jp": "戦闘終了後にもらえるお金が増える。",
   "status": "done",
   "notes": "",
-  "en": "Raises the money you get\nafter battle."
+  "en": "Increases money\nearned after battle."
  },
  {
   "id": "m8a752dd3_2c0",

@@ -11,9 +11,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Obtained [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF].\n"
  },
  {
   "id": "l46fb7603_1cd5",
@@ -27,9 +27,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Found [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]...\nbut you can't carry any more of this item."
  },
  {
   "id": "l46fb7603_1eb3",
@@ -43,9 +43,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "マップの外に出ますがよろしいですか？",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You are about to leave the\nmap. Is that all right?"
  },
  {
   "id": "l46fb7603_1f06",
@@ -59,9 +59,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "はい",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "l46fb7603_1f12",
@@ -75,9 +75,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "いいえ",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "l46fb7603_43a8",
@@ -91,9 +91,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[TALK ]戦闘をやり直します。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK ]Restarting the battle."
  },
  {
   "id": "l46fb7603_4873",
@@ -107,9 +107,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "開かない…。\nカギがかかっているみたいだ。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "It won't open...\nIt seems to be locked."
  },
  {
   "id": "l46fb7603_49fc",
@@ -123,9 +123,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "エントランスに戻りますか?",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Return to the entrance?"
  },
  {
   "id": "l46fb7603_4a66",
@@ -139,9 +139,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "はい",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "l46fb7603_4a72",
@@ -155,9 +155,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "いいえ",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "l46fb7603_4c38",
@@ -171,9 +171,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "地下空洞の奥に進みますか?",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Go deeper into the cavern?"
  },
  {
   "id": "l46fb7603_4ca2",
@@ -187,9 +187,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "はい",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "l46fb7603_4cae",
@@ -203,9 +203,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "いいえ",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "l46fb7603_5a01",
@@ -219,9 +219,9 @@
   "box": "lbn",
   "speaker": "生徒",
   "jp": "[TALK 生徒]こんにちは!\n[COL SYS_NAM]ねんどろ学園[COL SYS_DEF]にようこそ!",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Student]Hello! Welcome to [COL SYS_NAM]Nendoro Academy[COL SYS_DEF]!"
  },
  {
   "id": "l46fb7603_5b54",
@@ -235,9 +235,9 @@
   "box": "lbn",
   "speaker": "生徒",
   "jp": "[TALK 生徒]今日はお客さんが多いなぁ",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Student]We sure have a lot of visitors today."
  },
  {
   "id": "l46fb7603_5c7e",
@@ -251,9 +251,9 @@
   "box": "lbn",
   "speaker": "生徒",
   "jp": "[TALK 生徒]あなたの衣装、素敵ですね!\nわたしもそんな服きてみたいなー。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Student]Your outfit is lovely! I wish I could wear\nclothes like that."
  },
  {
   "id": "l46fb7603_5dda",
@@ -267,9 +267,9 @@
   "box": "lbn",
   "speaker": "生徒",
   "jp": "[TALK 生徒]今回のテスト…だめだった…。\n自信あったのにー。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Student]I bombed this test... And I\nwas so sure of myself, too."
  },
  {
   "id": "l46fb7603_5f26",
@@ -283,9 +283,9 @@
   "box": "lbn",
   "speaker": "生徒",
   "jp": "[TALK 生徒]剣道の先生が、\n「強い攻撃を出すにはとにかく[COL SYS_NAM]力[COL SYS_DEF]が必要だ!!!」\nって言ってたよ。　ほんとかなー?",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Student]Our kendo teacher said, \"To\nstrike hard, what you need is\n[COL SYS_NAM]Strength[COL SYS_DEF]!!!\" I wonder if that's true."
  },
  {
   "id": "l6370c6fb_1bb9",
@@ -299,9 +299,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Obtained [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF].\n"
  },
  {
   "id": "l6370c6fb_1c15",
@@ -315,9 +315,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Found [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]...\nbut you can't carry any more of this item."
  },
  {
   "id": "l6370c6fb_1df3",
@@ -331,9 +331,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "マップの外に出ますがよろしいですか？",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You are about to leave the\nmap. Is that all right?"
  },
  {
   "id": "l6370c6fb_1e46",
@@ -347,9 +347,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "はい",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "l6370c6fb_1e52",
@@ -363,9 +363,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "いいえ",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "l6370c6fb_42e8",
@@ -379,9 +379,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[TALK ]戦闘をやり直します。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK ]Restarting the battle."
  },
  {
   "id": "l6370c6fb_4de8",
@@ -395,9 +395,9 @@
   "box": "lbn",
   "speaker": "生徒",
   "jp": "[TALK 生徒]なにか落書きしよっかなー♪\n何描こうかなー♪",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Student]Maybe I'll scribble something~♪ What\nshould I draw~♪"
  },
  {
   "id": "l6370c6fb_4f3e",
@@ -411,9 +411,9 @@
   "box": "lbn",
   "speaker": "生徒",
   "jp": "[TALK 生徒]せんせーい。\n黒板に落書きしている人がいまーす。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Student]Teacherrr. Somebody's\nscribbling on the blackboard."
  },
  {
   "id": "l6370c6fb_4fa7",
@@ -427,9 +427,9 @@
   "box": "lbn",
   "speaker": "生徒",
   "jp": "[TALK 生徒]あれ?先生じゃなかった。\nごめんね。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Student]Huh? You're not the teacher. Sorry."
  },
  {
   "id": "lda3f32e8_1b98",
@@ -443,9 +443,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Obtained [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF].\n"
  },
  {
   "id": "lda3f32e8_1bf4",
@@ -459,9 +459,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Found [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]...\nbut you can't carry any more of this item."
  },
  {
   "id": "lda3f32e8_1dd2",
@@ -475,9 +475,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "マップの外に出ますがよろしいですか？",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You are about to leave the\nmap. Is that all right?"
  },
  {
   "id": "lda3f32e8_1e25",
@@ -491,9 +491,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "はい",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "lda3f32e8_1e31",
@@ -507,9 +507,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "いいえ",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "lda3f32e8_42c7",
@@ -523,9 +523,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[TALK ]戦闘をやり直します。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK ]Restarting the battle."
  },
  {
   "id": "lda3f32e8_4b45",
@@ -539,9 +539,9 @@
   "box": "lbn",
   "speaker": "生徒",
   "jp": "[TALK 生徒]ふわぁ…。気持ちよく寝てたのに…。\nなんだか騒がしいですね。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Student]Fwaaah... And I was sleeping so well,\ntoo... It's kind of noisy around here."
  },
  {
   "id": "l7d6c9677_1b77",
@@ -555,9 +555,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Obtained [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF].\n"
  },
  {
   "id": "l7d6c9677_1bd3",
@@ -571,9 +571,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Found [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]...\nbut you can't carry any more of this item."
  },
  {
   "id": "l7d6c9677_1db1",
@@ -587,9 +587,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "マップの外に出ますがよろしいですか？",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You are about to leave the\nmap. Is that all right?"
  },
  {
   "id": "l7d6c9677_1e04",
@@ -603,9 +603,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "はい",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "l7d6c9677_1e10",
@@ -619,9 +619,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "いいえ",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "l7d6c9677_42a6",
@@ -635,9 +635,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[TALK ]戦闘をやり直します。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK ]Restarting the battle."
  },
  {
   "id": "lc474d254_1c79",
@@ -651,9 +651,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Obtained [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF].\n"
  },
  {
   "id": "lc474d254_1cd5",
@@ -667,9 +667,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Found [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]...\nbut you can't carry any more of this item."
  },
  {
   "id": "lc474d254_1eb3",
@@ -683,9 +683,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "マップの外に出ますがよろしいですか？",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You are about to leave the\nmap. Is that all right?"
  },
  {
   "id": "lc474d254_1f06",
@@ -699,9 +699,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "はい",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "lc474d254_1f12",
@@ -715,9 +715,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "いいえ",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "lc474d254_43a8",
@@ -731,9 +731,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[TALK ]戦闘をやり直します。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK ]Restarting the battle."
  },
  {
   "id": "lc474d254_4873",
@@ -747,9 +747,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "開かない…。\nカギがかかっているみたいだ。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "It won't open...\nIt seems to be locked."
  },
  {
   "id": "lc474d254_49fc",
@@ -763,9 +763,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "エントランスに戻りますか?",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Return to the entrance?"
  },
  {
   "id": "lc474d254_4a66",
@@ -779,9 +779,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "はい",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "lc474d254_4a72",
@@ -795,9 +795,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "いいえ",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "lc474d254_4c38",
@@ -811,9 +811,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "地下空洞の奥に進みますか?",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Go deeper into the cavern?"
  },
  {
   "id": "lc474d254_4ca2",
@@ -827,9 +827,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "はい",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "lc474d254_4cae",
@@ -843,9 +843,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "いいえ",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "lc474d254_59c7",
@@ -859,9 +859,9 @@
   "box": "lbn",
   "speaker": "生徒",
   "jp": "[TALK 生徒]今日はなにしようかなー。\n勉強もいいけど、運動もしたいなー。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Student]What should I do today~?\nStudying's nice, but I want\nto get some exercise, too~"
  },
  {
   "id": "lc474d254_5b22",
@@ -875,9 +875,9 @@
   "box": "lbn",
   "speaker": "生徒",
   "jp": "[TALK 生徒]なにかおもしろい事おこらないかなー。\nたとえば、怪しい事件とか…!",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Student]I wish something fun would happen~ Like,\nsay, a suspicious incident...!"
  },
  {
   "id": "lc474d254_5c97",
@@ -891,9 +891,9 @@
   "box": "lbn",
   "speaker": "生徒",
   "jp": "[TALK 生徒]気持ちが高ぶると、身体にそれが表れるよね!\nなんかこう…。力があふれてくる感じ!!!",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Student]When your feelings run high,\nyour body shows it! It's like...\npower just comes welling up!!!"
  },
  {
   "id": "lc474d254_5d2e",
@@ -907,9 +907,9 @@
   "box": "lbn",
   "speaker": "生徒",
   "jp": "[TALK 生徒]え?　言ってる意味がわかんない?\n要するに、気持ちで強くなれるってことだよ!",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Student]Huh? You don't get what I\nmean? Basically, your feelings\ncan make you stronger!"
  },
  {
   "id": "lc474d254_5e9e",
@@ -923,9 +923,9 @@
   "box": "lbn",
   "speaker": "生徒",
   "jp": "[TALK 生徒]よいこは定規を振りまわしたらいけないんだよ?\nなんだか…そんな人がいるけど…。\n危ないんだからねっ!",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Student]Good kids don't swing rulers around, you\nknow? But, um... there's someone here\nwho does... It's dangerous, okay!?"
  },
  {
   "id": "lc474d254_6032",
@@ -939,9 +939,9 @@
   "box": "lbn",
   "speaker": "生徒",
   "jp": "[TALK 生徒][COL SYS_NAM]魅力[COL SYS_DEF]が高ければ高いほど、\n[COL SYS_NAM]パフォーマンス技[COL SYS_DEF]の威力が強くなるんだってー。\n[COL SYS_NAM]ぱふぉーまー[COL SYS_DEF]にとって、すごく大事な能力だね!!",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Student]They say the higher your [COL SYS_NAM]Charm[COL SYS_DEF], the\nstronger your [COL SYS_NAM]Performance Skills[COL SYS_DEF]!\n[COL SYS_NAM]Performers[COL SYS_DEF] really need it!!"
  },
  {
   "id": "ld5e4238a_1b77",
@@ -955,9 +955,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Obtained [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF].\n"
  },
  {
   "id": "ld5e4238a_1bd3",
@@ -971,9 +971,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Found [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]...\nbut you can't carry any more of this item."
  },
  {
   "id": "ld5e4238a_1db1",
@@ -987,9 +987,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "マップの外に出ますがよろしいですか？",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You are about to leave the\nmap. Is that all right?"
  },
  {
   "id": "ld5e4238a_1e04",
@@ -1003,9 +1003,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "はい",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "ld5e4238a_1e10",
@@ -1019,9 +1019,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "いいえ",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "ld5e4238a_42a6",
@@ -1035,9 +1035,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[TALK ]戦闘をやり直します。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK ]Restarting the battle."
  },
  {
   "id": "l164a247b_1bb9",
@@ -1051,9 +1051,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Obtained [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF].\n"
  },
  {
   "id": "l164a247b_1c15",
@@ -1067,9 +1067,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Found [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]...\nbut you can't carry any more of this item."
  },
  {
   "id": "l164a247b_1df3",
@@ -1083,9 +1083,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "マップの外に出ますがよろしいですか？",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You are about to leave the\nmap. Is that all right?"
  },
  {
   "id": "l164a247b_1e46",
@@ -1099,9 +1099,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "はい",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "l164a247b_1e52",
@@ -1115,9 +1115,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "いいえ",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "l164a247b_42e8",
@@ -1131,9 +1131,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[TALK ]戦闘をやり直します。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK ]Restarting the battle."
  },
  {
   "id": "l164a247b_4cad",
@@ -1147,9 +1147,9 @@
   "box": "lbn",
   "speaker": "生徒",
   "jp": "[TALK 生徒]今日の運勢は最悪って\nわたしの第六感がささやいてるわ…！",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Student]I'm in for the worst luck today. My sixth\nsense is whispering to me...!"
  },
  {
   "id": "l164a247b_4e02",
@@ -1163,9 +1163,9 @@
   "box": "lbn",
   "speaker": "生徒",
   "jp": "[TALK 生徒]この子、さっき階段でコケちゃったんだって。\n運が悪いというより、ドジなだけじゃ…。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Student]She says she tripped on the\nstairs just now. That's not\nbad luck, she's just clumsy..."
  },
  {
   "id": "l85ae504e_1b77",
@@ -1179,9 +1179,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Obtained [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF].\n"
  },
  {
   "id": "l85ae504e_1bd3",
@@ -1195,9 +1195,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Found [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]...\nbut you can't carry any more of this item."
  },
  {
   "id": "l85ae504e_1db1",
@@ -1211,9 +1211,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "マップの外に出ますがよろしいですか？",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You are about to leave the\nmap. Is that all right?"
  },
  {
   "id": "l85ae504e_1e04",
@@ -1227,9 +1227,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "はい",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "l85ae504e_1e10",
@@ -1243,9 +1243,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "いいえ",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "l85ae504e_42a6",
@@ -1259,9 +1259,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[TALK ]戦闘をやり直します。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK ]Restarting the battle."
  },
  {
   "id": "ld6d72d3e_1b77",
@@ -1275,9 +1275,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Obtained [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF].\n"
  },
  {
   "id": "ld6d72d3e_1bd3",
@@ -1291,9 +1291,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Found [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]...\nbut you can't carry any more of this item."
  },
  {
   "id": "ld6d72d3e_1db1",
@@ -1307,9 +1307,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "マップの外に出ますがよろしいですか？",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You are about to leave the\nmap. Is that all right?"
  },
  {
   "id": "ld6d72d3e_1e04",
@@ -1323,9 +1323,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "はい",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "ld6d72d3e_1e10",
@@ -1339,9 +1339,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "いいえ",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "ld6d72d3e_42a6",
@@ -1355,9 +1355,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[TALK ]戦闘をやり直します。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK ]Restarting the battle."
  },
  {
   "id": "l6ec05812_1c93",
@@ -1371,9 +1371,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Obtained [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF].\n"
  },
  {
   "id": "l6ec05812_1cef",
@@ -1387,9 +1387,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Found [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]...\nbut you can't carry any more of this item."
  },
  {
   "id": "l6ec05812_1ecd",
@@ -1403,9 +1403,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "マップの外に出ますがよろしいですか？",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You are about to leave the\nmap. Is that all right?"
  },
  {
   "id": "l6ec05812_1f20",
@@ -1419,9 +1419,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "はい",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "l6ec05812_1f2c",
@@ -1435,9 +1435,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "いいえ",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "l6ec05812_43c2",
@@ -1451,9 +1451,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[TALK ]戦闘をやり直します。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK ]Restarting the battle."
  },
  {
   "id": "l6ec05812_488d",
@@ -1467,9 +1467,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "開かない…。\nカギがかかっているみたいだ。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "It won't open...\nIt seems to be locked."
  },
  {
   "id": "l6ec05812_4a16",
@@ -1483,9 +1483,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "エントランスに戻りますか?",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Return to the entrance?"
  },
  {
   "id": "l6ec05812_4a80",
@@ -1499,9 +1499,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "はい",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "l6ec05812_4a8c",
@@ -1515,9 +1515,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "いいえ",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "l6ec05812_4c52",
@@ -1531,9 +1531,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "地下空洞の奥に進みますか?",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Go deeper into the cavern?"
  },
  {
   "id": "l6ec05812_4cbc",
@@ -1547,9 +1547,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "はい",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "l6ec05812_4cc8",
@@ -1563,9 +1563,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "いいえ",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "l6ec05812_5be2",
@@ -1579,9 +1579,9 @@
   "box": "lbn",
   "speaker": "生徒",
   "jp": "[TALK 生徒][COL SYS_NAM]ハートクッキー[COL SYS_DEF]を食べると、幸せな気持ちになれるよね♪\n元気がなくなったときはこれって決めてるんだぁ。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Student]Eating a [COL SYS_NAM]Heart Cookie[COL SYS_DEF] makes you feel so\nhappy♪ It's what I always have when I'm\nfeeling down."
  },
  {
   "id": "l6ec05812_5d95",
@@ -1595,9 +1595,9 @@
   "box": "lbn",
   "speaker": "生徒",
   "jp": "[TALK 生徒]「[COL SYS_NAM]パフォーマンス技[COL SYS_DEF]で受ける、[COL SYS_NAM]精神ダメージ[COL SYS_DEF]は、\n　[COL SYS_NAM]心[COL SYS_DEF]を成長させると減らす事ができる…。」\n教室で落ちてた紙に書かれてたけど…何の事だろ?",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Student]\"Raise your [COL SYS_NAM]Mind[COL SYS_DEF] to cut [COL SYS_NAM]mental damage[COL SYS_DEF]\nfrom [COL SYS_NAM]Performance Skills[COL SYS_DEF]...\" I found this\nnote in class. What's it mean?"
  },
  {
   "id": "l6ec05812_5fa9",
@@ -1611,9 +1611,9 @@
   "box": "lbn",
   "speaker": "生徒",
   "jp": "[TALK 生徒][COL SYS_NAM]元気カプセル[COL SYS_DEF]って知ってる?\n疲れている時にこれを使うと、体力が回復するんだよ。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Student]Have you heard of [COL SYS_NAM]Genki\nCapsules[COL SYS_DEF]? Use one when you're\ntired, and you'll recover HP."
  },
  {
   "id": "l6ec05812_6137",
@@ -1627,9 +1627,9 @@
   "box": "lbn",
   "speaker": "生徒",
   "jp": "[TALK 生徒]この学校は不思議な事が\nしょっちゅう起こることで有名なんだよ♪\n毎日違う刺激があって、楽しいよ。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Student]This school's famous for how often\nstrange things happen♪ There's something\nnew and exciting every day, so it's fun."
  },
  {
   "id": "l6ec05812_62c6",
@@ -1643,9 +1643,9 @@
   "box": "lbn",
   "speaker": "生徒",
   "jp": "[TALK 生徒]セーラー服もカワイイけど、\nわたしは動きやすい服が好きだなー。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Student]Sailor uniforms are cute, too, but I like\nclothes that are easy to move in."
  },
  {
   "id": "l966fd357_1b98",
@@ -1659,9 +1659,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Obtained [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF].\n"
  },
  {
   "id": "l966fd357_1bf4",
@@ -1675,9 +1675,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Found [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]...\nbut you can't carry any more of this item."
  },
  {
   "id": "l966fd357_1dd2",
@@ -1691,9 +1691,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "マップの外に出ますがよろしいですか？",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You are about to leave the\nmap. Is that all right?"
  },
  {
   "id": "l966fd357_1e25",
@@ -1707,9 +1707,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "はい",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "l966fd357_1e31",
@@ -1723,9 +1723,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "いいえ",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "l966fd357_42c7",
@@ -1739,9 +1739,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[TALK ]戦闘をやり直します。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK ]Restarting the battle."
  },
  {
   "id": "l966fd357_4ace",
@@ -1755,9 +1755,9 @@
   "box": "lbn",
   "speaker": "生徒",
   "jp": "[TALK 生徒]ダンスの練習をしているんだけど。\nうまく踊れているかな？",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Student]I'm practicing my dancing.\nAm I doing it right?"
  },
  {
   "id": "l01d9b061_1b77",
@@ -1771,9 +1771,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Obtained [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF].\n"
  },
  {
   "id": "l01d9b061_1bd3",
@@ -1787,9 +1787,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Found [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]...\nbut you can't carry any more of this item."
  },
  {
   "id": "l01d9b061_1db1",
@@ -1803,9 +1803,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "マップの外に出ますがよろしいですか？",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You are about to leave the\nmap. Is that all right?"
  },
  {
   "id": "l01d9b061_1e04",
@@ -1819,9 +1819,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "はい",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "l01d9b061_1e10",
@@ -1835,9 +1835,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "いいえ",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "l01d9b061_42a6",
@@ -1851,9 +1851,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[TALK ]戦闘をやり直します。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK ]Restarting the battle."
  },
  {
   "id": "lb5ad2579_1c11",
@@ -1867,9 +1867,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Obtained [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF].\n"
  },
  {
   "id": "lb5ad2579_1c6d",
@@ -1883,9 +1883,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Found [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]...\nbut you can't carry any more of this item."
  },
  {
   "id": "lb5ad2579_1e4b",
@@ -1899,9 +1899,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "マップの外に出ますがよろしいですか？",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You are about to leave the\nmap. Is that all right?"
  },
  {
   "id": "lb5ad2579_1e9e",
@@ -1915,9 +1915,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "はい",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "lb5ad2579_1eaa",
@@ -1931,9 +1931,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "いいえ",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "lb5ad2579_4340",
@@ -1947,9 +1947,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[TALK ]戦闘をやり直します。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK ]Restarting the battle."
  },
  {
   "id": "lb5ad2579_4d4b",
@@ -1963,9 +1963,9 @@
   "box": "lbn",
   "speaker": "生徒",
   "jp": "[TALK 生徒]天気がいい日は屋上でご飯を食べるんだよ。\nこれがすごく気持ちいいんだー。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Student]When the weather's nice, I eat lunch on\nthe roof. It feels sooo good."
  },
  {
   "id": "lb5ad2579_4eb8",
@@ -1979,9 +1979,9 @@
   "box": "lbn",
   "speaker": "生徒",
   "jp": "[TALK 生徒][COL SYS_NAM]笑顔の像[COL SYS_DEF]は生徒達の元気のもとなんだよ!",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Student]The [COL SYS_NAM]Smile Statue[COL SYS_DEF] is what keeps us\nstudents going!"
  },
  {
   "id": "lb5ad2579_500c",
@@ -1995,9 +1995,9 @@
   "box": "lbn",
   "speaker": "生徒",
   "jp": "[TALK 生徒][COL SYS_NAM]素早さ[COL SYS_DEF]が高い人ほど、\nバトルで早く行動する事ができるんだよー。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Student]The higher your [COL SYS_NAM]Agility[COL SYS_DEF], the sooner you\ncan act in battle."
  },
  {
   "id": "lb5ad2579_6c9b",
@@ -2011,9 +2011,9 @@
   "box": "lbn",
   "speaker": "なのは",
   "jp": "[TALK なのは]それならわたしも賛成だよ!\nで、どんなケーキだったの?",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Nanoha]Then I'm all for it too! So, what kind of\ncake was it?"
  },
  {
   "id": "lb5ad2579_6d70",
@@ -2027,9 +2027,9 @@
   "box": "lbn",
   "speaker": "桜",
   "jp": "[TALK 桜]生クリームたっぷりのケーキで、\n特別な果物が……、\n[COL SYS_NAM]聖樹の実[COL SYS_DEF]が乗っていたんです!",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Sakura]It was a cake with lots of whipped cream,\nand a special fruit... It had the [COL SYS_NAM]fruit of\nthe Holy Tree[COL SYS_DEF] on top!"
  },
  {
   "id": "lb5ad2579_6e31",
@@ -2043,9 +2043,9 @@
   "box": "lbn",
   "speaker": "ブラックゴールドソー",
   "jp": "[TALK ブラックゴールドソー][COL SYS_NAM]聖樹の実[COL SYS_DEF]か……。\nそれは味見もしたくなるかもね。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Black★Gold Saw]The [COL SYS_NAM]fruit of the Holy Tree[COL SYS_DEF], huh... I can\nsee why you'd want a taste."
  },
  {
   "id": "lb5ad2579_6f0c",
@@ -2059,9 +2059,9 @@
   "box": "lbn",
   "speaker": "桜",
   "jp": "[TALK 桜]ですよね!",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Sakura]You see what I mean!?"
  },
  {
   "id": "lb5ad2579_6f6d",
@@ -2075,9 +2075,9 @@
   "box": "lbn",
   "speaker": "桜",
   "jp": "[TALK 桜]わたしが[COL SYS_CHR]イリヤ[COL SYS_DEF]ちゃんからそれを聞いて、\n自分を抑えられなくなった気持ちが\nわかってもらえますか!?",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Sakura]Then do you understand how I felt when\n[COL SYS_CHR]Illya[COL SYS_DEF]-chan told me about it and I couldn't\nhold myself back!?"
  },
  {
   "id": "lb5ad2579_70c9",
@@ -2091,9 +2091,9 @@
   "box": "lbn",
   "speaker": "長門",
   "jp": "[TALK 長門]実際に食べるのはダメ。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Nagato]Actually eating it is not allowed."
  },
  {
   "id": "lb5ad2579_711c",
@@ -2107,9 +2107,9 @@
   "box": "lbn",
   "speaker": "桜",
   "jp": "[TALK 桜]う……!　すみません……。\nと、とにかく、わたしはこれから、\n[COL SYS_NAM]聖樹[COL SYS_DEF]に行きます!",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Sakura]Urk...! I'm sorry... A-Anyway, I'm going to\nthe [COL SYS_NAM]Holy Tree[COL SYS_DEF] now!"
  },
  {
   "id": "lb5ad2579_71d5",
@@ -2123,9 +2123,9 @@
   "box": "lbn",
   "speaker": "ルイズ",
   "jp": "[TALK ルイズ]わたしも一緒に行くわ。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Louise]I'll go with you."
  },
  {
   "id": "lb5ad2579_7225",
@@ -2139,9 +2139,9 @@
   "box": "lbn",
   "speaker": "ルイズ",
   "jp": "[TALK ルイズ]体を乗っ取られていたとはいえ、\n[COL SYS_CHR]イリヤ[COL SYS_DEF]にはヒドイことしちゃったから、\nわたしも謝りたいし……。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Louise]Her body may have been taken over, but\nI still did awful things to [COL SYS_CHR]Illya[COL SYS_DEF], so I want\nto apologize too..."
  },
  {
   "id": "lb5ad2579_72eb",
@@ -2155,9 +2155,9 @@
   "box": "lbn",
   "speaker": "ミルヒ",
   "jp": "[TALK ミルヒ]それなら、私もご一緒します。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Millhi]In that case, I will come along too."
  },
  {
   "id": "lb5ad2579_7365",
@@ -2171,9 +2171,9 @@
   "box": "lbn",
   "speaker": "ルイズ",
   "jp": "[TALK ルイズ]あなたたちには、ケーキ作りの\n下準備をお願いするわ。\nその方が、早くケーキができるでしょ?",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Louise]I'd like the rest of you to get things\nready for making the cake. That way it'll\nbe done sooner, right?"
  },
  {
   "id": "lb5ad2579_741d",
@@ -2187,9 +2187,9 @@
   "box": "lbn",
   "speaker": "ミルヒ",
   "jp": "[TALK ミルヒ][COL SYS_CHR]ルイズ[COL SYS_DEF]さん……。\nなるほど。わかりました!",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Millhi][COL SYS_CHR]Louise[COL SYS_DEF]-san... I see. Understood!"
  },
  {
   "id": "l27030605_1b77",
@@ -2203,9 +2203,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Obtained [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF].\n"
  },
  {
   "id": "l27030605_1bd3",
@@ -2219,9 +2219,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Found [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]...\nbut you can't carry any more of this item."
  },
  {
   "id": "l27030605_1db1",
@@ -2235,9 +2235,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "マップの外に出ますがよろしいですか？",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You are about to leave the\nmap. Is that all right?"
  },
  {
   "id": "l27030605_1e04",
@@ -2251,9 +2251,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "はい",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "l27030605_1e10",
@@ -2267,9 +2267,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "いいえ",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "l27030605_42a6",
@@ -2283,9 +2283,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[TALK ]戦闘をやり直します。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK ]Restarting the battle."
  },
  {
   "id": "lf81f2983_1b87",
@@ -2299,9 +2299,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Obtained [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF].\n"
  },
  {
   "id": "lf81f2983_1be3",
@@ -2315,9 +2315,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Found [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]...\nbut you can't carry any more of this item."
  },
  {
   "id": "lf81f2983_1dc1",
@@ -2331,9 +2331,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "マップの外に出ますがよろしいですか？",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You are about to leave the\nmap. Is that all right?"
  },
  {
   "id": "lf81f2983_1e14",
@@ -2347,9 +2347,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "はい",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "lf81f2983_1e20",
@@ -2363,9 +2363,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "いいえ",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "lf81f2983_42b6",
@@ -2379,9 +2379,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[TALK ]戦闘をやり直します。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK ]Restarting the battle."
  },
  {
   "id": "l48477d91_1b98",
@@ -2395,9 +2395,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Obtained [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF].\n"
  },
  {
   "id": "l48477d91_1bf4",
@@ -2411,9 +2411,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Found [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]...\nbut you can't carry any more of this item."
  },
  {
   "id": "l48477d91_1dd2",
@@ -2427,9 +2427,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "マップの外に出ますがよろしいですか？",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You are about to leave the\nmap. Is that all right?"
  },
  {
   "id": "l48477d91_1e25",
@@ -2443,9 +2443,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "はい",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "l48477d91_1e31",
@@ -2459,9 +2459,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "いいえ",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "l48477d91_42c7",
@@ -2475,9 +2475,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[TALK ]戦闘をやり直します。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK ]Restarting the battle."
  },
  {
   "id": "l48477d91_4d77",
@@ -2491,9 +2491,9 @@
   "box": "lbn",
   "speaker": "森の住人",
   "jp": "[TALK 森の住人]道に迷っちゃったかな…。\nどこが出口だっけ…?",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Forest Resident]I think I might be lost... Which way was\nthe exit again...?"
  },
  {
   "id": "l7d01112e_1bb9",
@@ -2507,9 +2507,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Obtained [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF].\n"
  },
  {
   "id": "l7d01112e_1c15",
@@ -2523,9 +2523,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Found [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]...\nbut you can't carry any more of this item."
  },
  {
   "id": "l7d01112e_1df3",
@@ -2539,9 +2539,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "マップの外に出ますがよろしいですか？",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You are about to leave the\nmap. Is that all right?"
  },
  {
   "id": "l7d01112e_1e46",
@@ -2555,9 +2555,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "はい",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "l7d01112e_1e52",
@@ -2571,9 +2571,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "いいえ",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "l7d01112e_42e8",
@@ -2587,9 +2587,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[TALK ]戦闘をやり直します。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK ]Restarting the battle."
  },
  {
   "id": "l7d01112e_4bcf",
@@ -2603,9 +2603,9 @@
   "box": "lbn",
   "speaker": "森の住人",
   "jp": "[TALK 森の住人][COL SYS_NAM]運[COL SYS_DEF]って軽視しがちじゃない?\nでも、攻撃の[COL SYS_NAM]命中率[COL SYS_DEF]、[COL SYS_NAM]回避率[COL SYS_DEF]、[COL SYS_NAM]クリティカル率[COL SYS_DEF]に影響するんだ。\nこれは軽視できないよね!!",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Forest Resident]Don't overlook [COL SYS_NAM]Luck[COL SYS_DEF]! It affects your\nattacks' [COL SYS_NAM]Accuracy[COL SYS_DEF], your [COL SYS_NAM]Evasion[COL SYS_DEF] and your\n[COL SYS_NAM]Critical Rate[COL SYS_DEF]. You can't ignore that!!"
  },
  {
   "id": "l7d01112e_4e46",
@@ -2619,9 +2619,9 @@
   "box": "lbn",
   "speaker": "森の住人",
   "jp": "[TALK 森の住人]ここに橋があったんだけど、\n今は修理中なんだよ。\n早く修理終わらないかなー。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Forest Resident]There used to be a bridge\nhere, but it's under repair right\nnow. I hope they finish soon."
  },
  {
   "id": "l7d01112e_4f06",
@@ -2635,9 +2635,9 @@
   "box": "lbn",
   "speaker": "森の住人",
   "jp": "[TALK 森の住人]橋の修理が終わったよ!\nこれで楽に向こう岸に行けるね。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Forest Resident]The bridge is all fixed! Now it's easy to\nget to the other side."
  },
  {
   "id": "le1384143_1c05",
@@ -2651,9 +2651,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Obtained [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF].\n"
  },
  {
   "id": "le1384143_1c61",
@@ -2667,9 +2667,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Found [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]...\nbut you can't carry any more of this item."
  },
  {
   "id": "le1384143_1e3f",
@@ -2683,9 +2683,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "マップの外に出ますがよろしいですか？",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You are about to leave the\nmap. Is that all right?"
  },
  {
   "id": "le1384143_1e92",
@@ -2699,9 +2699,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "はい",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "le1384143_1e9e",
@@ -2715,9 +2715,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "いいえ",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "le1384143_4334",
@@ -2731,9 +2731,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[TALK ]戦闘をやり直します。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK ]Restarting the battle."
  },
  {
   "id": "le1384143_5e8b",
@@ -2747,9 +2747,9 @@
   "box": "lbn",
   "speaker": "???",
   "jp": "[TALK ???]騒がしいわね。\nあんな大声を出す程だもの、\nどんな歴史的事件が発生したのかしら?",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK ???]What a racket. To be shouting as loudly\nas that... What historic incident has\noccurred, I wonder?"
  },
  {
   "id": "le1384143_618c",
@@ -2763,9 +2763,9 @@
   "box": "lbn",
   "speaker": "ブラック★ロックシューター",
   "jp": "[TALK ブラック★ロックシューター]キミは……、こんなところで何を……?",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Black★Rock Shooter]You're... What are you\ndoing in a place like this...?"
  },
  {
   "id": "le1384143_629a",
@@ -2779,9 +2779,9 @@
   "box": "lbn",
   "speaker": "レミリア",
   "jp": "[TALK レミリア]質問しているのは私。\n貴方ではないわ。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Remilia]I am the one asking\nthe questions. Not you."
  },
  {
   "id": "le1384143_6332",
@@ -2795,9 +2795,9 @@
   "box": "lbn",
   "speaker": "レミリア",
   "jp": "[TALK レミリア]それに、この私、[COL SYS_CHR]レミリア・スカーレット[COL SYS_DEF]が\nここでどんな遊びをしてようと\n貴方たちには関係ないでしょ。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Remilia]Besides, whatever games I, [COL SYS_CHR]Remilia\nScarlet[COL SYS_DEF], choose to play here are no\nconcern of yours."
  },
  {
   "id": "le1384143_6f20",
@@ -2811,9 +2811,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_CHR]間桐桜[COL SYS_DEF]が仲間になった!",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[COL SYS_CHR]Sakura Matou[COL SYS_DEF] joined the party!"
  },
  {
   "id": "l72d4bd4d_2f6b",
@@ -2827,9 +2827,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Obtained [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF].\n"
  },
  {
   "id": "l72d4bd4d_2fc7",
@@ -2843,9 +2843,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Found [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]...\nbut you can't carry any more of this item."
  },
  {
   "id": "l72d4bd4d_31a5",
@@ -2859,9 +2859,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "マップの外に出ますがよろしいですか？",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You are about to leave the\nmap. Is that all right?"
  },
  {
   "id": "l72d4bd4d_31f8",
@@ -2875,9 +2875,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "はい",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "l72d4bd4d_3204",
@@ -2891,9 +2891,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "いいえ",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "l72d4bd4d_569a",
@@ -2907,9 +2907,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[TALK ]戦闘をやり直します。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK ]Restarting the battle."
  },
  {
   "id": "l72d4bd4d_5c78",
@@ -2923,9 +2923,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Obtained [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF].\n"
  },
  {
   "id": "l72d4bd4d_5cd4",
@@ -2939,9 +2939,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Found [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]...\nbut you can't carry any more of this item."
  },
  {
   "id": "l72d4bd4d_5eb2",
@@ -2955,9 +2955,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "マップの外に出ますがよろしいですか？",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You are about to leave the\nmap. Is that all right?"
  },
  {
   "id": "l72d4bd4d_5f05",
@@ -2971,9 +2971,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "はい",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "l72d4bd4d_5f11",
@@ -2987,9 +2987,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "いいえ",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "l72d4bd4d_83a7",
@@ -3003,9 +3003,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[TALK ]戦闘をやり直します。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK ]Restarting the battle."
  },
  {
   "id": "l7b0d706f_1bb9",
@@ -3019,9 +3019,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Obtained [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF].\n"
  },
  {
   "id": "l7b0d706f_1c15",
@@ -3035,9 +3035,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Found [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]...\nbut you can't carry any more of this item."
  },
  {
   "id": "l7b0d706f_1df3",
@@ -3051,9 +3051,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "マップの外に出ますがよろしいですか？",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You are about to leave the\nmap. Is that all right?"
  },
  {
   "id": "l7b0d706f_1e46",
@@ -3067,9 +3067,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "はい",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "l7b0d706f_1e52",
@@ -3083,9 +3083,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "いいえ",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "l7b0d706f_42e8",
@@ -3099,9 +3099,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[TALK ]戦闘をやり直します。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK ]Restarting the battle."
  },
  {
   "id": "l7b0d706f_4ce5",
@@ -3115,9 +3115,9 @@
   "box": "lbn",
   "speaker": "生徒",
   "jp": "[TALK 生徒]天気が良くて気持ちいいですね!",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Student]The weather's so nice, it feels great!"
  },
  {
   "id": "l7b0d706f_4e13",
@@ -3131,9 +3131,9 @@
   "box": "lbn",
   "speaker": "生徒",
   "jp": "[TALK 生徒]友達とハイキングに来てるの。\nこの森の景色はキレイだから、癒されるね。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Student]I'm on a hike with my friends.\nThe scenery in this forest is\nso pretty, it's really soothing."
  },
  {
   "id": "la1f0b31d_1b77",
@@ -3147,9 +3147,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Obtained [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF].\n"
  },
  {
   "id": "la1f0b31d_1bd3",
@@ -3163,9 +3163,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Found [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]...\nbut you can't carry any more of this item."
  },
  {
   "id": "la1f0b31d_1db1",
@@ -3179,9 +3179,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "マップの外に出ますがよろしいですか？",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You are about to leave the\nmap. Is that all right?"
  },
  {
   "id": "la1f0b31d_1e04",
@@ -3195,9 +3195,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "はい",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "la1f0b31d_1e10",
@@ -3211,9 +3211,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "いいえ",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "la1f0b31d_42a6",
@@ -3227,9 +3227,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[TALK ]戦闘をやり直します。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK ]Restarting the battle."
  },
  {
   "id": "l3f8ad2b9_1b98",
@@ -3243,9 +3243,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Obtained [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF].\n"
  },
  {
   "id": "l3f8ad2b9_1bf4",
@@ -3259,9 +3259,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Found [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]...\nbut you can't carry any more of this item."
  },
  {
   "id": "l3f8ad2b9_1dd2",
@@ -3275,9 +3275,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "マップの外に出ますがよろしいですか？",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You are about to leave the\nmap. Is that all right?"
  },
  {
   "id": "l3f8ad2b9_1e25",
@@ -3291,9 +3291,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "はい",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "l3f8ad2b9_1e31",
@@ -3307,9 +3307,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "いいえ",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "l3f8ad2b9_42c7",
@@ -3323,9 +3323,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[TALK ]戦闘をやり直します。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK ]Restarting the battle."
  },
  {
   "id": "l3f8ad2b9_4d0b",
@@ -3339,9 +3339,9 @@
   "box": "lbn",
   "speaker": "森の住人",
   "jp": "[TALK 森の住人][COL SYS_NAM]頑丈さ[COL SYS_DEF]ってすごく大事なんですよ。\n敵から受ける[COL SYS_NAM]物理ダメージ[COL SYS_DEF]を減らす効果があるんです。\n",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Forest Resident][COL SYS_NAM]Vitality[COL SYS_DEF] is really important, you know. It\nreduces the [COL SYS_NAM]physical damage[COL SYS_DEF] you take\nfrom enemies.\n"
  },
  {
   "id": "lbd69c510_1b77",
@@ -3355,9 +3355,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Obtained [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF].\n"
  },
  {
   "id": "lbd69c510_1bd3",
@@ -3371,9 +3371,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Found [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]...\nbut you can't carry any more of this item."
  },
  {
   "id": "lbd69c510_1db1",
@@ -3387,9 +3387,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "マップの外に出ますがよろしいですか？",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You are about to leave the\nmap. Is that all right?"
  },
  {
   "id": "lbd69c510_1e04",
@@ -3403,9 +3403,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "はい",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "lbd69c510_1e10",
@@ -3419,9 +3419,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "いいえ",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "lbd69c510_42a6",
@@ -3435,9 +3435,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[TALK ]戦闘をやり直します。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK ]Restarting the battle."
  },
  {
   "id": "l493cdccc_1b77",
@@ -3451,9 +3451,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Obtained [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF].\n"
  },
  {
   "id": "l493cdccc_1bd3",
@@ -3467,9 +3467,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Found [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]...\nbut you can't carry any more of this item."
  },
  {
   "id": "l493cdccc_1db1",
@@ -3483,9 +3483,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "マップの外に出ますがよろしいですか？",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You are about to leave the\nmap. Is that all right?"
  },
  {
   "id": "l493cdccc_1e04",
@@ -3499,9 +3499,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "はい",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "l493cdccc_1e10",
@@ -3515,9 +3515,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "いいえ",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "l493cdccc_42a6",
@@ -3531,9 +3531,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[TALK ]戦闘をやり直します。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK ]Restarting the battle."
  },
  {
   "id": "lfa9dd1c8_1b98",
@@ -3547,9 +3547,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Obtained [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF].\n"
  },
  {
   "id": "lfa9dd1c8_1bf4",
@@ -3563,9 +3563,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Found [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]...\nbut you can't carry any more of this item."
  },
  {
   "id": "lfa9dd1c8_1dd2",
@@ -3579,9 +3579,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "マップの外に出ますがよろしいですか？",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You are about to leave the\nmap. Is that all right?"
  },
  {
   "id": "lfa9dd1c8_1e25",
@@ -3595,9 +3595,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "はい",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "lfa9dd1c8_1e31",
@@ -3611,9 +3611,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "いいえ",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "lfa9dd1c8_42c7",
@@ -3627,9 +3627,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[TALK ]戦闘をやり直します。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK ]Restarting the battle."
  },
  {
   "id": "lfa9dd1c8_4ac5",
@@ -3643,9 +3643,9 @@
   "box": "lbn",
   "speaker": "森の住人",
   "jp": "[TALK 森の住人]こんにちは。\nここは[COL SYS_NAM]ねんどろの森[COL SYS_DEF]です。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK Forest Resident]Hello. This is [COL SYS_NAM]Nendoro Forest[COL SYS_DEF]."
  },
  {
   "id": "lab133e03_1b77",
@@ -3659,9 +3659,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Obtained [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF].\n"
  },
  {
   "id": "lab133e03_1bd3",
@@ -3675,9 +3675,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Found [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]...\nbut you can't carry any more of this item."
  },
  {
   "id": "lab133e03_1db1",
@@ -3691,9 +3691,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "マップの外に出ますがよろしいですか？",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You are about to leave the\nmap. Is that all right?"
  },
  {
   "id": "lab133e03_1e04",
@@ -3707,9 +3707,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "はい",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "lab133e03_1e10",
@@ -3723,9 +3723,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "いいえ",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "lab133e03_42a6",
@@ -3739,9 +3739,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[TALK ]戦闘をやり直します。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK ]Restarting the battle."
  },
  {
   "id": "l2e702c6b_1b77",
@@ -3755,9 +3755,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Obtained [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF].\n"
  },
  {
   "id": "l2e702c6b_1bd3",
@@ -3771,9 +3771,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Found [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]...\nbut you can't carry any more of this item."
  },
  {
   "id": "l2e702c6b_1db1",
@@ -3787,9 +3787,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "マップの外に出ますがよろしいですか？",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You are about to leave the\nmap. Is that all right?"
  },
  {
   "id": "l2e702c6b_1e04",
@@ -3803,9 +3803,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "はい",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "l2e702c6b_1e10",
@@ -3819,9 +3819,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "いいえ",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "l2e702c6b_42a6",
@@ -3835,9 +3835,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[TALK ]戦闘をやり直します。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK ]Restarting the battle."
  },
  {
   "id": "lfb64306a_1b3a",
@@ -3851,9 +3851,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Obtained [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF].\n"
  },
  {
   "id": "lfb64306a_1b96",
@@ -3867,9 +3867,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Found [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]...\nbut you can't carry any more of this item."
  },
  {
   "id": "lfb64306a_1d74",
@@ -3883,9 +3883,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "マップの外に出ますがよろしいですか？",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You are about to leave the\nmap. Is that all right?"
  },
  {
   "id": "lfb64306a_1dc7",
@@ -3899,9 +3899,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "はい",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "lfb64306a_1dd3",
@@ -3915,9 +3915,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "いいえ",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "lfb64306a_4269",
@@ -3931,9 +3931,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[TALK ]戦闘をやり直します。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK ]Restarting the battle."
  },
  {
   "id": "lfb64306a_4f44",
@@ -3947,9 +3947,9 @@
   "box": "lbn",
   "speaker": "ライダー",
   "jp": "[TALK_R ライダー][COL SYS_CHR]サクラ[COL SYS_DEF]がこの奥へ行ったんですね!\nひとりで!",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_R Rider]So [COL SYS_CHR]Sakura[COL SYS_DEF] went deeper\nin here! All alone!"
  },
  {
   "id": "lfb64306a_501f",
@@ -3963,9 +3963,9 @@
   "box": "lbn",
   "speaker": "ハルヒ",
   "jp": "[TALK_L ハルヒ]そうよ。\n早く追いついて、捕まえなきゃ!",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_L Haruhi]That's right. We have to hurry,\ncatch up, and capture her!"
  },
  {
   "id": "lfb64306a_50e1",
@@ -3979,9 +3979,9 @@
   "box": "lbn",
   "speaker": "ライダー",
   "jp": "[TALK_R ライダー]そうですね。\n捕まえるって言い方が気になりますけど、\nとにかく急ぎましょう。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_R Rider]Indeed. The word \"capture\"\ndoes concern me, but let\nus hurry in any case."
  },
  {
   "id": "lfb64306a_51a2",
@@ -3995,9 +3995,9 @@
   "box": "lbn",
   "speaker": "ブラック★ロックシューター",
   "jp": "[TALK_R ブラック★ロックシューター]あの……!\n[COL SYS_NAM]ネガクライ軍団[COL SYS_DEF]っていうのが\nウロウロしているんだから、\nもう少し慎重に行動した方が……",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_R Black★Rock Shooter]Um...! That [COL SYS_NAM]Negakurai Army[COL SYS_DEF] is\nprowling around here, so shouldn't\nwe be a little more careful...?"
  },
  {
   "id": "lfb64306a_52c1",
@@ -4011,9 +4011,9 @@
   "box": "lbn",
   "speaker": "モンスター",
   "jp": "[TALK_L モンスター]オレたちのことを知っているなら\n話は早いぜー!",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_L Monster]If ya know about us, that saves\nus some time!"
  },
  {
   "id": "lfb64306a_533f",
@@ -4027,9 +4027,9 @@
   "box": "lbn",
   "speaker": "ブラック★ロックシューター",
   "jp": "[TALK_R ブラック★ロックシューター]うわ出た!",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_R Black★Rock Shooter]Whoa, there they are!"
  },
  {
   "id": "lfb64306a_5398",
@@ -4043,9 +4043,9 @@
   "box": "lbn",
   "speaker": "モンスター",
   "jp": "[TALK_L モンスター]何しに来たのかは知らないが、\n全力で邪魔してやるぜー!",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_L Monster]Dunno what ya came here for, but\nwe're gonna get in your way with\nall we've got!"
  },
  {
   "id": "lfb64306a_5440",
@@ -4059,9 +4059,9 @@
   "box": "lbn",
   "speaker": "ライダー",
   "jp": "[TALK_R ライダー]こちらこそ、\n全力で排除させていただきます!",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_R Rider]Then allow us to put just as much\neffort into removing you!"
  },
  {
   "id": "l048a1f8c_1b3a",
@@ -4075,9 +4075,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Obtained [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF].\n"
  },
  {
   "id": "l048a1f8c_1b96",
@@ -4091,9 +4091,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Found [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]...\nbut you can't carry any more of this item."
  },
  {
   "id": "l048a1f8c_1d74",
@@ -4107,9 +4107,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "マップの外に出ますがよろしいですか？",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You are about to leave the\nmap. Is that all right?"
  },
  {
   "id": "l048a1f8c_1dc7",
@@ -4123,9 +4123,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "はい",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "l048a1f8c_1dd3",
@@ -4139,9 +4139,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "いいえ",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "l048a1f8c_4269",
@@ -4155,9 +4155,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[TALK ]戦闘をやり直します。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK ]Restarting the battle."
  },
  {
   "id": "l048a1f8c_5192",
@@ -4171,9 +4171,9 @@
   "box": "lbn",
   "speaker": "ブラック★ロックシューター",
   "jp": "[TALK_R ブラック★ロックシューター]あ!　あれは……!",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_R Black★Rock Shooter]Ah! That's...!"
  },
  {
   "id": "l048a1f8c_5293",
@@ -4187,9 +4187,9 @@
   "box": "lbn",
   "speaker": "ハルヒ",
   "jp": "[TALK_R ハルヒ]見つけたわよ、[COL SYS_CHR]間桐桜[COL SYS_DEF]!\nあなたを逮捕します!",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_R Haruhi]Found you, [COL SYS_CHR]Sakura Matou[COL SYS_DEF]! You're\nunder arrest!"
  },
  {
   "id": "l048a1f8c_530e",
@@ -4203,9 +4203,9 @@
   "box": "lbn",
   "speaker": "ライダー",
   "jp": "[TALK_R ライダー]じゃなくて!\nどうしたんですか、[COL SYS_CHR]サクラ[COL SYS_DEF]?\n何故逃げ出したりしたのですか?",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_R Rider]No, she is not! What is the\nmatter, [COL SYS_CHR]Sakura[COL SYS_DEF]? Why did\nyou run away from us?"
  },
  {
   "id": "l048a1f8c_5440",
@@ -4219,9 +4219,9 @@
   "box": "lbn",
   "speaker": "桜",
   "jp": "[TALK_L 桜][COL SYS_CHR]ライダー[COL SYS_DEF]……\nまさか、あなたまで敵に回るとは、\n正直、少しショックよ……。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_L Sakura][COL SYS_CHR]Rider[COL SYS_DEF]... I never thought that even\nyou would turn against me.\nHonestly, I'm a little shocked..."
  },
  {
   "id": "l048a1f8c_54e4",
@@ -4235,9 +4235,9 @@
   "box": "lbn",
   "speaker": "ライダー",
   "jp": "[TALK_R ライダー]どういうことですか?\nいったい何を言っているのです?",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_R Rider]What do you mean? What in the\nworld are you talking about?"
  },
  {
   "id": "l048a1f8c_555d",
@@ -4251,9 +4251,9 @@
   "box": "lbn",
   "speaker": "ブラック★ロックシューター",
   "jp": "[TALK_R ブラック★ロックシューター]細かい話はあとにして、\nひとまず学園に戻らない?\nこの辺りは危険だし……",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_R Black★Rock Shooter]Let's save the details for later.\nWhy don't we head back to the\nacademy for now? It's dangerous\naround here..."
  },
  {
   "id": "l048a1f8c_560f",
@@ -4267,9 +4267,9 @@
   "box": "lbn",
   "speaker": "桜",
   "jp": "[TALK_L 桜]そうやって、チカラずくで[COL SYS_CHR]イリヤ[COL SYS_DEF]ちゃんに\n謝らせようって魂胆なんですね!\nそんな見え透いた手に乗るものですか!",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_L Sakura]So your plan is to force me to\napologize to [COL SYS_CHR]Illya[COL SYS_DEF]-chan like that!\nAs if I would fall for such an\nobvious trick!"
  },
  {
   "id": "l048a1f8c_56eb",
@@ -4283,9 +4283,9 @@
   "box": "lbn",
   "speaker": "桜",
   "jp": "[TALK_L 桜]とにかく!\nあなたたちの指図は受けません!\n謝るにしても、自分のタイミングで\n行きますから、放っておいてください!",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_L Sakura]Anyway! I will not take orders\nfrom you! If I'm going to\napologize, I'll do it in my own\ntime, so please leave me alone!"
  },
  {
   "id": "l048a1f8c_57b2",
@@ -4299,9 +4299,9 @@
   "box": "lbn",
   "speaker": "ライダー",
   "jp": "[TALK_R ライダー]どうしたのですか、[COL SYS_CHR]サクラ[COL SYS_DEF]……!\n落ち着いてください……!",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_R Rider]What has come over you,\n[COL SYS_CHR]Sakura[COL SYS_DEF]...! Please calm down...!"
  },
  {
   "id": "l048a1f8c_585e",
@@ -4315,9 +4315,9 @@
   "box": "lbn",
   "speaker": "ハルヒ",
   "jp": "[TALK_R ハルヒ]わかったわ!\nあなた、あのモンスターに\n操られているのね!",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_R Haruhi]I've got it! You're being\ncontrolled by one of those\nmonsters, aren't you!"
  },
  {
   "id": "l048a1f8c_58e4",
@@ -4331,9 +4331,9 @@
   "box": "lbn",
   "speaker": "ライダー",
   "jp": "[TALK_R ライダー]そんな……!\n[COL SYS_CHR]サクラ[COL SYS_DEF]の体が乗っ取られたなんて……!",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_R Rider]No...! To think that [COL SYS_CHR]Sakura[COL SYS_DEF]'s body\nhas been taken over...!"
  },
  {
   "id": "l048a1f8c_5974",
@@ -4347,9 +4347,9 @@
   "box": "lbn",
   "speaker": "ブラック★ロックシューター",
   "jp": "[TALK_R ブラック★ロックシューター]そ、そうなの、かな……?",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_R Black★Rock Shooter]I-Is that... what it is...?"
  },
  {
   "id": "l048a1f8c_59fe",
@@ -4363,9 +4363,9 @@
   "box": "lbn",
   "speaker": "桜",
   "jp": "[TALK_L 桜]えーっと……?\nそちらこそ、何を言ってるか\n全然わからないんですけど……",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_L Sakura]Ummm...? I have absolutely\nno idea what you're\ntalking about, either..."
  },
  {
   "id": "l3c9c4dda_1b3a",
@@ -4379,9 +4379,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Obtained [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF].\n"
  },
  {
   "id": "l3c9c4dda_1b96",
@@ -4395,9 +4395,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Found [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]...\nbut you can't carry any more of this item."
  },
  {
   "id": "l3c9c4dda_1d74",
@@ -4411,9 +4411,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "マップの外に出ますがよろしいですか？",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You are about to leave the\nmap. Is that all right?"
  },
  {
   "id": "l3c9c4dda_1dc7",
@@ -4427,9 +4427,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "はい",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "l3c9c4dda_1dd3",
@@ -4443,9 +4443,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "いいえ",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "l3c9c4dda_4269",
@@ -4459,9 +4459,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[TALK ]戦闘をやり直します。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK ]Restarting the battle."
  },
  {
   "id": "l3c9c4dda_4f28",
@@ -4475,9 +4475,9 @@
   "box": "lbn",
   "speaker": "桜",
   "jp": "[TALK_L 桜]あの人たち、私にヒドイことを\nしようとしているんです!",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_L Sakura]Those people are trying to do\nsomething terrible to me!"
  },
  {
   "id": "l3c9c4dda_4fc8",
@@ -4491,9 +4491,9 @@
   "box": "lbn",
   "speaker": "レミリア",
   "jp": "[TALK_L レミリア]まさか、ケンカなの?\n信じられない話ね。\n頼むから、他所でやってもらえない?",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_L Remilia]Surely you are not having a fight?\nHow unbelievable. Might I ask you\nto do that somewhere else?"
  },
  {
   "id": "l3c9c4dda_50d6",
@@ -4507,9 +4507,9 @@
   "box": "lbn",
   "speaker": "ハルヒ",
   "jp": "[TALK_R ハルヒ]わかったわ。\nあなたも、あのモンスターに\n操られているのね!",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_R Haruhi]I've got it. You're being controlled\nby one of those monsters too,\naren't you!"
  },
  {
   "id": "l3c9c4dda_5158",
@@ -4523,9 +4523,9 @@
   "box": "lbn",
   "speaker": "レミリア",
   "jp": "[TALK_L レミリア]な、何を言っているの?\n話が見えないんだけど?",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_L Remilia]Wh-What are you talking\nabout? I haven't the faintest\nidea what you mean."
  },
  {
   "id": "l3c9c4dda_51ea",
@@ -4539,9 +4539,9 @@
   "box": "lbn",
   "speaker": "ハルヒ",
   "jp": "[TALK_R ハルヒ]はぁ～～～……。仕方ないわね。\nこうなったら、戦うしかないか。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_R Haruhi]Haaaaah... Oh well. If it's come to\nthis, we'll just have to fight."
  },
  {
   "id": "l3c9c4dda_5291",
@@ -4555,9 +4555,9 @@
   "box": "lbn",
   "speaker": "ライダー",
   "jp": "[TALK_R ライダー]わかりました!\n[COL SYS_CHR]サクラ[COL SYS_DEF]を救い出すために!",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_R Rider]Understood! To rescue [COL SYS_CHR]Sakura[COL SYS_DEF]!"
  },
  {
   "id": "l3c9c4dda_531b",
@@ -4571,9 +4571,9 @@
   "box": "lbn",
   "speaker": "レミリア",
   "jp": "[TALK_L レミリア]よくわからないけど、\nどうやら戦いを挑まれたようね。\nいいわよ。相手してあげる。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_L Remilia]I don't quite understand,\nbut it seems I have been\nchallenged to a fight. Very\nwell. I shall indulge you."
  },
  {
   "id": "l3c9c4dda_53f7",
@@ -4587,9 +4587,9 @@
   "box": "lbn",
   "speaker": "桜",
   "jp": "[TALK_L 桜]どうしてこんな展開に……!?\nでも、こうなったら、後へは退けません!",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_L Sakura]How did it turn into\nthis...!? But now that it\nhas, I can't back down!"
  },
  {
   "id": "lfced7f52_1b3a",
@@ -4603,9 +4603,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Obtained [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF].\n"
  },
  {
   "id": "lfced7f52_1b96",
@@ -4619,9 +4619,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Found [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]...\nbut you can't carry any more of this item."
  },
  {
   "id": "lfced7f52_1d74",
@@ -4635,9 +4635,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "マップの外に出ますがよろしいですか？",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You are about to leave the\nmap. Is that all right?"
  },
  {
   "id": "lfced7f52_1dc7",
@@ -4651,9 +4651,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "はい",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "lfced7f52_1dd3",
@@ -4667,9 +4667,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "いいえ",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "lfced7f52_4269",
@@ -4683,9 +4683,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[TALK ]戦闘をやり直します。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK ]Restarting the battle."
  },
  {
   "id": "lfced7f52_55c1",
@@ -4699,9 +4699,9 @@
   "box": "lbn",
   "speaker": "ライダー",
   "jp": "[TALK_R ライダー]さあ、[COL SYS_CHR]サクラ[COL SYS_DEF]の体から出てきなさい!\n卑怯者の[COL SYS_NAM]ネガクライ軍団[COL SYS_DEF]!",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_R Rider]Now, come out of [COL SYS_CHR]Sakura[COL SYS_DEF]'s\nbody! You cowards of the\n[COL SYS_NAM]Negakurai Army[COL SYS_DEF]!"
  },
  {
   "id": "lfced7f52_56ea",
@@ -4715,9 +4715,9 @@
   "box": "lbn",
   "speaker": "桜",
   "jp": "[TALK_L 桜]出てくるって……。\n本当に何を言っているの?",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_L Sakura]Come out...? What on earth are\nyou talking about?"
  },
  {
   "id": "lfced7f52_5759",
@@ -4731,9 +4731,9 @@
   "box": "lbn",
   "speaker": "ブラック★ロックシューター",
   "jp": "[TALK_R ブラック★ロックシューター]あれ……?\nもしかして、[COL SYS_CHR]レミリア[COL SYS_DEF]も変化なし?",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_R Black★Rock Shooter]Huh...? Nothing's changed with\n[COL SYS_CHR]Remilia[COL SYS_DEF] either?"
  },
  {
   "id": "lfced7f52_57f2",
@@ -4747,9 +4747,9 @@
   "box": "lbn",
   "speaker": "レミリア",
   "jp": "[TALK_L レミリア]何が出てくれば満足なの?\n貴方たちが無くした\n頭のネジかしら?",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_L Remilia]And what would have to come\nout to satisfy you? Perhaps the\nscrews you lost from your heads?"
  },
  {
   "id": "lfced7f52_589a",
@@ -4763,9 +4763,9 @@
   "box": "lbn",
   "speaker": "ブラック★ロックシューター",
   "jp": "[TALK_R ブラック★ロックシューター]もしかして、わたしたち\n勘違いしちゃったの!?",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_R Black★Rock Shooter]Don't tell me we had\nthe wrong idea!?"
  },
  {
   "id": "lfced7f52_5938",
@@ -4779,9 +4779,9 @@
   "box": "lbn",
   "speaker": "ハルヒ",
   "jp": "[TALK_R ハルヒ]だったら、[COL SYS_CHR]桜[COL SYS_DEF]。どうしてあなたは\n逃げ出したりなんかしたの?",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_R Haruhi]Then why did you go and run\naway, [COL SYS_CHR]Sakura[COL SYS_DEF]?"
  },
  {
   "id": "lfced7f52_59dc",
@@ -4795,9 +4795,9 @@
   "box": "lbn",
   "speaker": "桜",
   "jp": "[TALK_L 桜]あなたたち、本当に[COL SYS_CHR]イリヤ[COL SYS_DEF]ちゃんに頼まれて\n追いかけて来たんじゃないんですか……?",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_L Sakura]You mean [COL SYS_CHR]Illya[COL SYS_DEF]-chan\nreally didn't ask you to\ncome chasing after me...?"
  },
  {
   "id": "lfced7f52_5a89",
@@ -4811,9 +4811,9 @@
   "box": "lbn",
   "speaker": "ライダー",
   "jp": "[TALK_R ライダー]別に、[COL SYS_CHR]イリヤ[COL SYS_DEF]に頼まれたわけでは……。\nというか[COL SYS_CHR]サクラ[COL SYS_DEF]、[COL SYS_CHR]イリヤ[COL SYS_DEF]に何かしたのですか?",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_R Rider]No, [COL SYS_CHR]Illya[COL SYS_DEF] never asked us\nto... Wait, [COL SYS_CHR]Sakura[COL SYS_DEF], did you\ndo something to [COL SYS_CHR]Illya[COL SYS_DEF]?"
  },
  {
   "id": "lfced7f52_5b73",
@@ -4827,9 +4827,9 @@
   "box": "lbn",
   "speaker": "桜",
   "jp": "[TALK_L 桜]え!?\nそれは、その……",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_L Sakura]Huh!? Well, um..."
  },
  {
   "id": "lfced7f52_5bb0",
@@ -4843,9 +4843,9 @@
   "box": "lbn",
   "speaker": "ブラック★ロックシューター",
   "jp": "[TALK_R ブラック★ロックシューター]まさか、[COL SYS_CHR]イリヤ[COL SYS_DEF]が倒れていたのは、\n空腹が原因ではなく、\n[COL SYS_CHR]桜[COL SYS_DEF]に襲われたから、とか……!",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_R Black★Rock Shooter]Wait, what if [COL SYS_CHR]Illya[COL SYS_DEF] didn't collapse\nfrom hunger after all!? What if\n[COL SYS_CHR]Sakura[COL SYS_DEF] attacked her...!?"
  },
  {
   "id": "lfced7f52_5c9f",
@@ -4859,9 +4859,9 @@
   "box": "lbn",
   "speaker": "桜",
   "jp": "[TALK_L 桜]ち、違います!!!\nわたしはつまみ食いをしちゃっただけです!",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_L Sakura]N-No, that's not it!!! I only had a\nlittle taste!"
  },
  {
   "id": "lfced7f52_5d41",
@@ -4875,9 +4875,9 @@
   "box": "lbn",
   "speaker": "ライダー",
   "jp": "[TALK_R ライダー]つまみ食い!?",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_R Rider]A little taste!?"
  },
  {
   "id": "lfced7f52_5d7d",
@@ -4891,9 +4891,9 @@
   "box": "lbn",
   "speaker": "桜",
   "jp": "[TALK_L 桜]え!?　その……。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_L Sakura]Huh!? Um..."
  },
  {
   "id": "lfced7f52_5db6",
@@ -4907,9 +4907,9 @@
   "box": "lbn",
   "speaker": "桜",
   "jp": "[TALK_L 桜]偶然、[COL SYS_CHR]イリヤ[COL SYS_DEF]ちゃんが隠していたケーキを\n見つけたので、一口味見をしてみたところ、\nとても美味しかったので、つい……",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_L Sakura]I happened to find a cake that\n[COL SYS_CHR]Illya[COL SYS_DEF]-chan had hidden, so I tried\none bite. It was so delicious that,\nbefore I knew it..."
  },
  {
   "id": "lfced7f52_5ed4",
@@ -4923,9 +4923,9 @@
   "box": "lbn",
   "speaker": "桜",
   "jp": "[TALK_L 桜]全部食べてしまいまして。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_L Sakura]I had eaten the whole thing."
  },
  {
   "id": "lfced7f52_5f20",
@@ -4939,9 +4939,9 @@
   "box": "lbn",
   "speaker": "ブラック★ロックシューター",
   "jp": "[TALK_R ブラック★ロックシューター]それはもう、つまみ食いじゃないよ!",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_R Black★Rock Shooter]That's way more\nthan a little taste!"
  },
  {
   "id": "lfced7f52_5fae",
@@ -4955,9 +4955,9 @@
   "box": "lbn",
   "speaker": "ハルヒ",
   "jp": "[TALK_R ハルヒ]それがバレて、追われてたと思ってたのね。\nとんだ勘違いじゃない……",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_R Haruhi]So you thought she'd found out\nand we were after you. Talk\nabout having the wrong idea..."
  },
  {
   "id": "lfced7f52_6034",
@@ -4971,9 +4971,9 @@
   "box": "lbn",
   "speaker": "桜",
   "jp": "[TALK_L 桜]でも、空腹で行き倒れてたって言ってたし、\nわたしのせいかなって……",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_L Sakura]But you said she'd collapsed\nfrom hunger, so I thought it might\nbe my fault..."
  },
  {
   "id": "lfced7f52_60bd",
@@ -4987,9 +4987,9 @@
   "box": "lbn",
   "speaker": "レミリア",
   "jp": "[TALK_L レミリア]そんなくだらないことに、\nこの私が巻き込まれたってわけね……。\n予想外の展開で、逆に驚いたわ。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_L Remilia]So I was dragged into\nsomething so trivial... I must\nsay, the sheer pettiness of\nit took me quite by surprise."
  },
  {
   "id": "lfced7f52_616e",
@@ -5003,9 +5003,9 @@
   "box": "lbn",
   "speaker": "桜",
   "jp": "[TALK_L 桜]ご、ごめんなさい……!",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_L Sakura]I-I'm sorry...!"
  },
  {
   "id": "lfced7f52_61ac",
@@ -5019,9 +5019,9 @@
   "box": "lbn",
   "speaker": "レミリア",
   "jp": "[TALK_L レミリア]これ以上つまみ食いの話なんて聞きたくも\nないし、悪いと思っているのなら、\n早くどこかへ行って欲しいんだけど。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_L Remilia]I have no wish to hear another\nword about your \"little taste.\" If\nyou're truly sorry, kindly go\nelsewhere at once."
  },
  {
   "id": "lfced7f52_6272",
@@ -5035,9 +5035,9 @@
   "box": "lbn",
   "speaker": "ライダー",
   "jp": "[TALK_L ライダー]わ、わかりました!",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_L Rider]U-Understood!"
  },
  {
   "id": "l41cd3faf_1b3a",
@@ -5051,9 +5051,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Obtained [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF].\n"
  },
  {
   "id": "l41cd3faf_1b96",
@@ -5067,9 +5067,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Found [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]...\nbut you can't carry any more of this item."
  },
  {
   "id": "l41cd3faf_1d74",
@@ -5083,9 +5083,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "マップの外に出ますがよろしいですか？",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You are about to leave the\nmap. Is that all right?"
  },
  {
   "id": "l41cd3faf_1dc7",
@@ -5099,9 +5099,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "はい",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "l41cd3faf_1dd3",
@@ -5115,9 +5115,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "いいえ",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "l41cd3faf_4269",
@@ -5131,9 +5131,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[TALK ]戦闘をやり直します。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK ]Restarting the battle."
  },
  {
   "id": "l41cd3faf_5056",
@@ -5147,9 +5147,9 @@
   "box": "lbn",
   "speaker": "桜",
   "jp": "[TALK_R 桜]と、いうわけです。\nお騒がせしてすみませんでした。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_R Sakura]So, that's what happened. I'm\nsorry for all the trouble I caused."
  },
  {
   "id": "l41cd3faf_5172",
@@ -5163,9 +5163,9 @@
   "box": "lbn",
   "speaker": "ミルヒ",
   "jp": "[TALK_L ミルヒ][COL SYS_CHR]イリヤ[COL SYS_DEF]さんなら食事をして、\nまたお休みになっていますから\nもう大丈夫ですよ。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_L Millhi][COL SYS_CHR]Illya[COL SYS_DEF]-san has had a meal\nand is resting again, so\nshe'll be just fine now."
  },
  {
   "id": "l41cd3faf_525c",
@@ -5179,9 +5179,9 @@
   "box": "lbn",
   "speaker": "ぐま子",
   "jp": "[TALK_L ぐま子]じゃあ、[COL SYS_CHR]イリヤ[COL SYS_DEF]ちゃんの目が覚めたら、\n謝って仲直りぐまね。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_L Gumako]Then when [COL SYS_CHR]Illya[COL SYS_DEF]-chan\nwakes up, you can say\nsorry and make up, guma."
  },
  {
   "id": "l41cd3faf_5302",
@@ -5195,9 +5195,9 @@
   "box": "lbn",
   "speaker": "アルフ",
   "jp": "[TALK_R アルフ]ちょっと待ちなよ。\n[COL SYS_CHR]イリヤ[COL SYS_DEF]はまだ、気がついてないんだろ?\nケーキを食べられちゃったことにさ。\nだったら―――",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_R Arf]Hang on a sec. [COL SYS_CHR]Illya[COL SYS_DEF] hasn't\nnoticed yet, right? That\nsomebody ate her cake, I mean. In\nthat case--"
  },
  {
   "id": "l41cd3faf_5411",
@@ -5211,9 +5211,9 @@
   "box": "lbn",
   "speaker": "ハルヒ",
   "jp": "[TALK_L ハルヒ]そっか……。\n[COL SYS_CHR]イリヤ[COL SYS_DEF]の目が覚める前に、\n同じケーキを用意すればいいってことよね!",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_L Haruhi]Oh, I see... We just have to\nget the same cake ready\nbefore [COL SYS_CHR]Illya[COL SYS_DEF] wakes up!"
  },
  {
   "id": "l41cd3faf_54d4",
@@ -5227,9 +5227,9 @@
   "box": "lbn",
   "speaker": "ブラック★ロックシューター",
   "jp": "[TALK_R ブラック★ロックシューター]なんかそれ、ズルくないかな?",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_R Black★Rock Shooter]Isn't that kind of sneaky?"
  },
  {
   "id": "l41cd3faf_555a",
@@ -5243,9 +5243,9 @@
   "box": "lbn",
   "speaker": "桜",
   "jp": "[TALK_R 桜]そうですね。確かにズルイです。\nでも、わたし、作ります!",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_R Sakura]You're right. It certainly is sneaky.\nBut I'm going to make one!"
  },
  {
   "id": "l41cd3faf_55c9",
@@ -5259,9 +5259,9 @@
   "box": "lbn",
   "speaker": "桜",
   "jp": "[TALK_R 桜]同じケーキを作って、そして、\n[COL SYS_CHR]イリヤ[COL SYS_DEF]ちゃんにちゃんと謝ります!",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_R Sakura]I'll make the same cake,\nand then I'll give [COL SYS_CHR]Illya[COL SYS_DEF]-chan\na proper apology!"
  },
  {
   "id": "l41cd3faf_565b",
@@ -5275,9 +5275,9 @@
   "box": "lbn",
   "speaker": "ライダー",
   "jp": "[TALK_L ライダー]エライですね、[COL SYS_CHR]サクラ[COL SYS_DEF]。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_L Rider]That is very good of you, [COL SYS_CHR]Sakura[COL SYS_DEF]."
  },
  {
   "id": "l263ab174_1b3a",
@@ -5291,9 +5291,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を手に入れました。\n",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Obtained [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF].\n"
  },
  {
   "id": "l263ab174_1b96",
@@ -5307,9 +5307,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]を見つけました。\n…しかし、このアイテムはもう持ち切れません。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Found [COL SYS_NAM][STR TREASURE_NAME][COL SYS_DEF]...\nbut you can't carry any more of this item."
  },
  {
   "id": "l263ab174_1d74",
@@ -5323,9 +5323,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "マップの外に出ますがよろしいですか？",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You are about to leave the\nmap. Is that all right?"
  },
  {
   "id": "l263ab174_1dc7",
@@ -5339,9 +5339,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "はい",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "l263ab174_1dd3",
@@ -5355,9 +5355,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "いいえ",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "l263ab174_4269",
@@ -5371,9 +5371,9 @@
   "box": "lbn",
   "speaker": "",
   "jp": "[TALK ]戦闘をやり直します。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK ]Restarting the battle."
  },
  {
   "id": "l263ab174_4ecc",
@@ -5387,9 +5387,9 @@
   "box": "lbn",
   "speaker": "ミルヒ",
   "jp": "[TALK_R ミルヒ]じゃあ、[COL SYS_CHR]ぐま子[COL SYS_DEF]さん、[COL SYS_CHR]ハルヒ[COL SYS_DEF]さん、[COL SYS_CHR]有希[COL SYS_DEF]さん、\nあとは[COL SYS_CHR]ブラック★ロックシューター[COL SYS_DEF]さん、\nお手伝いをお願いします。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_R Millhi]Then [COL SYS_CHR]Gumako[COL SYS_DEF]-san, [COL SYS_CHR]Haruhi[COL SYS_DEF]-san,\n[COL SYS_CHR]Yuki[COL SYS_DEF]-san, and also [COL SYS_CHR]Black★Rock\nShooter[COL SYS_DEF]-san, please help us out."
  },
  {
   "id": "l263ab174_5046",
@@ -5403,9 +5403,9 @@
   "box": "lbn",
   "speaker": "ハルヒ",
   "jp": "[TALK_L ハルヒ]任せなさい!\n腕によりをかけて、すっごぉぉいのを\n作ってあげるから!",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_L Haruhi]Leave it to me! I'll use every bit\nof my skill and make you\nsomething amaaazing!"
  },
  {
   "id": "l263ab174_5107",
@@ -5419,9 +5419,9 @@
   "box": "lbn",
   "speaker": "長門",
   "jp": "[TALK_L 長門]了解。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_L Nagato]Understood."
  },
  {
   "id": "l263ab174_516a",
@@ -5435,9 +5435,9 @@
   "box": "lbn",
   "speaker": "ブラック★ロックシューター",
   "jp": "[TALK_R ブラック★ロックシューター]なんだか、ちょっと不安だな……。\n目を離さないようにしよう……。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_R Black★Rock Shooter]I'm kind of worried about this... I'd\nbetter not take my eyes off her..."
  },
  {
   "id": "l263ab174_521d",
@@ -5451,9 +5451,9 @@
   "box": "lbn",
   "speaker": "ハルヒ",
   "jp": "[TALK_L ハルヒ]ん?　何?\nどうかした?",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_L Haruhi]Hm? What? Is something wrong?"
  },
  {
   "id": "l263ab174_5270",
@@ -5467,9 +5467,9 @@
   "box": "lbn",
   "speaker": "ルイズ",
   "jp": "[TALK_L ルイズ]じゃあ、早速出発しましょ!",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_L Louise]Then let's get going right away!"
  },
  {
   "id": "l263ab174_5318",
@@ -5483,8 +5483,8 @@
   "box": "lbn",
   "speaker": "桜",
   "jp": "[TALK_R 桜]ありがとうございます。\n[COL SYS_CHR]ルイズ[COL SYS_DEF]さん。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[TALK_R Sakura]Thank you very much, [COL SYS_CHR]Louise[COL SYS_DEF]-san."
  }
 ]

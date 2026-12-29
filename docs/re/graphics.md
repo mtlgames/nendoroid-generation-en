@@ -1,5 +1,14 @@
 # Graphics-Text Survey (Phase 1)
 
+**State (phase 6):** 46 of the 48 textures are redrawn in English. g0426 (title logo) and g0004 (brand logo) are kept, see
+`gfx/keep.tsv`. `python -X utf8 tools/gfx.py check` proves it; its docstring explains the files in `gfx/`.
+
+**`.ana` sprite records (verified in PPSSPP by moving sprites):** `@ANA` files cut a texture into sprites. Each record
+is 0x60 bytes: u32 texture, 0, two flags; then floats u0 v0 u1 v1 at +0x10, x y at +0x20, half width and height at
++0x30, x y again at +0x38, scale at +0x40. The origin is the screen centre with y up. Both copies of x y have to move.
+The same texture can sit in several `.ana` files, and a copy may lack some of its sprites (g0385: menu.ana has sprites
+that shop.ana doesn't), so `gfx.move_sprites` skips what a copy doesn't have. Code: `tools/ana.py`.
+
 Exhaustive static survey of all image and video assets across the ISO, `DATAPACK.KPD`, all 451 nested `.kpd` archives, and all 11 DLC packs (`rom/ULJS00441/DlcPack_01..11.EDAT`).
 
 - **Total GIM occurrences scanned (excl. 3D `.gmo`):** 2,635 across 437 unique GIMs.

@@ -12,27 +12,27 @@ command	px	116	work/qa/marker/tour/main_menu.png	1 x0-87 at 0.75x once tab label
 help	px	592	work/qa/marker/tour/item_menu.png	1 x12-468 at 0.75x
 popup	px	300	work/qa/marker/tour/dlc_list.png	4 x86-394 in modal
 reset	px	248	work/qa/marker/detail/option_menu_05.png	2 x142-337 at 0.75x
-option	px	126	work/qa/marker/tour/option_menu.png	1 x2-97 at 0.75x once tab labels are centred by width (docs/polish.md)
+option	px	131	work/qa/marker/tour/option_menu.png	1 x0-98 at 0.75x once tab labels are centred by width (docs/polish.md)
 setting	px	64	work/qa/marker/tour/option_menu.png	1 x172-230 at 0.875x
 time	px	210	work/qa/marker/tour/main_menu.png	1 x12-180 at 0.75x
 gold	px	148	work/qa/marker/tour/main_menu.png	1 x350-468 at 0.75x right aligned
 stat	px	50	work/qa/marker/tour/obeya_equip.png	1 x336-373 before digits at 0.75x
 attribute	px	110	work/qa/marker/tour/char_menu.png	1 x316-418 before next level count at 0.875x
 trait	px	286	work/qa/marker/tour/char_menu.png	1 x222-442 at 0.75x including name
-talent	px	150	work/qa/marker/tour/char_menu.png	1 right half of trait x332-442 at 0.75x
+talent	px	183	work/qa/marker/tour/char_menu.png	1 right half of trait x332-442 at 0.75x, squeezed when over 150 px (docs/polish.md)
 talent-info	px	286	work/qa/marker/tour/char_menu.png	2 x222-442 below trait at 0.75x
 name	px	220	work/qa/marker/tour/char_menu.png	1 x22-190 at 0.75x
 member	px	188	work/qa/marker/tour/obeya_members.png	1 x28-176 at 0.75x
 party	px	184	work/qa/marker/tour/battle_cmd.png	1 x336-478 at 0.75x
 room-name	px	192	work/qa/marker/tour/ndch_room.png	1 x300-462 at 0.8125x
 battle-name	px	210	work/qa/marker/detail/battle_result_00.png	1 x26-236 above quote
-item	px	200	work/qa/marker/tour/item_menu.png	1 x44-200 before count at 0.75x
-gear	px	192	work/qa/marker/tour/obeya_equip.png	1 x36-184 at 0.75x
-stock	px	208	work/qa/marker/tour/shop_buy.png	1 x45-205 before price at 0.75x
+item	px	202	work/qa/marker/tour/item_menu.png	1 x44-200 before count at 0.75x
+gear	px	218	work/qa/marker/tour/obeya_equip.png	1 x36-199 at 0.75x, window ends at x203
+stock	px	218	work/qa/marker/tour/shop_buy.png	1 x45-208 at 0.75x; a five-digit price starts at about x206
 count	px	56	work/qa/marker/tour/shop_buy.png	1 x166-209 and 214-257 at 0.75x
 price	px	72	work/qa/marker/tour/shop_buy.png	1 x202-258 right aligned at 0.75x
 effect	px	175	work/qa/marker/detail/obeya_equip_01.png	1 x344-475 at 0.75x
-skill	px	158	work/qa/marker/detail/char_menu_01.png	1 x295-416 before costs at 0.75x
+skill	px	186	work/qa/marker/detail/char_menu_01.png	1 x295-416 before costs at 0.75x, squeezed when over 158 px (docs/polish.md)
 technique	px	242	work/qa/marker/detail/battle_cmd_01.png	1 x8-257 before scrollbar
 skill-info	px	270	work/qa/marker/detail/battle_cmd_01.png	3 x8-282 at 1x
 area	px	268	work/qa/marker/tour/field_school.png	2 x10-230 centered at 0.8125x
@@ -43,10 +43,10 @@ objective	px	236	work/qa/marker/tour/obeya_mission.png	2 x277-459 at 0.75x
 field	px	58	work/qa/marker/tour/obeya_mission.png	1 x276-320 at 0.75x, value starts at x322
 value	px	180	work/qa/marker/tour/obeya_mission.png	1 x322-458 at 0.75x, rule ends at x460
 battle	px	124	work/qa/marker/tour/battle_cmd.png	1 x76-172 at 0.75x
-target	px	192	work/qa/marker/detail/battle_cmd_02.png	1 x330-478 right aligned at 0.75x
+target	px	206	work/qa/marker/detail/battle_cmd_02.png	1 x323-478 right aligned at 0.75x, over the left end of its strip
 battle-quote	px	400	work/qa/marker/detail/battle_result_00.png	3 x40-445
 result	px	352	work/qa/marker/detail/battle_result_01.png	1 x56-410 before cursor
-loot	px	152	work/qa/marker/detail/battle_result_02.png	1 x145-300 before count
+loot	px	203	work/qa/marker/detail/battle_result_02.png	1 x145-300 before count, once drawn at 0.75x (docs/polish.md)
 dance	px	186	work/qa/marker/tour/dance_menu.png	1 x34-180 at 0.75x
 track	px	220	work/qa/marker/tour/dance_menu.png	1 x23-191 at 0.75x
 score	px	100	work/qa/marker/tour/dance_menu.png	1 x23-98 before score at 0.75x
@@ -56,7 +56,7 @@ room	px	100	work/qa/marker/tour/ndch_room.png	1 x26-126 centered
 room-talk	px	264	work/qa/marker/detail/room-talk.png	2 x128-392
 pack	px	232	work/qa/marker/detail/dlc_list_00.png	1 x26-206 at 0.75x
 pack-info	px	264	work/qa/marker/detail/dlc_list_00.png	4 x256-460 at 0.75x
-credits	px	364	work/qa/marker/tour/staffroll.png	1 x14-466 up to 1.2x
+credits	px	560	work/qa/marker/tour/staffroll.png	1 x14-466, size per line chosen by tools/credits.py
 firmware	px	380	work/qa/marker/tour/data_install.png	6 x40-440 PSP dialog
 title	px	284	work/qa/marker/detail/load_menu_00.png	1 x180-466 PSP title
 save-label	px	284	work/qa/marker/detail/load_menu_00.png	1 x175-466 PSP subtitle

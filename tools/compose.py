@@ -25,6 +25,9 @@ TAIL = re.compile(r"(?:[\n 　]*\[PAGE\])?\n*\Z")
 CENTRED = re.compile(r"(\n*)[ 　]{4,}")
 # Rows whose address is also built in code (HI16/LO16): they stay in their original slot, so bytes count.
 PINNED = {0x21bc7c, 0x21bcf0, 0x21bd28, 0x21bfe4, 0x21bfac, 0x21c754, 0x21c740, 0x21c720}
+# Rows allowed more room than their box, {id: (px, lines)}: Jeweled Sword Zelretch is kept in full and phase 7 draws it
+# squeezed (docs/polish.md); one copyright line takes two lines, which the staff roll draws and spaces correctly.
+ROOMIER = {"mf423b4dd_1e0": (220, 1), "m90740923_3c0": (560, 2)}
 # Widest value each variable can draw, in font units.
 VARIABLES = {
     "CHARA_NAME": 184, "CHARACTER": 184, "CHARA": 184, "ITEM_NAME": 170, "TREASURE_NAME": 170, "GOODS": 90,
@@ -148,7 +151,8 @@ def box(row):
     if high == 1:
         wide = max(wide, max(jp_width(line) for line in body(row).split("\n")))
         high = max(high, body(row).count("\n") + 1)
-    return wide, high
+    more = ROOMIER.get(row["id"], (0, 0))
+    return max(wide, more[0]), max(high, more[1])
 
 
 def _fill(words, limit):
@@ -199,13 +203,23 @@ def build(row, text):
     text = text.strip("\n")
     wide, high = box(row)
     if centred := CENTRED.match(rest):
-        pad = " " * max(0, int((wide - width(text)) / 2 // widths()[" "]))
+        first, *more = text.split("\n")
+        across = max(map(width, more)) if more else wide  # a credit's first line is centred over the ones below it
+        pad = " " * max(0, int((across - width(first)) / 2 // widths()[" "]))
         return tag(row) + centred[1] + pad + text + tail
     if high > 1:
         text = "\n".join(wrap(part, wide) for part in text.split("\n"))
+    if in_help_bar(row):
+        text = text.replace("\n", " \n")
     if bare(text) and not bare(body(row)):
         text += " "
     return tag(row) + text + tail
+
+
+def in_help_bar(row):
+    """The menus' bottom bar draws a text's lines end to end on one row, so each join keeps a space and the whole
+    text has to fit the `help` width; a battle window shows the same text on separate lines."""
+    return "help" in windows.groups(row)
 
 
 def bare(text):
@@ -217,7 +231,7 @@ def bare(text):
 def plain(row, stored):
     r"""Prose with only the forced breaks left, as `\n`."""
     text = stored[len(tag(row)):] if stored.startswith(tag(row)) else stored
-    text = text[:TAIL.search(text).start()].strip("\n")
+    text = text[:TAIL.search(text).start()].strip("\n").replace(" \n", "\n")
     if CENTRED.match(body_raw(row)) or bare(text.strip(" ")):
         text = text.strip(" ")
     joined = text.replace("\n", " ")
