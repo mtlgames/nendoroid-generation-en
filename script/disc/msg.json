@@ -4806,9 +4806,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "たたかう",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Fight"
  },
  {
   "id": "m69e17f24_30",
@@ -4823,9 +4823,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "にげる",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Run"
  },
  {
   "id": "m69e17f24_40",
@@ -4840,9 +4840,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "合体技",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Union Skills"
  },
  {
   "id": "m69e17f24_50",
@@ -4857,9 +4857,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "スキル技",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Skills"
  },
  {
   "id": "m69e17f24_60",
@@ -4874,9 +4874,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "固有技",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Unique Skill"
  },
  {
   "id": "m69e17f24_70",
@@ -4891,9 +4891,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "集中攻撃",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Focus Attack"
  },
  {
   "id": "m69e17f24_80",
@@ -4908,9 +4908,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "アイテム",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Items"
  },
  {
   "id": "m69e17f24_90",
@@ -4925,9 +4925,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "防御",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Defend"
  },
  {
   "id": "m69e17f24_a0",
@@ -4942,9 +4942,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ためる",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Charge"
  },
  {
   "id": "mf8c3e138_20",
@@ -4959,9 +4959,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "[STR ITEM_NAME]",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[STR ITEM_NAME]"
  },
  {
   "id": "mf8c3e138_30",
@@ -4976,9 +4976,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "[STR CHARACTER]は、",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[STR CHARACTER] "
  },
  {
   "id": "mf8c3e138_40",
@@ -4993,9 +4993,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "「[STR SKILL_NAME]」を習得した!",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "learned \"[STR SKILL_NAME]\"!"
  },
  {
   "id": "mf8c3e138_50",
@@ -5010,9 +5010,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "「[STR SKILL_NAME]」がLv[NUM LEVEL]になった!",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"[STR SKILL_NAME]\" is now Lv [NUM LEVEL]!"
  },
  {
   "id": "mf8c3e138_60",
@@ -5027,9 +5027,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "HP:[NUM HP_BEFORE]→[COL SYS_GRE][NUM HP_AFTER][COL SYS_DEF]",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "HP: [NUM HP_BEFORE]→[COL SYS_GRE][NUM HP_AFTER][COL SYS_DEF]"
  },
  {
   "id": "mf8c3e138_70",
@@ -5044,9 +5044,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "HP:[NUM HP_BEFORE]→[NUM HP_AFTER]",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "HP: [NUM HP_BEFORE]→[NUM HP_AFTER]"
  },
  {
   "id": "mf8c3e138_80",
@@ -5061,9 +5061,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "力:[NUM STR_BEFORE]→[COL SYS_GRE][NUM STR_AFTER][COL SYS_DEF]",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Strength: [NUM STR_BEFORE]→[COL SYS_GRE][NUM STR_AFTER][COL SYS_DEF]"
  },
  {
   "id": "mf8c3e138_90",
@@ -5078,9 +5078,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "力:[NUM STR_BEFORE]→[NUM STR_AFTER]",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Strength: [NUM STR_BEFORE]→[NUM STR_AFTER]"
  },
  {
   "id": "mf8c3e138_a0",
@@ -5095,9 +5095,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "可愛さ:[NUM CUTE_BEFORE]→[COL SYS_GRE][NUM CUTE_AFTER][COL SYS_DEF]",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Cuteness: [NUM CUTE_BEFORE]→[COL SYS_GRE][NUM CUTE_AFTER][COL SYS_DEF]"
  },
  {
   "id": "mf8c3e138_b0",
@@ -5112,9 +5112,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "可愛さ:[NUM CUTE_BEFORE]→[NUM CUTE_AFTER]",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Cuteness: [NUM CUTE_BEFORE]→[NUM CUTE_AFTER]"
  },
  {
   "id": "mf8c3e138_c0",
@@ -5129,9 +5129,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "頑丈さ:[NUM VIT_BEFORE]→[COL SYS_GRE][NUM VIT_AFTER][COL SYS_DEF]",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Vitality: [NUM VIT_BEFORE]→[COL SYS_GRE][NUM VIT_AFTER][COL SYS_DEF]"
  },
  {
   "id": "mf8c3e138_d0",
@@ -5146,9 +5146,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "頑丈さ:[NUM VIT_BEFORE]→[NUM VIT_AFTER]",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Vitality: [NUM VIT_BEFORE]→[NUM VIT_AFTER]"
  },
  {
   "id": "mf8c3e138_e0",
@@ -5163,9 +5163,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "素早さ:[NUM AGI_BEFORE]→[COL SYS_GRE][NUM AGI_AFTER][COL SYS_DEF]",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Agility: [NUM AGI_BEFORE]→[COL SYS_GRE][NUM AGI_AFTER][COL SYS_DEF]"
  },
  {
   "id": "mf8c3e138_f0",
@@ -5180,9 +5180,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "素早さ:[NUM AGI_BEFORE]→[NUM AGI_AFTER]",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Agility: [NUM AGI_BEFORE]→[NUM AGI_AFTER]"
  },
  {
   "id": "mf8c3e138_100",
@@ -5197,9 +5197,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "心:[NUM MIND_BEFORE]→[COL SYS_GRE][NUM MIND_AFTER][COL SYS_DEF]",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Mind: [NUM MIND_BEFORE]→[COL SYS_GRE][NUM MIND_AFTER][COL SYS_DEF]"
  },
  {
   "id": "mf8c3e138_110",
@@ -5214,9 +5214,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "心:[NUM MIND_BEFORE]→[NUM MIND_AFTER]",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Mind: [NUM MIND_BEFORE]→[NUM MIND_AFTER]"
  },
  {
   "id": "mf8c3e138_120",
@@ -5231,9 +5231,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "運:[NUM LUCK_BEFORE]→[COL SYS_GRE][NUM LUCK_AFTER][COL SYS_DEF]",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Luck: [NUM LUCK_BEFORE]→[COL SYS_GRE][NUM LUCK_AFTER][COL SYS_DEF]"
  },
  {
   "id": "mf8c3e138_130",
@@ -5248,9 +5248,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "運:[NUM LUCK_BEFORE]→[NUM LUCK_AFTER]",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Luck: [NUM LUCK_BEFORE]→[NUM LUCK_AFTER]"
  },
  {
   "id": "mf8c3e138_140",
@@ -5265,9 +5265,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "[STR CHARACTER]は、Lv[NUM LEVEL]になった!",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[STR CHARACTER] reached Lv [NUM LEVEL]!"
  },
  {
   "id": "m8ac98c6c_20",
@@ -5282,9 +5282,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "逃げ出した!",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You got away!"
  },
  {
   "id": "m8ac98c6c_30",
@@ -5299,9 +5299,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "逃げるのに失敗した!",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You couldn't get away!"
  },
  {
   "id": "m8ac98c6c_40",
@@ -5316,9 +5316,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "[STR CHARA_NAME]は防御している!",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[STR CHARA_NAME] is defending!"
  },
  {
   "id": "m8ac98c6c_50",
@@ -5333,9 +5333,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "[STR CHARA_NAME]は精神力をためている!",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[STR CHARA_NAME] is\ngathering mental strength!"
  },
  {
   "id": "m8ac98c6c_60",
@@ -5350,9 +5350,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "[STR ITEM_NAME_0]を獲得!",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Got [STR ITEM_NAME_0]!"
  },
  {
   "id": "m8ac98c6c_70",
@@ -5367,9 +5367,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "[STR ITEM_NAME_1]、",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[STR ITEM_NAME_1],"
  },
  {
   "id": "m8ac98c6c_80",
@@ -5384,9 +5384,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "[STR ITEM_NAME_2]、",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[STR ITEM_NAME_2],"
  },
  {
   "id": "m8ac98c6c_90",
@@ -5401,9 +5401,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "[STR CHARA_NAME]は逃げ出した!",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[STR CHARA_NAME] ran away!"
  },
  {
   "id": "ma1649280_20",
@@ -5418,9 +5418,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "第[NUM chapter_no]章",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Chapter [NUM chapter_no]"
  },
  {
   "id": "ma1649280_30",
@@ -5435,9 +5435,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "第一章のタイトル",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Chapter 1 Title"
  },
  {
   "id": "ma1649280_40",
@@ -5452,9 +5452,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "第二章のタイトル",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Chapter 2 Title"
  },
  {
   "id": "ma1649280_50",
@@ -5469,9 +5469,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "第三章のタイトル",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Chapter 3 Title"
  },
  {
   "id": "ma1649280_60",
@@ -5486,9 +5486,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "第四章のタイトル",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Chapter 4 Title"
  },
  {
   "id": "ma1649280_70",
@@ -5503,9 +5503,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "第五章のタイトル",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Chapter 5 Title"
  },
  {
   "id": "ma1649280_80",
@@ -5520,9 +5520,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "第六章のタイトル",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Chapter 6 Title"
  },
  {
   "id": "ma1649280_90",
@@ -5537,9 +5537,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "第七章のタイトル",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Chapter 7 Title"
  },
  {
   "id": "ma1649280_a0",
@@ -5554,9 +5554,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "第八章のタイトル",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Chapter 8 Title"
  },
  {
   "id": "ma1649280_b0",
@@ -5571,9 +5571,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "第九章のタイトル",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Chapter 9 Title"
  },
  {
   "id": "ma1649280_c0",
@@ -5588,9 +5588,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "第十章のタイトル",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Chapter 10 Title"
  },
  {
   "id": "ma0ef48e5_20",
@@ -5605,9 +5605,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "B★RSフェイス",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "B★RS Face"
  },
  {
   "id": "ma0ef48e5_30",
@@ -5622,9 +5622,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "セイバーフェイス",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Saber Face"
  },
  {
   "id": "ma0ef48e5_40",
@@ -5639,9 +5639,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "デッドマスターフェイス",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Dead Master Face"
  },
  {
   "id": "ma0ef48e5_50",
@@ -5656,9 +5656,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "なのはフェイス",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Nanoha Face"
  },
  {
   "id": "ma0ef48e5_60",
@@ -5673,9 +5673,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "フェイトフェイス",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Fate Face"
  },
  {
   "id": "ma0ef48e5_70",
@@ -5690,9 +5690,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ライダーフェイス",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Rider Face"
  },
  {
   "id": "ma0ef48e5_80",
@@ -5707,9 +5707,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ルイズフェイス",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Louise Face"
  },
  {
   "id": "ma0ef48e5_90",
@@ -5724,9 +5724,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "BGSフェイス",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "BGS Face"
  },
  {
   "id": "ma0ef48e5_a0",
@@ -5741,9 +5741,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "凛フェイス",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Rin Face"
  },
  {
   "id": "ma0ef48e5_b0",
@@ -5758,9 +5758,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "シャナフェイス",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Shana Face"
  },
  {
   "id": "ma0ef48e5_c0",
@@ -5775,9 +5775,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "NPC-01",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "NPC-01"
  },
  {
   "id": "ma0ef48e5_d0",
@@ -5792,9 +5792,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ザコ-01",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Minion-01"
  },
  {
   "id": "ma0ef48e5_e0",
@@ -5809,9 +5809,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ザコ-02",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Minion-02"
  },
  {
   "id": "ma0ef48e5_f0",
@@ -5826,9 +5826,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ザコ-03",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Minion-03"
  },
  {
   "id": "ma0ef48e5_100",
@@ -5843,9 +5843,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ぐま子フェイス",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Gumako Face"
  },
  {
   "id": "ma0ef48e5_110",
@@ -5860,9 +5860,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ハルヒフェイス",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Haruhi Face"
  },
  {
   "id": "ma0ef48e5_120",
@@ -5877,9 +5877,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "有希フェイス",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Yuki Face"
  },
  {
   "id": "ma0ef48e5_130",
@@ -5894,9 +5894,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "みくるフェイス",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Mikuru Face"
  },
  {
   "id": "ma0ef48e5_140",
@@ -5911,9 +5911,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "アルフフェイス",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Arf Face"
  },
  {
   "id": "ma0ef48e5_150",
@@ -5928,9 +5928,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ガイコツ(白)",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Skull (White)"
  },
  {
   "id": "ma0ef48e5_160",
@@ -5945,9 +5945,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ガイコツ(黒)",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Skull (Black)"
  },
  {
   "id": "ma0ef48e5_170",
@@ -5962,9 +5962,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ガイコツ(赤)",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Skull (Red)"
  },
  {
   "id": "ma0ef48e5_180",
@@ -5979,9 +5979,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "さくらフェイス",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Sakura Face"
  },
  {
   "id": "ma0ef48e5_190",
@@ -5996,9 +5996,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "イリヤフェイス",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Illya Face"
  },
  {
   "id": "ma0ef48e5_1a0",
@@ -6013,9 +6013,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "霊夢フェイス",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Reimu Face"
  },
  {
   "id": "ma0ef48e5_1b0",
@@ -6030,9 +6030,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "魔理沙フェイス",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Marisa Face"
  },
  {
   "id": "ma0ef48e5_1c0",
@@ -6047,9 +6047,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "紅莉栖フェイス",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Kurisu Face"
  },
  {
   "id": "ma0ef48e5_1d0",
@@ -6064,9 +6064,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "まゆりフェイス",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Mayuri Face"
  },
  {
   "id": "ma0ef48e5_1e0",
@@ -6081,9 +6081,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "まどかフェイス",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Madoka Face"
  },
  {
   "id": "ma0ef48e5_1f0",
@@ -6098,9 +6098,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "レミリアフェイス",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Remilia Face"
  },
  {
   "id": "ma0ef48e5_200",
@@ -6115,9 +6115,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "マネキン",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Mannequin"
  },
  {
   "id": "ma0ef48e5_210",
@@ -6132,9 +6132,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "うさぎ型モンスター",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Rabbit Monster"
  },
  {
   "id": "ma0ef48e5_220",
@@ -6149,9 +6149,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "おばけ型モンスター",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Ghost Monster"
  },
  {
   "id": "ma0ef48e5_230",
@@ -6166,9 +6166,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ミルヒオーレフェイス",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Millhiore Face"
  },
  {
   "id": "ma0ef48e5_240",
@@ -6183,9 +6183,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "うさぎ型モンスター黒",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Rabbit (Black)"
  },
  {
   "id": "ma0ef48e5_250",
@@ -6200,9 +6200,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "うさぎ型モンスター白",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Rabbit (White)"
  },
  {
   "id": "ma0ef48e5_260",
@@ -6217,9 +6217,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "おばけ型モンスター紫",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Ghost (Purple)"
  },
  {
   "id": "ma0ef48e5_270",
@@ -6234,9 +6234,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "おばけ型モンスター白",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Ghost (White)"
  },
  {
   "id": "ma0ef48e5_280",
@@ -6251,9 +6251,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "藁",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Straw"
  },
  {
   "id": "ma0ef48e5_290",
@@ -6268,9 +6268,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "藁　緑",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Straw Green"
  },
  {
   "id": "ma0ef48e5_2a0",
@@ -6285,9 +6285,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "藁　赤",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Straw Red"
  },
  {
   "id": "ma0ef48e5_2b0",
@@ -6302,9 +6302,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "一つ目モンスター",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "One-Eyed Monster"
  },
  {
   "id": "ma0ef48e5_2c0",
@@ -6319,9 +6319,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "一つ目モンスター　青",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "One-Eye (Blue)"
  },
  {
   "id": "ma0ef48e5_2d0",
@@ -6336,9 +6336,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "一つ目モンスター　金",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "One-Eye (Gold)"
  },
  {
   "id": "ma0ef48e5_2e0",
@@ -6353,9 +6353,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "エニャフェイス",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Enya Face"
  },
  {
   "id": "ma0ef48e5_2f0",
@@ -6370,9 +6370,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "クマコフェイス",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Kumako Face"
  },
  {
   "id": "ma0ef48e5_300",
@@ -6387,9 +6387,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ピエロフェイス",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Clown Face"
  },
  {
   "id": "ma0ef48e5_310",
@@ -6404,9 +6404,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ラスボス第1形態",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Last Boss Form 1"
  },
  {
   "id": "ma0ef48e5_320",
@@ -6421,9 +6421,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ラスボス第2形態",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Last Boss Form 2"
  },
  {
   "id": "mb561e48c_20",
@@ -6438,9 +6438,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "コミュニケーション",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Communication"
  },
  {
   "id": "mb561e48c_30",
@@ -6455,9 +6455,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ダンス",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Dance"
  },
  {
   "id": "mb561e48c_40",
@@ -6472,9 +6472,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ねんどろの館に入る",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Enter the Manor"
  },
  {
   "id": "mb561e48c_50",
@@ -6489,9 +6489,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "出かける",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Go Out"
  },
  {
   "id": "mb561e48c_60",
@@ -6506,9 +6506,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "買い物",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Shop"
  },
  {
   "id": "mb561e48c_70",
@@ -6523,9 +6523,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "?????",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "?????"
  },
  {
   "id": "mb561e48c_80",
@@ -6540,9 +6540,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "!!注意!!",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "!!Caution!!"
  },
  {
   "id": "mb561e48c_90",
@@ -6557,9 +6557,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ミッション参加条件を満たしていません。",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You don't meet the\nrequirements to\njoin this mission."
  },
  {
   "id": "mb561e48c_a0",
@@ -6574,9 +6574,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "【参加必須】",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Required"
  },
  {
   "id": "mb561e48c_b0",
@@ -6591,9 +6591,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "【参加禁止】",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Not Allowed"
  },
  {
   "id": "mb561e48c_c0",
@@ -6608,9 +6608,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "【参加人数】　[NUM ninzu1]人　固定",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Party Size: exactly [NUM ninzu1]"
  },
  {
   "id": "mb561e48c_d0",
@@ -6625,9 +6625,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "【参加人数】　[NUM ninzu2]人　以内",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Party Size: up to [NUM ninzu2]"
  },
  {
   "id": "mb561e48c_e0",
@@ -6642,9 +6642,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "【参加人数】　[NUM ninzu3]人　以上",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Party Size: at least [NUM ninzu3]"
  },
  {
   "id": "mb561e48c_f0",
@@ -6659,9 +6659,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "[STR chara1]\n[STR chara2]\n[STR chara3]\n[STR chara4]",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "[STR chara1]\n[STR chara2]\n[STR chara3]\n[STR chara4]"
  },
  {
   "id": "mea0a058d_20",
@@ -6676,9 +6676,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ねんどろ学園・1階廊下",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Nendoro Academy\n1F Hallway"
  },
  {
   "id": "mea0a058d_30",
@@ -6693,9 +6693,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ねんどろ学園・職員室",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Nendoro Academy\nStaff Room"
  },
  {
   "id": "mea0a058d_40",
@@ -6710,9 +6710,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ねんどろ学園・保健室",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Nendoro Academy\nInfirmary"
  },
  {
   "id": "mea0a058d_50",
@@ -6727,9 +6727,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ねんどろ学園・用務員室",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Nendoro Academy\nJanitor's Room"
  },
  {
   "id": "mea0a058d_60",
@@ -6744,9 +6744,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ねんどろ学園・2階廊下",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Nendoro Academy\n2F Hallway"
  },
  {
   "id": "mea0a058d_70",
@@ -6761,9 +6761,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ねんどろ学園・2階教室A",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Nendoro Academy\n2F Class A"
  },
  {
   "id": "mea0a058d_80",
@@ -6778,9 +6778,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ねんどろ学園・2階教室B",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Nendoro Academy\n2F Class B"
  },
  {
   "id": "mea0a058d_90",
@@ -6795,9 +6795,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ねんどろ学園・2階教室C",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Nendoro Academy\n2F Class C"
  },
  {
   "id": "mea0a058d_a0",
@@ -6812,9 +6812,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ねんどろ学園・2階教室D",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Nendoro Academy\n2F Class D"
  },
  {
   "id": "mea0a058d_b0",
@@ -6829,9 +6829,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ねんどろ学園・3階廊下",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Nendoro Academy\n3F Hallway"
  },
  {
   "id": "mea0a058d_c0",
@@ -6846,9 +6846,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ねんどろ学園・3階教室A",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Nendoro Academy\n3F Class A"
  },
  {
   "id": "mea0a058d_d0",
@@ -6863,9 +6863,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ねんどろ学園・3階教室B",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Nendoro Academy\n3F Class B"
  },
  {
   "id": "mea0a058d_e0",
@@ -6880,9 +6880,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ねんどろ学園・3階教室C",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Nendoro Academy\n3F Class C"
  },
  {
   "id": "mea0a058d_f0",
@@ -6897,9 +6897,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ねんどろ学園・会議室",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Nendoro Academy\nMeeting Room"
  },
  {
   "id": "mea0a058d_100",
@@ -6914,9 +6914,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ねんどろ学園・屋上",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Nendoro Academy\nRoof"
  },
  {
   "id": "mea0a058d_110",
@@ -6931,9 +6931,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "りあるの森・入口",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Real Forest\nEntrance"
  },
  {
   "id": "mea0a058d_120",
@@ -6948,9 +6948,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "りあるの森・1番エリア",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Real Forest\nArea 1"
  },
  {
   "id": "mea0a058d_130",
@@ -6965,9 +6965,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "りあるの森・4番エリア",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Real Forest\nArea 4"
  },
  {
   "id": "mea0a058d_140",
@@ -6982,9 +6982,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "りあるの森・5番エリア",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Real Forest\nArea 5"
  },
  {
   "id": "mea0a058d_150",
@@ -6999,9 +6999,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "りあるの森・7番エリア",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Real Forest\nArea 7"
  },
  {
   "id": "mea0a058d_160",
@@ -7016,9 +7016,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "りあるの森・2番エリア",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Real Forest\nArea 2"
  },
  {
   "id": "mea0a058d_170",
@@ -7033,9 +7033,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "りあるの森・3番エリア",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Real Forest\nArea 3"
  },
  {
   "id": "mea0a058d_180",
@@ -7050,9 +7050,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "りあるの森・6番エリア",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Real Forest\nArea 6"
  },
  {
   "id": "mea0a058d_190",
@@ -7067,9 +7067,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "りあるの森・8番エリア",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Real Forest\nArea 8"
  },
  {
   "id": "mea0a058d_1a0",
@@ -7084,9 +7084,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "りあるの森・9番エリア",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Real Forest\nArea 9"
  },
  {
   "id": "mea0a058d_1b0",
@@ -7101,9 +7101,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "りあるの森・10番エリア",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Real Forest\nArea 10"
  },
  {
   "id": "mea0a058d_1c0",
@@ -7118,9 +7118,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "りあるの森・大樹の広場",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Real Forest\nGreat Tree Plaza"
  },
  {
   "id": "mea0a058d_1d0",
@@ -7135,9 +7135,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ねんどろ洞窟・入口",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Nendoro Cave\nEntrance"
  },
  {
   "id": "mea0a058d_1e0",
@@ -7152,9 +7152,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ねんどろ洞窟・地下1階C",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Nendoro Cave\nB1 C"
  },
  {
   "id": "mea0a058d_1f0",
@@ -7169,9 +7169,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ねんどろ洞窟・地下1階A",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Nendoro Cave\nB1 A"
  },
  {
   "id": "mea0a058d_200",
@@ -7186,9 +7186,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ねんどろ洞窟・地下1階B",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Nendoro Cave\nB1 B"
  },
  {
   "id": "mea0a058d_210",
@@ -7203,9 +7203,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ねんどろ洞窟・地下2階A",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Nendoro Cave\nB2 A"
  },
  {
   "id": "mea0a058d_220",
@@ -7220,9 +7220,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ねんどろ洞窟・地下2階B",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Nendoro Cave\nB2 B"
  },
  {
   "id": "mea0a058d_230",
@@ -7237,9 +7237,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ねんどろ洞窟・地下2階C",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Nendoro Cave\nB2 C"
  },
  {
   "id": "mea0a058d_240",
@@ -7254,9 +7254,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ねんどろ洞窟・地下2階D",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Nendoro Cave\nB2 D"
  },
  {
   "id": "mea0a058d_250",
@@ -7271,9 +7271,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ねんどろ洞窟・地下3階A",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Nendoro Cave\nB3 A"
  },
  {
   "id": "mea0a058d_260",
@@ -7288,9 +7288,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ねんどろ洞窟・地下3階B",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Nendoro Cave\nB3 B"
  },
  {
   "id": "mea0a058d_270",
@@ -7305,9 +7305,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ねんどろ洞窟・地下3階C",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Nendoro Cave\nB3 C"
  },
  {
   "id": "mea0a058d_280",
@@ -7322,9 +7322,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ねんどろ洞窟・地下3階D",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Nendoro Cave\nB3 D"
  },
  {
   "id": "mea0a058d_290",
@@ -7339,9 +7339,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ねんどろ洞窟・地下4階",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Nendoro Cave\nB4"
  },
  {
   "id": "mea0a058d_2a0",
@@ -7356,9 +7356,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ねんどろの森・4番エリア",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Nendoro Forest\nArea 4"
  },
  {
   "id": "mea0a058d_2b0",
@@ -7373,9 +7373,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ねんどろの森・6番エリア",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Nendoro Forest\nArea 6"
  },
  {
   "id": "mea0a058d_2c0",
@@ -7390,9 +7390,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ねんどろの森・9番エリア",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Nendoro Forest\nArea 9"
  },
  {
   "id": "mea0a058d_2d0",
@@ -7407,9 +7407,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ねんどろの森・8番エリア",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Nendoro Forest\nArea 8"
  },
  {
   "id": "mea0a058d_2e0",
@@ -7424,9 +7424,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ねんどろの森・2番エリア",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Nendoro Forest\nArea 2"
  },
  {
   "id": "mea0a058d_2f0",
@@ -7441,9 +7441,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ねんどろの森・5番エリア",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Nendoro Forest\nArea 5"
  },
  {
   "id": "mea0a058d_300",
@@ -7458,9 +7458,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ねんどろの森・7番エリア",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Nendoro Forest\nArea 7"
  },
  {
   "id": "mea0a058d_310",
@@ -7475,9 +7475,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ねんどろの森・3番エリア",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Nendoro Forest\nArea 3"
  },
  {
   "id": "mea0a058d_320",
@@ -7492,9 +7492,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ねんどろの森・1番エリア",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Nendoro Forest\nArea 1"
  },
  {
   "id": "mea0a058d_330",
@@ -7509,9 +7509,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ねんどろの森・入口",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Nendoro Forest\nEntrance"
  },
  {
   "id": "mea0a058d_340",
@@ -7526,9 +7526,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ねんどろの森・10番エリア",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Nendoro Forest\nArea 10"
  },
  {
   "id": "mea0a058d_350",
@@ -7543,9 +7543,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ねんどろの森・聖樹の広場",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Nendoro Forest\nHoly Tree Plaza"
  },
  {
   "id": "mea0a058d_360",
@@ -7560,9 +7560,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ねんどろの館・エントランス",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Nendoro Manor\nEntrance Hall"
  },
  {
   "id": "mea0a058d_370",
@@ -7577,9 +7577,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ねんどろの館・2階廊下",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Nendoro Manor\n2F Hallway"
  },
  {
   "id": "mea0a058d_380",
@@ -7594,9 +7594,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ねんどろの館・3階廊下",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Nendoro Manor\n3F Hallway"
  },
  {
   "id": "mea0a058d_390",
@@ -7611,9 +7611,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ねんどろの館・1階和室",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Nendoro Manor\n1F Japanese Room"
  },
  {
   "id": "mea0a058d_3a0",
@@ -7628,9 +7628,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ねんどろの館・2階和室",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Nendoro Manor\n2F Japanese Room"
  },
  {
   "id": "mea0a058d_3b0",
@@ -7645,9 +7645,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ねんどろの館・3階和室",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Nendoro Manor\n3F Japanese Room"
  },
  {
   "id": "mea0a058d_3c0",
@@ -7662,9 +7662,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ねんどろの館・衣装部屋",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Nendoro Manor\nDressing Room"
  },
  {
   "id": "mea0a058d_3d0",
@@ -7679,9 +7679,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ねんどろの館・1階洋室",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Nendoro Manor\n1F Western Room"
  },
  {
   "id": "mea0a058d_3e0",
@@ -7696,9 +7696,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ねんどろの館・2階洋室",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Nendoro Manor\n2F Western Room"
  },
  {
   "id": "mea0a058d_3f0",
@@ -7713,9 +7713,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ねんどろの館・3階洋室",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Nendoro Manor\n3F Western Room"
  },
  {
   "id": "mea0a058d_400",
@@ -7730,9 +7730,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ねんどろ神殿・笑顔の祭壇",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Nendoro Temple\nAltar of Smiles"
  },
  {
   "id": "mea0a058d_410",
@@ -7747,9 +7747,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ねんどろ神殿・3号通路",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Nendoro Temple\nPassage 3"
  },
  {
   "id": "mea0a058d_420",
@@ -7764,9 +7764,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ねんどろ神殿・2号通路",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Nendoro Temple\nPassage 2"
  },
  {
   "id": "mea0a058d_430",
@@ -7781,9 +7781,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ねんどろ神殿・1号通路",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Nendoro Temple\nPassage 1"
  },
  {
   "id": "mea0a058d_440",
@@ -7798,9 +7798,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ねんどろ神殿・忘れられた祭壇",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Nendoro Temple\nForgotten Altar"
  },
  {
   "id": "mea0a058d_450",
@@ -7815,9 +7815,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ねんどろ神殿・4号通路",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Nendoro Temple\nPassage 4"
  },
  {
   "id": "mea0a058d_460",
@@ -7832,9 +7832,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ねんどろ神殿・6号通路",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Nendoro Temple\nPassage 6"
  },
  {
   "id": "mea0a058d_470",
@@ -7849,9 +7849,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ねんどろ神殿・5号通路",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Nendoro Temple\nPassage 5"
  },
  {
   "id": "mea0a058d_480",
@@ -7866,9 +7866,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ねんどろ神殿・西の間",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Nendoro Temple\nWest Chamber"
  },
  {
   "id": "mea0a058d_490",
@@ -7883,9 +7883,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ねんどろ神殿・7号通路",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Nendoro Temple\nPassage 7"
  },
  {
   "id": "mea0a058d_4a0",
@@ -7900,9 +7900,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ねんどろ神殿・東の間",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Nendoro Temple\nEast Chamber"
  },
  {
   "id": "mea0a058d_4b0",
@@ -7917,9 +7917,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ねんどろ神殿・ラセンの間",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Nendoro Temple\nSpiral Chamber"
  },
  {
   "id": "mea0a058d_4c0",
@@ -7934,9 +7934,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ねんど広場背景エリア00",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Nendo Plaza Background 00"
  },
  {
   "id": "mea0a058d_4d0",
@@ -7951,9 +7951,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ねんど広場背景エリア01",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Nendo Plaza Background 01"
  },
  {
   "id": "mea0a058d_4e0",
@@ -7968,9 +7968,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ねんど到着背景エリア00",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Nendo Arrival\nBackground 00"
  },
  {
   "id": "mea0a058d_4f0",
@@ -7985,9 +7985,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ネガクライ城・第1層北西通路",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Negakurai Castle\nF1 NW Passage"
  },
  {
   "id": "mea0a058d_500",
@@ -8002,9 +8002,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ネガクライ城・第1層中央広間",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Negakurai Castle\nF1 Central Hall"
  },
  {
   "id": "mea0a058d_510",
@@ -8019,9 +8019,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ネガクライ城・第1層北東通路",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Negakurai Castle\nF1 NE Passage"
  },
  {
   "id": "mea0a058d_520",
@@ -8036,9 +8036,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ネガクライ城・第1層南西通路",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Negakurai Castle\nF1 SW Passage"
  },
  {
   "id": "mea0a058d_530",
@@ -8053,9 +8053,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ネガクライ城・エントランス",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Negakurai Castle\nEntrance Hall"
  },
  {
   "id": "mea0a058d_540",
@@ -8070,9 +8070,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ネガクライ城・第1層南東通路",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Negakurai Castle\nF1 SE Passage"
  },
  {
   "id": "mea0a058d_550",
@@ -8087,9 +8087,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ネガクライ城・第2層北西通路",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Negakurai Castle\nF2 NW Passage"
  },
  {
   "id": "mea0a058d_560",
@@ -8104,9 +8104,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ネガクライ城・第2層中央広間",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Negakurai Castle\nF2 Central Hall"
  },
  {
   "id": "mea0a058d_570",
@@ -8121,9 +8121,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ネガクライ城・第2層北東通路",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Negakurai Castle\nF2 NE Passage"
  },
  {
   "id": "mea0a058d_580",
@@ -8138,9 +8138,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ネガクライ城・第2層南西通路",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Negakurai Castle\nF2 SW Passage"
  },
  {
   "id": "mea0a058d_590",
@@ -8155,9 +8155,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ネガクライ城・第2層玉座前室",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Negakurai Castle\nF2 Antechamber"
  },
  {
   "id": "mea0a058d_5a0",
@@ -8172,9 +8172,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ネガクライ城・第2層南東通路",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Negakurai Castle\nF2 SE Passage"
  },
  {
   "id": "mea0a058d_5b0",
@@ -8189,9 +8189,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ネガクライ城・失われた玉座",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Negakurai Castle\nLost Throne"
  },
  {
   "id": "mea0a058d_5c0",
@@ -8206,9 +8206,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ネガクライ迷宮・入口",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Negakurai Labyrinth\nEntrance"
  },
  {
   "id": "mea0a058d_5d0",
@@ -8223,9 +8223,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ネガクライ迷宮・中央通路A",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Negakurai Labyrinth\nCentral Path A"
  },
  {
   "id": "mea0a058d_5e0",
@@ -8240,9 +8240,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ネガクライ迷宮・合流地点",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Negakurai Labyrinth\nJunction"
  },
  {
   "id": "mea0a058d_5f0",
@@ -8257,9 +8257,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ネガクライ迷宮・中央通路B",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Negakurai Labyrinth\nCentral Path B"
  },
  {
   "id": "mea0a058d_600",
@@ -8274,9 +8274,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ネガクライ迷宮・中央通路C",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Negakurai Labyrinth\nCentral Path C"
  },
  {
   "id": "mea0a058d_610",
@@ -8291,9 +8291,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ネガクライ迷宮・終着点",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Negakurai Labyrinth\nTerminus"
  },
  {
   "id": "mea0a058d_620",
@@ -8308,9 +8308,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ネガクライ迷宮・北西通路A",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Negakurai Labyrinth\nNW Path A"
  },
  {
   "id": "mea0a058d_630",
@@ -8325,9 +8325,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ネガクライ迷宮・北西通路B",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Negakurai Labyrinth\nNW Path B"
  },
  {
   "id": "mea0a058d_640",
@@ -8342,9 +8342,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ネガクライ迷宮・パワースポットC",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Negakurai Labyrinth\nPower Spot C"
  },
  {
   "id": "mea0a058d_650",
@@ -8359,9 +8359,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ネガクライ迷宮・北東通路A",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Negakurai Labyrinth\nNE Path A"
  },
  {
   "id": "mea0a058d_660",
@@ -8376,9 +8376,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ネガクライ迷宮・北東通路B",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Negakurai Labyrinth\nNE Path B"
  },
  {
   "id": "mea0a058d_670",
@@ -8393,9 +8393,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ネガクライ迷宮・パワースポットD",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Negakurai Labyrinth\nPower Spot D"
  },
  {
   "id": "mea0a058d_680",
@@ -8410,9 +8410,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ネガクライ迷宮・南西通路A",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Negakurai Labyrinth\nSW Path A"
  },
  {
   "id": "mea0a058d_690",
@@ -8427,9 +8427,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ネガクライ迷宮・南西通路B",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Negakurai Labyrinth\nSW Path B"
  },
  {
   "id": "mea0a058d_6a0",
@@ -8444,9 +8444,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ネガクライ迷宮・パワースポットA",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Negakurai Labyrinth\nPower Spot A"
  },
  {
   "id": "mea0a058d_6b0",
@@ -8461,9 +8461,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ネガクライ迷宮・南東通路A",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Negakurai Labyrinth\nSE Path A"
  },
  {
   "id": "mea0a058d_6c0",
@@ -8478,9 +8478,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ネガクライ迷宮・南東通路B",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Negakurai Labyrinth\nSE Path B"
  },
  {
   "id": "mea0a058d_6d0",
@@ -8495,9 +8495,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ネガクライ迷宮・パワースポットB",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Negakurai Labyrinth\nPower Spot B"
  },
  {
   "id": "mea0a058d_6e0",
@@ -8512,9 +8512,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ナゾの地下空洞・入口",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Mysterious Cavern\nEntrance"
  },
  {
   "id": "mea0a058d_6f0",
@@ -8529,9 +8529,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ナゾの地下空洞・地下10階",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Mysterious Cavern\nB10"
  },
  {
   "id": "mea0a058d_700",
@@ -8546,9 +8546,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ナゾの地下空洞・地下20階",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Mysterious Cavern\nB20"
  },
  {
   "id": "mea0a058d_710",
@@ -8563,9 +8563,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ナゾの地下空洞・地下30階",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Mysterious Cavern\nB30"
  },
  {
   "id": "mea0a058d_720",
@@ -8580,9 +8580,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ナゾの地下空洞・地下40階",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Mysterious Cavern\nB40"
  },
  {
   "id": "mea0a058d_730",
@@ -8597,9 +8597,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ナゾの地下空洞・地下50階",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Mysterious Cavern\nB50"
  },
  {
   "id": "mea0a058d_740",
@@ -8614,9 +8614,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ナゾの地下空洞・地下60階",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Mysterious Cavern\nB60"
  },
  {
   "id": "mea0a058d_750",
@@ -8631,9 +8631,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ナゾの地下空洞・地下70階",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Mysterious Cavern\nB70"
  },
  {
   "id": "mea0a058d_760",
@@ -8648,9 +8648,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ナゾの地下空洞・地下80階",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Mysterious Cavern\nB80"
  },
  {
   "id": "mea0a058d_770",
@@ -8665,9 +8665,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ナゾの地下空洞・地下90階",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Mysterious Cavern\nB90"
  },
  {
   "id": "mea0a058d_780",
@@ -8682,9 +8682,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ナゾの地下空洞・地下100階",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Mysterious Cavern\nB100"
  },
  {
   "id": "mea0a058d_790",
@@ -8699,9 +8699,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ランダムダンジョン背景エリア101",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Random Dungeon 101"
  },
  {
   "id": "mea0a058d_7a0",
@@ -8716,9 +8716,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ランダムダンジョン背景エリア102",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Random Dungeon 102"
  },
  {
   "id": "mea0a058d_7b0",
@@ -8733,9 +8733,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ランダムダンジョン背景エリア103",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Random Dungeon 103"
  },
  {
   "id": "mea0a058d_7c0",
@@ -8750,9 +8750,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ランダムダンジョン背景エリア104",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Random Dungeon 104"
  },
  {
   "id": "mea0a058d_7d0",
@@ -8767,9 +8767,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ランダムダンジョン背景エリア105",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Random Dungeon 105"
  },
  {
   "id": "mea0a058d_7e0",
@@ -8784,9 +8784,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ランダムダンジョン背景エリア106",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Random Dungeon 106"
  },
  {
   "id": "mea0a058d_7f0",
@@ -8801,9 +8801,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ランダムダンジョン背景エリア107",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Random Dungeon 107"
  },
  {
   "id": "mea0a058d_800",
@@ -8818,9 +8818,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ランダムダンジョン背景エリア108",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Random Dungeon 108"
  },
  {
   "id": "mea0a058d_810",
@@ -8835,9 +8835,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ランダムダンジョン背景エリア109",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Random Dungeon 109"
  },
  {
   "id": "mea0a058d_820",
@@ -8852,9 +8852,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ランダムダンジョン背景エリア110",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Random Dungeon 110"
  },
  {
   "id": "mea0a058d_830",
@@ -8869,9 +8869,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ランダムダンジョン背景エリア111",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Random Dungeon 111"
  },
  {
   "id": "mea0a058d_840",
@@ -8886,9 +8886,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ランダムダンジョン背景エリア112",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Random Dungeon 112"
  },
  {
   "id": "mea0a058d_850",
@@ -8903,9 +8903,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ランダムダンジョン背景エリア113",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Random Dungeon 113"
  },
  {
   "id": "mea0a058d_860",
@@ -8920,9 +8920,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ランダムダンジョン背景エリア114",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Random Dungeon 114"
  },
  {
   "id": "mea0a058d_870",
@@ -8937,9 +8937,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ランダムダンジョン背景エリア115",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Random Dungeon 115"
  },
  {
   "id": "mea0a058d_880",
@@ -8954,9 +8954,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ランダムダンジョン背景エリア116",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Random Dungeon 116"
  },
  {
   "id": "mea0a058d_890",
@@ -8971,9 +8971,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ランダムダンジョン背景エリア117",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Random Dungeon 117"
  },
  {
   "id": "mea0a058d_8a0",
@@ -8988,9 +8988,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ランダムダンジョン背景エリア118",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Random Dungeon 118"
  },
  {
   "id": "mea0a058d_8b0",
@@ -9005,9 +9005,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ランダムダンジョン背景エリア119",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Random Dungeon 119"
  },
  {
   "id": "mea0a058d_8c0",
@@ -9022,9 +9022,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ランダムダンジョン背景エリア120",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Random Dungeon 120"
  },
  {
   "id": "mea0a058d_8d0",
@@ -9039,9 +9039,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ランダムダンジョン背景エリア121",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Random Dungeon 121"
  },
  {
   "id": "mea0a058d_8e0",
@@ -9056,9 +9056,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ランダムダンジョン背景エリア122",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Random Dungeon 122"
  },
  {
   "id": "mea0a058d_8f0",
@@ -9073,9 +9073,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ランダムダンジョン背景エリア123",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Random Dungeon 123"
  },
  {
   "id": "mea0a058d_900",
@@ -9090,9 +9090,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ランダムダンジョン背景エリア124",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Random Dungeon 124"
  },
  {
   "id": "mea0a058d_910",
@@ -9107,9 +9107,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ランダムダンジョン背景エリア125",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Random Dungeon 125"
  },
  {
   "id": "mea0a058d_920",
@@ -9124,9 +9124,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ランダムダンジョン背景エリア126",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Random Dungeon 126"
  },
  {
   "id": "mea0a058d_930",
@@ -9141,9 +9141,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ランダムダンジョン背景エリア127",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Random Dungeon 127"
  },
  {
   "id": "mea0a058d_940",
@@ -9158,9 +9158,9 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ランダムダンジョン背景エリア128",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Random Dungeon 128"
  },
  {
   "id": "mea0a058d_950",
@@ -9175,8 +9175,8 @@
   "box": "mwm",
   "speaker": "",
   "jp": "ナゾの地下空洞・地下[NUM FLOOR]階",
-  "status": "new",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Mysterious Cavern\nB[NUM FLOOR]"
  }
 ]

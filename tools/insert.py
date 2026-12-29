@@ -93,10 +93,11 @@ def lookup(root, path):
     return data
 
 
-def repack(data, groups, number):
+def repack(data, groups, number, extra=()):
     root = Archive(data)
     changes = {name: member(lookup(root, name), edits, number)
                for name, edits in groups.items()}
+    changes.update(extra)
     output = root.repack(changes, resize=True)
     check = Archive(output)
     for name, expected in changes.items():
@@ -105,7 +106,8 @@ def repack(data, groups, number):
     return output
 
 
-def write(output, blocks, replacements):
+def write(output, blocks, replacements, extra=()):
+    """extra: {disc archive member: new bytes} for fonts and graphics."""
     if output.resolve() == ROM.resolve():
         raise ValueError("refusing to overwrite the original ISO")
     groups = defaultdict(lambda: defaultdict(list))
@@ -117,7 +119,7 @@ def write(output, blocks, replacements):
     sfo, eboot, data = read_iso(ROM, TITLE, EXE, DATAPACK)
     elf = fixed(original_elf(eboot), disc.pop("EBOOT.ELF"))
     files = {TITLE: fixed(sfo, disc.pop("PARAM.SFO")), EXE: signed(elf),
-             DATAPACK: repack(data, disc, 0)}
+             DATAPACK: repack(data, disc, 0, extra)}
     output.parent.mkdir(parents=True, exist_ok=True)
     iso9660.patch(ROM, output, files)
     for name, actual in zip(files, read_iso(output, *files)):
