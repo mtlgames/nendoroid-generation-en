@@ -37,6 +37,12 @@ All major game modes are explicit `KITY::PSP::Scene` / Phase classes:
 - `table/mission/submission_00.bin` (18,124 B) — 62 sub-mission script KPDs (`pkdata/script/sub_mission/`) + 5 DLC sub-missions (`submission81..85.kpd`).
 - `table/mission/freemap_00.bin` (604 B) — 11 normal/freemap script KPDs (`pkdata/script/normal/`).
 
-## 5. Savedata Editing Note
-- Saves live at `ms0:/PSP/SAVEDATA/ULJS00441...` (`SAVE.DAT`).
-- Per `platform-psp.md`, PPSSPP's `[SystemParam] EncryptSave = False` (via `--emu-arg=--appendconfig=FILE`) lets us inspect and edit plain unencrypted `SAVE.DAT` files cleanly for `--sav-cases` and stress saves.
+## 5. Savedata Editing & Phase 2 Verified Addresses
+- **verified** (Phase 2, tested live via `tools/debug/save.py`, `tools/debug/warp.py`, `tools/debug/viewer.py`):
+  - Module `PspModelViewer` loads at fixed `BASE = 0x08804000` (`hle.module.list`).
+  - `App` singleton pointer: `BASE + 0x225df8`; `PhaseManager` at `App + 0x294` (`+0x0c`: op `1=push, 2=replace, 4=pop`; `+0x10`: target phase ptr; `+0x14`: current top phase ptr).
+  - All 36 `*Phase` singletons live at fixed globals initialized in `0x2feec..0x30040` (full table in `tools/debug/warp.py`).
+  - `CMapPhase` (`*(BASE + 0x226370)`) transition enum at `+0x1ad0`: `1=Battle`, `2=ObeyaParty`, `8=MainMenu`, `0xb=StaffRoll`, `0xc=Save`, `0xd=Load`, `0xe=ObeyaMission`, `0xf=MissionClear`, `0x11=Shop`.
+  - `CGameData` at `*(BASE + 0x234538)` and `CProgressManager` at `*(BASE + 0x234540)` map 1:1 to `ULJS00441GAME0000/SAVE.DAT` (`0x9b28` bytes, magic `NNDG`, 64-bit checksum at `0x1670e8` verified on both `GAME0000` and `SYSTEM`; full map in `tools/debug/save_layout.md`).
+  - String viewer hook: `ConvertUtf8ToUtf16` at `BASE + 0x0d1494` (`$a0 = CMessageRenderer*`, `$a1 = utf8_ptr`); safe 2048-byte scratch buffer at `a0 + 0x4940 + (((*(a0 + 0x6940) + 2) & 3) << 11)`.
+  - `tools/debug/ppsspp-plain-save.ini` sets `EncryptSave = False` inside `[SystemParam]` for plain `SAVE.DAT` capture/edit/load verification.

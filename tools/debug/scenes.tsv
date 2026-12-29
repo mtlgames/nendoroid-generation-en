@@ -1,0 +1,40 @@
+# Nendoroid Generation (ULJS00441) Phase 2 scene list for tools/debug/warp.py
+# Columns: scene<TAB>kind<TAB>proof_phase<TAB>frames<TAB>arg
+# Boot & Title screens
+boot_notice	boot_frame	boot	260	-
+boot_copyright	boot_frame	boot	1250	-
+title_start	title_start	title	200	-
+title_menu	title_menu	title	60	-
+option_menu	title_menu_opt	option	200	1
+data_install	title_menu_opt	install	220	2
+dlc_list	title_menu_opt	dlc	240	3
+# Opening dialogue & Chapter 1 title card (New Game flow)
+talk_ch1	newgame_talk	talk	600	-
+chapter_card_ch1	chapter_card	map	90	-
+# Playable 3D Field & Intermission Hub (loaded cleanly via CLoadPhase from edited save)
+field_school	save_map	map	120	0
+intermission	save_replace	im	240	-
+# Menus & Submenus (each list screen opens an entry with full party/items/missions)
+main_menu	save_map_mode	main_menu	200	8
+char_menu	save_main_sub	char_menu	200	0
+item_menu	save_main_sub	item_menu	200	1
+mission_menu	save_push	mission_menu	200	-
+obeya_party	save_map_mode	obeya_main	200	2
+obeya_equip	save_obeya_sub	obeya_equip	200	0
+obeya_members	save_obeya_sub	obeya_party	200	1
+obeya_mission	save_map_mode	obeya_mission	200	14
+save_menu	save_push	save	180	-
+load_menu	title_load	load	180	-
+# Shop (main + buy list with descriptions)
+shop_menu	save_map_mode	shop	200	17
+shop_buy	save_shop_sub	shop_buy	200	0
+# Battle (encounter banner, active command menu, victory result)
+battle_encounter	save_map_mode	battle	140	1
+battle_cmd	save_map_mode	battle	650	1
+battle_result	save_battle_win	battle	240	-
+# Dance & Nendoroid Communication (NDCH)
+dance_menu	title_replace_clean	dance_menu	220	-
+ndch_select	save_replace	ndch_sel	220	-
+ndch_room	save_replace	ndch	280	-
+# Credits / Staff Roll (scrolling credits text)
+staffroll	save_staffroll	staffroll	550	-
