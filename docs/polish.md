@@ -8,7 +8,11 @@ Phase 7 needs every box here ticked. Reviewers' Minor findings and small layout 
   `docs/boxes.tsv` already assumes this.
 - [ ] Header buttons: "Back" (33 px) touches the next icon at x 430. Move the icons or the label a few pixels.
 - [ ] Two-line place names (`area`): the dark band behind the name covers only the first line. Make it two lines high.
-- [ ] Dance setup panel: a two-line song title runs over the rule above "High Score". The original does this too.
+- [ ] Dance setup panel: a two-line song title runs over the rule above "High Score". The original does this too. The lint misses
+  it: `m2742b3c6_150` is `♪[STR BGM_NAME]`, `docs/boxes.tsv` allows `track` one line, and `madfc2c77_f0` ("A
+  Wonderful\nGeneration", `work/qa/draft/detail/dance_menu_06.png`) draws two. `compose.widest` measures each line of a name on
+  its own and `batches.width_problems` counts lines before the name is put in. Count the lines and width of the filled-in line,
+  keep that title as a test, and measure the panel again after the change.
 - [ ] Song titles: "Generation Edit." is dropped from Love-Colored Master Spark and Maiden's Capriccio in the song list
   and save details because it doesn't fit; the credits keep it. Put it back if the list gets a third line or scrolls.
 - [ ] 13 executable strings are longer than their slot (episode titles, character names in saves). Relocate them.
@@ -147,3 +151,6 @@ Phase 7 needs every box here ticked. Reviewers' Minor findings and small layout 
 - [ ] ld501491a_5239 - The Matador vows to keep improving - “Go on” and “further still” are redundant, weakening the solemn declaration - I shall continue to hone my skills.
 - [ ] lb5ad2579_6f6d - Sakura seeks sympathy for being unable to resist the cake - The cumbersome phrasing weakens her increasingly desperate attempt to justify herself before Nagato shuts her down. - Surely you can understand why I couldn't help myself once [COL SYS_CHR]Illya[COL SYS_DEF]-chan told me about it!?
 - [ ] m39fcf888_70 - Mayuri welcomes the player and invites them to stay awhile - "Take it easy!" sounds like a farewell and weakens her dreamy hospitality - Welcome to Mayushii's room! Make yourself at home~!
+- [ ] l04015110_63ae - Mayuri realizes the two of them will rescue the victims - "Mayushii and friends" suggests a larger group before Rin joins - Set them free...! You mean you and Mayushii are going to rescue them!
+- [ ] l144082e7_6f18 - Gumako asks whether she should look into the monster's eyes - First-person phrasing loses her childlike self-reference - So Gumako just has to look into your eyes, guma...?
+- [ ] l3d6f5a08_545c - Gumako still doesn't understand what the Negakurai Army is - Another brief slip into ordinary first-person speech - The [COL SYS_NAM]Negakurai Army[COL SYS_DEF] again, guma? Gumako has no idea what that is, guma.

@@ -82,6 +82,25 @@ def test_nameplates_are_checked_for_width_and_names():
     assert "px over the" in problems
 
 
+def test_each_name_keeps_its_own_honorific():
+    row = rows()["l32d3fcab_5809"]  # イセコッツ様 and ネガクライ様 in one line
+    terms = batches.glossary()
+
+    def honorifics(isekotts, negakurai):
+        text = (f"Then {isekotts} could zoom past the [COL SYS_NAM]Four Heavenly Kings[COL SYS_DEF] and be "
+                f"{negakurai} right hand! It's no DREAM!")
+        return [p for p in batches.problems(row, compose.build(row, text), terms) if "honorific" in p]
+
+    one, two = "[COL SYS_CHR]Isekotts[COL SYS_DEF]", "[COL SYS_CHR]Negakurai[COL SYS_DEF]"
+    assert honorifics(f"{one}-sama", f"{two}-sama's") == []
+    assert honorifics(f"the great {one}", f"{two}-sama's") == ["honorific イセコッツ様 needs Isekotts-sama"]
+    assert honorifics(f"{one}-sama", f"{two}'s") == ["honorific ネガクライ様 needs Negakurai-sama"]
+    # The longer name wins, and a glossary term that ends like an honorific isn't one.
+    names = [(["凛"], ["Rin"], []), (["遠坂凛"], ["Rin Tohsaka"], []), (["お嬢"], ["Miss"], []), (["お嬢様"], ["Young Lady"], [])]
+    assert batches.honorific_problems("遠坂凛さん", "Rin Tohsaka-san", names) == []
+    assert batches.honorific_problems("お嬢様", "Young Lady", names) == []
+
+
 def test_a_changed_line_is_not_a_fixed_line():
     assert review.state("a", "a", None) == "unchanged"
     assert "not confirmed" in review.state("a", "b", None)

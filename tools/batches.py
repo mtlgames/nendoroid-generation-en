@@ -197,13 +197,19 @@ def problems(row, stored, terms):
         if not any(e.lower() in flat.lower() for e in ens):
             out.append(f"glossary: {term} -> {' / '.join(ens)}")
         out += [f"glossary Avoid: {a}" for a in avoid if re.search(rf"\b{re.escape(a)}\b", flat)]
-    names = {j for jps, _, _ in terms for j in jps}
-    for form, suffix in HONORIFICS.items():
-        for n in names:
-            if n + form in jp_plain and n + form not in names and suffix not in flat.lower():
-                out.append(f"honorific {n}{form} needs {suffix}")
-                break
-    return out + width_problems(row, stored)
+    return out + honorific_problems(jp_plain, flat, terms) + width_problems(row, stored)
+
+
+def honorific_problems(jp_plain, flat, terms):
+    """Names that lost their own honorific: another name's suffix in the same line doesn't count. Both texts without tags."""
+    names = {j: ens for jps, ens, _ in terms for j in jps}
+    longest = "|".join(map(re.escape, sorted(names, key=len, reverse=True)))
+    out = []
+    for name, form in dict.fromkeys(re.findall(f"({longest})({'|'.join(HONORIFICS)})", jp_plain)):
+        wanted = [en + HONORIFICS[form] for en in names[name]]
+        if name + form not in names and not any(w.lower() in flat.lower() for w in wanted):
+            out.append(f"honorific {name}{form} needs {' / '.join(wanted)}")
+    return out
 
 
 def read_tsv(path):
