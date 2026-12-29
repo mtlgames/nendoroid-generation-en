@@ -51,6 +51,9 @@ def test_nested_identity_and_edit():
         archive.repack({"pk/a.kpd::typo": b"x"})
     with pytest.raises(ValueError, match="slot size"):
         archive.repack({"pk/a.kpd::text/msg": bytes(17)})
+    grown = archive.repack({"pk/a.kpd::text/msg": b"x" * 4097}, resize=True)
+    assert grown == sample(2048, b"pk/a.kpd", sample(16, b"text/msg", b"x" * 4097))
+    assert Archive(grown).repack({"pk/a.kpd::text/msg": b"longer"}, resize=True) == changed
 
 
 def test_bad_pointer():

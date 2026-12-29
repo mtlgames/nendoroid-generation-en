@@ -15,5 +15,6 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 | [disc-and-archives.md](disc-and-archives.md) | Prior work, ISO layout, EBOOT/ELF & relocs, `DPLK` (`.kpd`), `@ANA`, `INSDIR` PGD, DLC packs, duplicates | ISO and DPLK identity verified. Hash chains preserved. PGD contents unverified. |
 | [text.md](text.md) | All 3 text formats (`MWMS` UTF-16LE, Lua 5.1 `.lbn` UTF-8, EBOOT `.rodata` UTF-8), pointers, control codes, counts | verified |
 | [font.md](font.md) | `FTLO` layout + 3 GIM font sheets, MIPS-verified proportional VWF advance widths, space widths, free slots | verified |
+| [marker.md](marker.md) | Signed marker image, insertion, window budgets, glyph tests and coverage | tested in PPSSPP with Data Install off. See NG-1 |
 | [graphics.md](graphics.md) | Exhaustive graphics-text survey (48 unique Japanese GIMs / 53 occurrences, ISO/DLC PNGs, 3 PMF movies) | verified |
 | [debug-leads.md](debug-leads.md) | Phase 2 debug-tool leads: `default.kvs`, C++ scene/phase classes, Lua warp/event APIs, mission tables | verified |

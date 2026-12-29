@@ -2,6 +2,9 @@
 
 One line each: the reference file it belongs in, then the fact.
 
+- `references/platform-psp.md` — test Options immediately after Data Install. A game can finish installation successfully and then crash using the old installed data with new disc offsets.
+- `references/pipeline.md` (marker) — NDCH consumes square-bracket IDs as commands. Parentheses render, and the bubble needs the trailing [PAGE]. Its first appearance varies with the character's walk.
+
 - `references/pipeline.md` (Extract) — a Lua Unicode filter misses `[TALK ???]!` and a kana/kanji filter also misses `[TALK ???]……`. Include ASCII markup when classifying dialogue constants.
 - `references/platform-psp.md` (MWMS) — use the index record address for line IDs. A zero-length entry can share offset zero with a live entry. The second word of a DLC record is the pack number.
 

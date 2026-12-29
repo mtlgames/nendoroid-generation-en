@@ -185,7 +185,8 @@ def ensure_seed_save(iso: Path) -> Path:
     return sav_dir
 
 
-def run_scene(iso: Path, out_dir: Path, row: tuple[str, str, str, int, str], timeout: int = 90) -> str | None:
+def run_scene(iso: Path, out_dir: Path, row: tuple[str, str, str, int, str], timeout: int = 90,
+              *, seed=None, follow=None, dlc=None) -> str | None:
     name, kind, proof_phase, frames, arg = row
     run_dir = out_dir / "_run" / name
     shutil.rmtree(run_dir, ignore_errors=True)
@@ -194,9 +195,11 @@ def run_scene(iso: Path, out_dir: Path, row: tuple[str, str, str, int, str], tim
 
     needs_save = kind.startswith("save_") or kind == "title_load"
     ms = run_dir / "memstick"
+    if dlc:
+        shutil.copytree(dlc, ms / "PSP/GAME/ULJS00441")
     extra = []
     if needs_save:
-        sav_dir = ensure_seed_save(iso)
+        sav_dir = seed or ensure_seed_save(iso)
         psp.seed_saves(str(ms), str(sav_dir))
         extra = [f"--appendconfig={PLAIN_INI}"]
 
@@ -345,6 +348,9 @@ def run_scene(iso: Path, out_dir: Path, row: tuple[str, str, str, int, str], tim
         if is_blank:
             return f"{name}: blank final frame ({run_dir})"
 
+        if follow is not None:
+            follow(run)
+            return None
         run.save_state(str(state_tmp))
         if not state_tmp.is_file():
             return f"{name}: no savestate written"

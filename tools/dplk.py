@@ -14,7 +14,7 @@ class Entry:
     offset: int       # absolute within this archive
     size: int
     record: int       # TOC record to rewrite
-    base: int         # file offsets in this directory are relative to base
+    first: int        # index of the directory's first descendant file
 
 
 def align(size, boundary):
@@ -36,6 +36,7 @@ class Archive:
         self.unit = unit
         self.start = start
         self.entries = {}
+        self.directories = {}
         self._directory(toc, toc_size, "", start, size)
 
     def _directory(self, pos, span, prefix, base, length):
@@ -49,6 +50,7 @@ class Archive:
                 or sub != entries + table_size or sub + children_size != span
                 or self.start + rel != base or size != length):
             raise ValueError(f"{prefix}: inconsistent DPLK directory layout")
+        first = len(self.entries)
         cursor = base
         child = pos + sub
         for i in range(count):
@@ -65,47 +67,56 @@ class Archive:
             elif kind == 1:
                 if base + offset != cursor or name in self.entries:
                     raise ValueError(f"{name}: invalid file offset or duplicate path")
-                self.entries[name] = Entry(name, cursor, n, record, base)
+                self.entries[name] = Entry(name, cursor, n, record, first)
                 cursor += align(n, unit)
             else:
                 raise ValueError(f"{name}: unknown DPLK entry type {kind}")
         if child != pos + span or cursor != base + length:
             raise ValueError(f"{prefix}: directory contents do not cover declared spans")
+        self.directories[pos] = first, len(self.entries)
 
     def read(self, name):
         e = self.entries[name]
         return self.data[e.offset:e.offset + e.size]
 
-    def repack(self, edits=None, *, counts=None):
+    def repack(self, edits=None, *, counts=None, resize=False):
         """Re-emit every member, including nested archives. Use outer.kpd::path for edits.
 
-        Keep directory layout, filenames, hash chains and sector boundaries fixed.
-        Refuse changes that would move another file or need new directory spans.
+        Keep TOC layout, filenames and hash chains fixed. Opt into resize to
+        move members and recompute all ancestor directory offsets and sizes.
         """
         pending = dict(edits or {})
-        result = self._pack("", pending, counts)
+        result = self._pack("", pending, counts, resize)
         if pending:
             raise ValueError(f"unknown DPLK member: {next(iter(pending))}")
         return result
 
-    def _pack(self, prefix, pending, counts):
+    def _pack(self, prefix, pending, counts, resize):
         if counts is not None:
             counts["archives"] += 1
             counts["files"] += len(self.entries)
         out = bytearray(self.data[:self.start])
+        # Directory ranges are half-open in depth-first member order, even
+        # for empty subdirectories or adjacent zero-length files.
+        boundaries = [self.start]
         for name, e in self.entries.items():
             path = prefix + name
             if name.lower().endswith(".kpd"):
-                payload = Archive(self.read(name))._pack(path + "::", pending, counts)
+                payload = Archive(self.read(name))._pack(path + "::", pending, counts, resize)
             elif path in pending:
                 payload = pending.pop(path)
             else:
                 payload = self.read(name)
-            if align(len(payload), self.unit) != align(e.size, self.unit):
+            if not resize and align(len(payload), self.unit) != align(e.size, self.unit):
                 raise ValueError(f"{path}: edit changes the aligned slot size")
-            pack_into("<QQ", out, e.record + 8, len(out) - e.base, len(payload))
+            base = boundaries[e.first]
+            pack_into("<QQ", out, e.record + 8, len(out) - base, len(payload))
             out.extend(payload)
             out.extend(bytes(-len(payload) % self.unit))
+            boundaries.append(len(out))
+        for pos, (first, end) in self.directories.items():
+            pack_into("<QQ", out, pos + 32, boundaries[first] - self.start,
+                      boundaries[end] - boundaries[first])
         pack_into("<Q", out, 8, len(out))
         pack_into("<Q", out, 0x30, len(out) - self.start)
         return out

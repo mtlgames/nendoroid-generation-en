@@ -4,6 +4,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 
 ## Commands (run from repo root)
 - Build:    `python -X utf8 tools/build.py` -> build/nendoroid_generation_en.iso (currently Japanese). `--identity` checks the unmodified rebuild and available DLC. Keep `check_rom.check()` first.
+- Marker:   `python -X utf8 tools/marker.py --check` -> build/marker/marker.iso and work/qa/marker/. Leave Data Install off (NG-1). See docs/re/marker.md.
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 tools/smoke.py` (built ISO, cold boot to the title menu); `tools/smoke.py rom` does the original
 - Emulator: `python -X utf8 tools/skill.py emu.py IMAGE --out work/qa/NAME --route tools/routes/boot.txt --sheet` (never pipe it: the exit code is the result)

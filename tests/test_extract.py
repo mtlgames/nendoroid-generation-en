@@ -9,6 +9,7 @@ import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
 from extract import check_other, collect, scripts
+from insert import fixed, member
 from paths import ROM, ROOT
 from text_sources import Span, lua_spans, lua_text, mwm_spans, roundtrip, title_span
 
@@ -58,9 +59,25 @@ def test_nested_lua_and_punctuation():
     assert values == ["func", "[TALK ???]!"]
     assert list(filter(lua_text, values)) == ["[TALK ???]!"]
     assert lua_text("[TALK ???]……")
+    span = list(lua_spans(data))[1]
+    row = dict(offset=span.offset, size=span.size, jp=values[1])
+    assert member(data, [(row, "A much longer line!")], 0) == (
+        data[:12] + prototype("func", prototype("A much longer line!")))
     for invalid in [data[:-1], data + b"\0", data.replace(b"func\0", b"func!")]:
         with pytest.raises(ValueError):
             list(lua_spans(invalid))
+
+
+def test_message_resize_and_fixed_slots():
+    edits = [({"message": n}, text) for n, text in [(11, "Bigger"), (18, ""), (33, "z")]]
+    out = member(mwm(flags=7), edits, 7)
+    a, b, c = mwm_spans(out, 7)
+    assert a.offset == b.offset and c.offset == a.offset + 12
+    assert out[a.offset:] == "Biggerz".encode("utf-16le")
+    row = dict(offset=1, max=3, source="EBOOT.ELF", id="test")
+    assert fixed(b"!abc\0!", [(row, "x")]) == b"!x\0\0\0!"
+    with pytest.raises(ValueError, match="slot"):
+        fixed(b"!abc\0!", [(row, "abcd")])
 
 
 def test_sfo_outer_offsets_and_capacity():
