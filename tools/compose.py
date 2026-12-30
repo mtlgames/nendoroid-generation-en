@@ -24,10 +24,13 @@ TALK = re.compile(r"\[(TALK(?:_[LR])?)(?:[ 　]([^\]]*))?\]")
 TOKEN = re.compile(r"\[[^\]\n]*\]")
 TAIL = re.compile(r"(?:[\n 　]*\[PAGE\])?\n*\Z")
 CENTRED = re.compile(r"(\n*)[ 　]{4,}")
-# Rows allowed more room than their box, {id: (px, lines)}. All but the last wait for a layout task of phase 7
-# (docs/polish.md): the skill list, item names in the battle result, the values in the mission details. One copyright line
-# takes two lines, which the staff roll draws and spaces correctly.
+# Rows allowed more room than their box, {id: (px, lines)}: the layout hook (tools/fit_hook.py) squeezes them in the
+# skill list, the battle result, the mission details and the song list. One copyright line takes two lines, which the
+# staff roll draws and spaces correctly.
 ROOMIER = {
+    # The chosen song on the dance panel: one line when it fits squeezed to 0.8, else two lines raised 8 px.
+    "m2742b3c6_150": (290, 1), "m1db09151_150": (290, 1),
+    "madfc2c77_150": (280, 2),"madfc2c77_160": (200, 2), "mc412a28f_150": (280, 2), "mc412a28f_160": (200, 2),
     "mf423b4dd_1e0": (220, 1), "mff3a8f60_540": (283, 1), "mf8c3e138_20": (218, 1),
     "m49152664_1e0": (229, 1), "m49152664_e0": (233, 1), "m49152664_f0": (224, 1), "m90740923_3c0": (560, 2),
 }

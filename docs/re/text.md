@@ -101,6 +101,18 @@ Addresses are ELF addresses (load base `0x08804000`).
 - Probe recipe: warp to `option_menu`, press Cross, run about 800 frames (the system data is saved), set the breakpoint,
   press Circle, then step with `cpu.runUntilTime` (`cpu.resume` and memory breakpoints gave nothing).
 
+## 4d. Window layout, width and the hook (phase 7)
+- **verified** (disassembly, `tools/debug/windows_probe.py`, screenshots on the built disc):
+  - Each screen fills a struct and calls `0xceb58` → `0xd1d3c`: X (float, +0x10), Y (+0x14), size index (+0x24, the
+    0.6..1.4 table at `0x227578`), alignment (+0x28: 0 left, 1 centre, 2 right). The layout routine `0xd1e5c` places
+    each string at `0xd2184..0xd2220`; anchored (sliding) ones are placed again every frame at `0xd41fc`.
+  - `0xd54e4` measures a text object. In text mode 2 (menus) it counted 16 px a glyph, though the glyphs are drawn
+    proportionally: that pushed the tab labels off screen. `patches.MEASURE` measures mode 2 like mode 0.
+  - `tools/fit_hook.py` retargets `jal 0xd0b68` at `0xd228c` to code in the string pool (`relocate.write(reserve=)`),
+    which squeezes, joins or moves the strings listed in `fit_hook.FIT`, keyed by X, alignment and size index. Another
+    string with the same key is squeezed too if it is wider than the limit: run the probe before adding a row.
+  - Speech in the character's room goes through `0xceb58` from `0x102f28`; its Y is the constant at `0x102ef0`.
+
 ## 5. Control Codes & Markup Tags
 - **verified** (exhaustive scan of every `.mwm` and `.lbn` string across disc + all 11 DLCs, plus MIPS disassembly of the tag parser at `0xd2468..0xd2584`):
   - The engine compares UTF-16LE code units directly against hardcoded ASCII immediates (`0x5b` `'['`, `0x5d` `']'`, `P A G E`, `C O L`, etc.).

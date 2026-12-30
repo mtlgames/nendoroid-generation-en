@@ -32,8 +32,32 @@ def code_targets(elf):
     return targets
 
 
-def write(data, edits):
-    """data: the original ELF. edits: [(row, text)] for every executable row. Returns (ELF, ids moved)."""
+def clear_block(data, movable, size):
+    """(start, end, ids): the run of neighbouring movable slots, holding the least English, that leaves `size` bytes
+    at a 4-byte boundary once its strings move elsewhere. Only alignment zeros may lie between neighbours."""
+    slots = sorted((row["offset"], row["offset"] + row["max"] + 1, len(text.encode()), row["id"])
+                   for row, text in movable)
+    best = None
+    for i, (start, _, _, _) in enumerate(slots):
+        aligned = start + (-(start - ELF_HEADER) % 4)
+        used, ids, end = 0, set(), start
+        for pos, stop, length, rid in slots[i:]:
+            if pos < end or pos - end > 3 or any(data[end:pos]):
+                break
+            used, end = used + length, stop
+            ids.add(rid)
+            if end - aligned >= size:
+                if best is None or used < best[0]:
+                    best = used, start, end, ids
+                break
+    if best is None:
+        raise ValueError(f"no run of movable strings holds {size} bytes")
+    return best[1:]
+
+
+def write(data, edits, reserve=0):
+    """data: the original ELF. edits: [(row, text)] for every executable row. Returns (ELF, ids moved), and with
+    reserve=N also the file offset of N zero bytes at a 4-byte boundary, taken from the string pool for new code."""
     out = bytearray(data)
     movable = [(row, text) for row, text in edits if row["ptr"] and row["offset"] - ELF_HEADER not in PINNED]
     slots = [(row["offset"], row["offset"] + row["max"] + 1) for row, _ in movable]
@@ -43,11 +67,18 @@ def write(data, edits):
                 raise ValueError(f"code builds an address inside the movable slot at {start:#x}: add it to PINNED")
 
     free, long = [], []
+    start, end, cleared = clear_block(data, movable, reserve) if reserve else (0, 0, ())
+    block = start + (-(start - ELF_HEADER) % 4)
+    if reserve:
+        out[start:end] = bytes(end - start)
+        free.append([block + reserve, end])
     for row, text in edits:
         pos, cap, raw = row["offset"], row["max"], text.encode()
         if b"\0" in raw:
             raise ValueError(f"{row['id']} contains NUL")
-        if len(raw) <= cap:
+        if row["id"] in cleared:
+            long.append((row, raw))
+        elif len(raw) <= cap:
             out[pos:pos + cap + 1] = raw.ljust(cap + 1, b"\0")
             if (row, text) in movable:
                 free.append([pos + len(raw) + 1, pos + cap + 1])
@@ -76,4 +107,5 @@ def write(data, edits):
         span[0] += need
         for ptr in row["ptr"]:
             pack_into("<I", out, ptr, unpack_from("<I", data, ptr)[0] + new - row["offset"])
-    return out, [row["id"] for row, _ in long]
+    moved = [row["id"] for row, _ in long]
+    return (out, moved, block) if reserve else (out, moved)

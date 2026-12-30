@@ -3,28 +3,19 @@
 Phase 7 needs every box here ticked. Reviewers' Minor findings and small layout work go in this file.
 
 ## Engine and layout (found with the draft build, `tools/draft.py`)
-- [ ] Tab labels (`command`, `option` windows: main menu, party, shop, options): the game centres them by counting 16 px
-  per character (where it does so is not found yet: `docs/re/text.md` §4c), so English slides off the left edge ("Voice Volume" starts at x -16). Centre them by drawn width.
-  `docs/boxes.tsv` already assumes this.
-- [ ] Header buttons: "Back" (33 px) touches the next icon at x 430. Move the icons or the label a few pixels.
-- [ ] Two-line place names (`area`): the dark band behind the name covers only the first line. Make it two lines high.
-- [ ] Dance setup panel: a two-line song title runs over the rule above "High Score". The original does this too. The lint misses
-  it: `m2742b3c6_150` is `♪[STR BGM_NAME]`, `docs/boxes.tsv` allows `track` one line, and `madfc2c77_f0` ("A
-  Wonderful\nGeneration", `work/qa/draft/detail/dance_menu_06.png`) draws two. `compose.widest` measures each line of a name on
-  its own and `batches.width_problems` counts lines before the name is put in. Count the lines and width of the filled-in line,
-  keep that title as a test, and measure the panel again after the change.
-- [ ] Song titles: "Generation Edit." is dropped from Love-Colored Master Spark and Maiden's Capriccio in the song list
-  and save details because it doesn't fit; the credits keep it. Put it back if the list gets a third line or scrolls.
+- [x] Tab labels slid off the left edge: the width function counted 16 px a glyph in the menus' text mode
+  (`tools/patches.py` `MEASURE`, `docs/re/text.md` §4d).
+- [x] Header buttons: "Back" and "Gear Skill" are squeezed clear of the next icon (`tools/fit_hook.py`).
+- [x] Two-line place names: drawn on one line, as in the Japanese, so the dark band covers them (hook).
+- [x] Dance setup panel: a two-line title is joined into one line when it fits squeezed to 0.8, else stays on two lines
+  8 px higher (hook; the lint counts the filled-in line, `tests/test_fit_hook.py`).
+- [x] Song titles: "Generation Edit." is back on a second line; the song list squeezes long lines (hook).
 - [x] 13 executable strings are longer than their slot (episode titles, character names in saves). Relocate them.
-- [ ] Skill list: names over 158 px must be drawn squeezed to the cell, the widest being Jeweled Sword Zelretch (220 px, 283 with
-  " LV 24"). `docs/boxes.tsv` (`skill`) and `compose.ROOMIER` already assume it. The talent row fits since its label is "Talent:".
-- [ ] Battle result item names: draw them at 0.75x or move the count right; the row has 152 px at 1x, items reach 201 and gear 218.
-- [ ] Target window in battle: enemy names up to 206 px start left of the strip. Widen the strip or check that it reads well.
-- [ ] Mission details: values are centred on x 375, so long ones run into their label. "Area" touches Negakurai Labyrinth (180 px);
-  "Use Black★Rock Shooter" (233 px), "Mysterious Treasure 0/3" (229 px) and gear as a prize (218 px) overlap theirs. Start
-  the values after the label and squeeze them to the rule (x 312-460). `compose.ROOMIER` already assumes it.
-- [ ] Place name in the player's room: the label ("Nendoro Academy", "1F Hallway") overlaps the start of the character's speech
-  (`work/qa/draft/detail/ndch_room_04.png`). Hide or move it while she talks, then check with a two-line place name.
+- [x] Skill list: long names are squeezed to the cell (hook).
+- [x] Battle result item names: squeezed before the count (hook).
+- [x] Target window in battle: long enemy names are squeezed to the strip (hook).
+- [x] Mission details: values are centred on x 389 and squeezed to the rule (hook).
+- [x] Place name in the player's room: one line, and her speech starts 8 px lower (`tools/patches.py` `BALLOON`).
 - [x] l1a1d3e19_610c - Black★Rock Shooter is investigating what caused the attacks - The roundabout phrasing softens her normally direct voice - Probably... That's what I'm trying to find out. That's why I'm investigating the academy...
 - [x] lb93d6f66_97a1 - The creature gleefully considers its next prank - "What should I play at next~?" sounds unusually dainty for the crude, swaggering villain - Now then, what kinda trouble should I stir up next? Keh-heh-heh...!
 - [x] lb93d6f66_9a94 - Haruhi insists the creature was bluffing - "A load of nonsense" weakens her certainty that it's deliberately lying - Obviously, it was lying! What else could've caused this!?

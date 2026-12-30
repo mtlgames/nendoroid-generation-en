@@ -7,6 +7,7 @@ import check_rom
 import compose
 import credits
 import extract
+import fit_hook
 import font
 import gfx
 import insert
@@ -38,7 +39,7 @@ def texts():
 def build(output=BUILD):
     check_rom.check()
     blocks, script, stored = texts()
-    moved = insert.write(output, blocks, stored, extras(script), patches.apply)
+    moved = insert.write(output, blocks, stored, extras(script), patches.build, fit_hook.SIZE)
     print(f"{output}: {len(stored)} rows, {len(moved)} executable strings moved")
     return output
 

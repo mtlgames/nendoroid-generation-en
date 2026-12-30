@@ -3,6 +3,8 @@ address or an already patched file fails instead of being damaged.
 """
 from struct import pack_into, unpack_from
 
+import fit_hook
+
 ELF_HEADER = 0xa0  # file offset = address + this
 
 # address: (original word, new word)
@@ -18,7 +20,25 @@ NAMEPLATE = {
 # installed copy is the Japanese disc's archive (encrypted, with its offsets), so the game must go on reading the disc
 # (docs/bugs.md NG-1).
 INSTALL = {0x20e920: (0x504b2e5c, 0x4f4e2e5c)}
-ALL = {**NAMEPLATE, **INSTALL}
+# The text width function (0xd54e4) counts 16 px for every glyph in text mode 2, which the menus use and draw
+# proportionally, so English tab labels were centred as if monospaced and slid off the screen. Mode 2 is now measured by
+# the glyph widths like mode 0 (docs/re/text.md 4c).
+MEASURE = {0xd56a4: (0x14950003, 0x10000003)}  # bne $a0, $s5, +3 -> b +3
+# The character's speech in her room starts at y 18, on top of the place name; 26 keeps two lines inside the balloon.
+BALLOON = {0x102ef0: (0x3c044190, 0x3c0441d0)}  # lui $a0, 18.0f -> 26.0f
+ALL = {**NAMEPLATE, **INSTALL, **MEASURE, **BALLOON}
+
+
+def build(elf, block):
+    """Every edit, with the layout hook (tools/fit_hook.py) written into the free bytes at file offset `block`."""
+    address = block - ELF_HEADER
+    code = fit_hook.cave(address)
+    if len(code) != fit_hook.SIZE or any(elf[block:block + len(code)]):
+        raise ValueError(f"the hook's space at 0x{address:x} is not free")
+    out = bytearray(elf)
+    out[block:block + len(code)] = code
+    site, old = fit_hook.CALL
+    return apply(out, {**ALL, site: (old, fit_hook.call(address))})
 
 
 def apply(elf, edits=None):
