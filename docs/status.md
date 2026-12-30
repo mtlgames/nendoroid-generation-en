@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release. Phase 8 (QA in the emulator) passed.
+- **Phase:** 9. Release complete (v1.0 built and verified).
 - **Done:**
   - Phase 0: hooks, `tools/check.py`, `tools/smoke.py`, `rom.sha1`, PPSSPP, rulings D1–D9. Original boots to title menu with `tools/routes/boot.txt` (~5 s).
   - Phase 1: Full recon documented in `docs/re/` (`disc-and-archives.md`, `text.md`, `font.md`, `graphics.md`, `debug-leads.md`). Key facts: uncompressed `DPLK` v1.0 containers (`DATAPACK.KPD` + 451 nested KPDs), `pyeboot`-roundtrippable `EBOOT.BIN`, 3 uncompressed text sources (`.mwm` UTF-16LE, `.lbn` Lua 5.1 UTF-8, `EBOOT.ELF` `.rodata` UTF-8), custom `FTLO` bitmap font with native ASCII + proportional VWF, 48 unique Japanese GIMs (0 PMF edits needed), 11 plain-`DPLK` DLC EDATs outside the ISO.
@@ -40,10 +40,13 @@ Updated at the end of every session. Keep it to what the next session needs; his
     counts, the paused minigame's question ("Quit?"), "joined the party" on a tutorial card, cavern floors ("B10").
     NG-1 is closed: a stick with the Japanese Data Install runs with the English disc (`tools/debug/old_install.py`).
     The current build has a recorded waiver: after the last tour only one card's texture changed (compared byte by byte).
-- **Next (phase 9)**
-  - Write `tools/release.py` from the skill's `assets/release.py`, with the README's hashes and 4 page screenshots.
-  - Agent playtests of every chapter on the release candidate (`docs/playtester-brief.md` from the skill's asset).
-  - The QA waiver holds for this exact build only. A new build needs a tour of what `qa_gate.py scope` names.
+  - Phase 9 passed with `python -X utf8 tools/release.py --version 1.0`:
+    - Agent playtests ran across Chapters 1–6, Chapter 6 Finale, and Side Modes (NDCH room & Look Away! minigame, Intermission wheel), 320+ gameplay steps total (`docs/playtester-brief.md`, `work/playtest/pt_*`). Found and fixed one layout collision (`To Next LV` colliding with 6/7-digit EXP at LV 60 in `mff3a8f60_c0` -> `Next LV`), verified at LV 60 (`work/playtest/fix_verify/char_lv60_en.png`), re-toured all 6 affected jobs (`scenes__char_menu`, `stress__full`, `stress__low`, `gear_names`, `unions`, `uniques`) and passed 2-pass codex visual QA on all 12 changed sheets (`0 issues`), with all 3 exported entries in `docs/bugs.md` ticked.
+    - 4 native 480×272 page screenshots committed in `docs/screenshots/` (`01-title.png`..`04-menu.png`).
+    - `README.md`, `docs/release-readme.md`, `tools/jp_check.py`, and `tools/release.py` completed with full base ROM hashes, translation status table, known issues, and AI-assistance disclosure.
+    - Full release gate green on final build `build/nendoroid_generation_en.iso` (816,513,024 bytes, CRC32 `D1268E0E`, SHA-1 `18678f14312ed613f8a34e655075c2f907160253`): build, 47 pytest tests, smoke (3.5s), `jp_left` (0 unexpected Japanese runs across ISO + DLC), `qa_gate` (1,120 visual-QA sheets + 17 story-pass chapters), `page_shots` (4/4), `textcover` (21,043/21,072 + 29 waived), `boxes` (0 problems), `polish`/`bugs` (0 unticked), `readme` (0 placeholders), `debug_off` (signed `~PSP` EBOOT, allowed patches only).
+    - Release archive `release/Nendoroid_Generation_EN_v1.0.zip` packaged with `Nendoroid_Generation_EN_v1.0.xdelta` (3.8 MB), 12 optional DLC sidecar `.xdelta` patches (`DlcPack_01..11.EDAT`, `PARAM.PBP`), and filled `README.md`; every patch re-applied cleanly to the clean originals and passed `patchaudit.py` (`ok: no original data found in the patch`).
+- **Next:** Ready for owner review and optional GitHub release publishing (never auto-published per D9).
 - **Not seen in the game:** "Which mode?", the title of a locked minigame menu (its width is an estimate from its
   neighbours, `compose.UNVERIFIED`); the XMB title of the download content (PPSSPP has no XMB); the stat label "Charm",
   which no enemy has. `measure.py ndch_room` only fits the marker build; the tour covers that room.
