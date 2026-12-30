@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release complete (v1.0 built and verified).
+- **Phase:** 9. v1.0 published 2026-12-31: https://github.com/mtlgames/nendoroid-generation-en/releases/tag/v1.0 (repo public).
 - **Done:**
   - Phase 0: hooks, `tools/check.py`, `tools/smoke.py`, `rom.sha1`, PPSSPP, rulings D1–D9. Original boots to title menu with `tools/routes/boot.txt` (~5 s).
   - Phase 1: Full recon documented in `docs/re/` (`disc-and-archives.md`, `text.md`, `font.md`, `graphics.md`, `debug-leads.md`). Key facts: uncompressed `DPLK` v1.0 containers (`DATAPACK.KPD` + 451 nested KPDs), `pyeboot`-roundtrippable `EBOOT.BIN`, 3 uncompressed text sources (`.mwm` UTF-16LE, `.lbn` Lua 5.1 UTF-8, `EBOOT.ELF` `.rodata` UTF-8), custom `FTLO` bitmap font with native ASCII + proportional VWF, 48 unique Japanese GIMs (0 PMF edits needed), 11 plain-`DPLK` DLC EDATs outside the ISO.
@@ -46,7 +46,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - `README.md`, `docs/release-readme.md`, `tools/jp_check.py`, and `tools/release.py` completed with full base ROM hashes, translation status table, known issues, and AI-assistance disclosure.
     - Full release gate green on final build `build/nendoroid_generation_en.iso` (816,513,024 bytes, CRC32 `D1268E0E`, SHA-1 `18678f14312ed613f8a34e655075c2f907160253`): build, 47 pytest tests, smoke (3.5s), `jp_left` (0 unexpected Japanese runs across ISO + DLC), `qa_gate` (1,120 visual-QA sheets + 17 story-pass chapters), `page_shots` (4/4), `textcover` (21,043/21,072 + 29 waived), `boxes` (0 problems), `polish`/`bugs` (0 unticked), `readme` (0 placeholders), `debug_off` (signed `~PSP` EBOOT, allowed patches only).
     - Release archive `release/Nendoroid_Generation_EN_v1.0.zip` packaged with `Nendoroid_Generation_EN_v1.0.xdelta` (3.8 MB), 12 optional DLC sidecar `.xdelta` patches (`DlcPack_01..11.EDAT`, `PARAM.PBP`), and filled `README.md`; every patch re-applied cleanly to the clean originals and passed `patchaudit.py` (`ok: no original data found in the patch`).
-- **Next:** Ready for owner review and optional GitHub release publishing (never auto-published per D9).
+- **Next:** Player bug reports (GitHub issues). After the release cleanup, rebuild with `tools/build.py` and fetch the emulators again before any test.
 - **Not seen in the game:** "Which mode?", the title of a locked minigame menu (its width is an estimate from its
   neighbours, `compose.UNVERIFIED`); the XMB title of the download content (PPSSPP has no XMB); the stat label "Charm",
   which no enemy has. `measure.py ndch_room` only fits the marker build; the tour covers that room.

@@ -17,6 +17,7 @@ D1-D9 are the owner's standing answers, given with the unattended run on 2026-12
 | D7 | 2026-12-30 | Existing saves | user supplies, none | None provided; build the debug tool as usual. |
 | D8 | 2026-12-30 | Review agent | claude, codex, opencode, antigravity | codex, for every independent review. |
 | D9 | 2026-12-30 | Publishing | - | Commit and push to main. Never `gh release create`, never change the repo's visibility; the run ends at a built and verified release zip. |
+| D10 | 2026-12-31 | Publishing v1.0 | - | The owner asked to publish: repo made public, release v1.0 created. D9 still holds for later releases: each needs the owner's word. |
 
 Made by the agent during phase 6 under D6 (pre-approved, sensible defaults). The owner can overrule any of them.
 
