@@ -125,6 +125,17 @@ def kept():
     return {r[0]: r[1] for r in rows}
 
 
+@lru_cache(None)
+def redraw():
+    """Draw every texture afresh from the disc and the tracked sources, once per process: work/gfx/out is only an output,
+    so a missing, stale or partial PNG never reaches a build. Every survey texture but gfx/keep.tsv's must pass."""
+    for path in OUT.glob("g*.png"):
+        path.unlink()
+    draw()
+    if not survey() or check([]):
+        raise ValueError("graphics are incomplete or wrong (listed above)")
+
+
 def move_sprites(data, offset, rows):
     """Apply the sprite edits this copy of a texture has sprites for; returns the rows it has none for."""
     tex = ana.texture_index(data, offset)
@@ -136,8 +147,9 @@ def move_sprites(data, offset, rows):
 
 def replacements():
     """{archive member: bytes} for every redrawn texture and moved sprite, all copies."""
+    redraw()
     files, moved = {}, ana.edits(GFX)
-    for gid in done():
+    for gid in sorted(set(survey()) - set(kept())):
         new = encoded(gid)
         for path, offset in survey()[gid]:
             data = files.setdefault(path, bytearray(member(path)))

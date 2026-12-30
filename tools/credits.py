@@ -22,8 +22,7 @@ def files(rows):
     for row in rows:
         if m := re.search(r"msg_staffroll(\d\d)_00\.mwm", row["source"]):
             text = row["en"] or row["jp"]
-            wide = compose.width if row["en"] else compose.jp_width
-            widths[int(m[1]), row["message"]] = max(map(wide, text.split("\n")))
+            widths[int(m[1]), row["message"]] = max(map(compose.width, text.split("\n")))
     out = {}
     for name in MEMBERS:
         data = bytearray(gfx.member(name))

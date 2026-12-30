@@ -107,9 +107,39 @@ def repack(data, groups, number, extra=()):
     return output
 
 
-def write(output, blocks, replacements, extra=(), patch=bytes, reserve=0):
+def iso_writes(image, files):
+    """[(offset, original bytes, new bytes, name)]: every byte that putting `files` into the original disc `image` may
+    write, for romdiff.check. Derived from the original's directory, not from the built disc: a file that no longer fits
+    its sectors goes on the end, in the order of `files`; bytes past the original's end count as 0xFF."""
+    with image.open("rb") as f:
+        index = {path: (lba, n, pos) for path, lba, n, pos in iso9660.listing(f)}
+        size = end = f.seek(0, 2)
+        out = []
+
+        def put(offset, new, name):
+            f.seek(offset)
+            old = f.read(max(0, min(len(new), size - offset)))
+            out.append((offset, old + b"\xff" * (len(new) - len(old)), new, name))
+
+        for path, data in files.items():
+            lba, n, pos = index[path]
+            room = -(-n // 2048) * 2048
+            if len(data) <= room:
+                put(lba * 2048, data.ljust(room, b"\0"), path)
+            else:
+                lba, grown = end // 2048, -(-len(data) // 2048) * 2048
+                put(end, data.ljust(grown, b"\0"), path)
+                end += grown
+            put(pos + 2, iso9660.both(lba), f"{path} extent")
+            put(pos + 10, iso9660.both(len(data)), f"{path} length")
+        put(16 * 2048 + 80, iso9660.both(end // 2048), "volume size")
+    return out
+
+
+def write(output, blocks, replacements, extra=(), patch=bytes, reserve=0, log=None):
     """extra: {disc archive member: new bytes} for fonts and graphics. patch: edits the executable's code; with
-    reserve=N it is called as patch(elf, offset) with the file offset of N free bytes for new code."""
+    reserve=N it is called as patch(elf, offset) with the file offset of N free bytes for new code. log: a dict that
+    gets the expected output, "iso": iso_writes() and {sidecar name: bytes}, for tools/inserted.py."""
     if output.resolve() == ROM.resolve():
         raise ValueError("refusing to overwrite the original ISO")
     groups = defaultdict(lambda: defaultdict(list))
@@ -128,6 +158,8 @@ def write(output, blocks, replacements, extra=(), patch=bytes, reserve=0):
     for name, actual in zip(files, read_iso(output, *files)):
         if files[name] != actual:
             raise ValueError(f"ISO readback failed for {name}")
+    if log is not None:
+        log["iso"] = iso_writes(ROM, files)
     directory = output.parent / "ULJS00441"
     for scope, sources in groups.items():
         directory.mkdir(exist_ok=True)
@@ -138,4 +170,6 @@ def write(output, blocks, replacements, extra=(), patch=bytes, reserve=0):
             name = f"DlcPack_{scope[-2:]}.EDAT"
             data = repack((DLC/name).read_bytes(), sources, int(scope[-2:]))
         (directory/name).write_bytes(data)
+        if log is not None:
+            log[name] = bytes(data)
     return moved

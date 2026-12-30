@@ -28,3 +28,5 @@ One line each: the reference file it belongs in, then the fact.
 - `references/platform-psp.md` (engine patching): PPSSPPHeadless breakpoints do stop when stepping with `cpu.runUntilTime`; wrapping `psp.Run.wait_stop` logs every hit while the warp routes run. New code too far for a relative branch can be reached by retargeting an existing `jal` that already has a relocation entry.
 - `references/pipeline.md` (layout): a text width function may not measure the way the renderer draws (here 16 px a glyph in one text mode). Check measure and draw agree before moving coordinates.
 - `references/translation.md` (story pass): `qa_gate.py verdict` takes the output file name as the chapter id; the chapter files are already named `NN_name.txt`, so do not append to the report stem.
+- `references/pipeline.md` (Checks): `romdiff.py` walks a rewritten archive byte by byte; this repo's `tools/romdiff.py` counts a sector that lies wholly inside one write at once.
+- `references/platform-psp.md` (saves): PPSSPP's load panel shows four lines of SAVEDATA_DETAIL and then "...". Lint printf-built details with their values filled in.

@@ -36,10 +36,10 @@ def texts():
     return blocks, script, out
 
 
-def build(output=BUILD):
+def build(output=BUILD, log=None):
     check_rom.check()
     blocks, script, stored = texts()
-    moved = insert.write(output, blocks, stored, extras(script), patches.build, fit_hook.SIZE)
+    moved = insert.write(output, blocks, stored, extras(script), patches.build, fit_hook.SIZE, log)
     print(f"{output}: {len(stored)} rows, {len(moved)} executable strings moved")
     return output
 

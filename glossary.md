@@ -354,6 +354,6 @@ A spell card may drop its sign prefix (霊符, 恋符, 神槍) when the full nam
 - Menu labels in cells too narrow for the usual word: Prize (報酬), Terms (条件), Switch (キャラ選択, キャラ変更), Members
   (メンバー変更), Details (スキル説明), Own (所持), Full Outfit (上下セット), Use X (X必須), Sound Volume (SE音量, beside
   Music Volume and Voice Volume), Bikini Pants (ビキニ・下).
-- Song titles in the song list and the save details drop "Generation Edit."; the credits keep it.
+- Song titles keep "Generation Edit." in the song list (on a second line) and the credits; only the save details drop it.
 - Settled short forms: Fire Flamberge, Flame Prometheus, Shrine Shakedown, Rock Shooter Face, Gold Saw Face.
 - 経験値 is "experience" in text and "EXP" only on the drawn labels of the battle result.

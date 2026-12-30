@@ -22,10 +22,16 @@ Updated at the end of every session. Keep it to what the next session needs; his
     graphics members of the archives and DLC packs; lint and tests pass; `docs/polish.md` is ticked. The layout items are
     solved by `tools/fit_hook.py` and `tools/patches.py` (`docs/re/text.md` §4d). All 30 scenes render on the build.
     Phase 6's check passes again (17 story verdicts on the final text).
+    The phase 7 review's four Important findings are fixed: the build redraws every texture from tracked sources; the
+    check compares the disc with the build's planned writes (`tools/romdiff.py`) and follows every executable pointer;
+    save details are linted with their values (four lines, checked on an English save); the lint no longer widens a
+    box to the Japanese length (measured exceptions in `compose.ROOMIER`, `docs/re/text.md` §4e). Its Minor 5 (a
+    Japanese-text readback of the built disc, run from the pre-commit hook) is not done.
 - **Next (phase 8)**
   - Build the QA manifest from a tour of `build/nendoroid_generation_en.iso` and get codex verdicts (`vqa.py`).
-  - Make a new save on the English build and check the PSP save list and load panel are English: the Japanese in the
+  - Check the PSP save list with a save made by the English build (the load panel is checked): the Japanese in the
     scripted save and load shots comes from the seed save, which the original disc made.
+  - See "Which mode?" (locked minigame) on screen.
   - Stress the squeezed cells with long names (`fit_hook.FIT`: skill list, gear list, battle result, battle target,
     song list, shop names); only a throwaway build with 40 px limits has shown them squeezing.
   - See a two-line speech in the character's room (moved to y 26). `tools/debug/measure.py ndch_room` no longer finds

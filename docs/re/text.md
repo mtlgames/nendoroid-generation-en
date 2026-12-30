@@ -113,6 +113,19 @@ Addresses are ELF addresses (load base `0x08804000`).
     string with the same key is squeezed too if it is wider than the limit: run the probe before adding a row.
   - Speech in the character's room goes through `0xceb58` from `0x102f28`; its Y is the constant at `0x102ef0`.
 
+## 4e. Width exceptions and the save detail (phase 7 review)
+- The lint's limit is the measured box of `docs/boxes.tsv`; the Japanese string's length is no limit. A row over it is
+  listed with its own limit and evidence in `compose.ROOMIER`.
+- **verified** (probe and screenshots): at size 0.8 the button captions start at x 361 ("Switch"), 245 and 221
+  ("Rotate"), 227 ("Gear Skills"), 310 ("Details") and stay clear of the next icon. The character-room game menu is
+  centred on x 105 and holds more than its 111 px "What game?" (the `room` box was measured too small). The battle
+  HUD draws "Black★Rock Shooter" from x 333 to 478. Shop prices end at x 254.
+- **not seen:** "Which mode?" (a locked minigame) and the download content's XMB title in PARAM.PBP.
+- **verified** (a save made by the English disc, then its SFO detail set to the widest values, PPSSPP load panel):
+  the panel shows four lines and then "...". So the detail keeps four lines: the episode title is on its own line and
+  play time and money share one. `compose.PRINTED` fills the printf templates with their widest values for the lint.
+  A PSP's own font and line count are not checked.
+
 ## 5. Control Codes & Markup Tags
 - **verified** (exhaustive scan of every `.mwm` and `.lbn` string across disc + all 11 DLCs, plus MIPS disassembly of the tag parser at `0xd2468..0xd2584`):
   - The engine compares UTF-16LE code units directly against hardcoded ASCII immediates (`0x5b` `'['`, `0x5d` `']'`, `P A G E`, `C O L`, etc.).

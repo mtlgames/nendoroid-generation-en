@@ -33,7 +33,37 @@ ROOMIER = {
     "madfc2c77_150": (280, 2),"madfc2c77_160": (200, 2), "mc412a28f_150": (280, 2), "mc412a28f_160": (200, 2),
     "mf423b4dd_1e0": (220, 1), "mff3a8f60_540": (283, 1), "mf8c3e138_20": (218, 1),
     "m49152664_1e0": (229, 1), "m49152664_e0": (233, 1), "m49152664_f0": (224, 1), "m90740923_3c0": (560, 2),
+    "m90740923_3e0": (560, 3),  # "Produced by", a blank line and the company, the original's own three lines
+    # The rest were seen on the built disc with tools/debug/windows_probe.py and screenshots (docs/re/text.md 4e).
+    # "Black★Rock Shooter": right-aligned at x 478 in the battle HUD, left edge 333; inside the member list and plate.
+    "m5d007e13_20": (192, 1),
+    # Button captions before the next icon: "Switch" (character page, x 361), "Rotate" (equipment x 245, shop x 221),
+    # "Skills" (skill tab), "Status" (member list), "Details" (shop, x 310).
+    "mff3a8f60_40": (60, 1), "mff3a8f60_2c0": (63, 1), "mff3a8f60_2f0": (47, 1), "mb2cffb7d_250": (60, 1),
+    "mc3f5d4d5_90": (63, 1), "mc3f5d4d5_a0": (63, 1),
+    "mff3a8f60_400": (60, 1),  # "x0(1)" in the gear panel on the equipment page, x 343
+    "mff3a8f60_580": (98, 1),  # "Gear Skills" button caption, x 227, clear of the next icon
+    # The game menu in the character's room is centred on x 105 and about 150 px wide, not the 100 px of `room`.
+    # "Which mode?" belongs to a locked game and is not seen yet; the Japanese it replaces is 146 px.
+    "mb2cffb7d_f0": (111, 1), "mb2cffb7d_100": (107, 1), "mb2cffb7d_140": (120, 1),
+    # The shop's price is the original's own string, right-aligned at x 254: "12000G" starts at x 203, and the layout
+    # hook ends the item names at x 201.
+    "mc3f5d4d5_1c0": (98, 1),
+    # XMB title of the download content (PARAM.PBP): the firmware's font, not seen; the field holds 127 bytes.
+    "pdb44abe0_158": (336, 1),
 }
+# Strings the executable builds with printf (save details). Per conversion: the digits a %d can show, or the file
+# offsets (first, last) of the EBOOT rows a %s can name.
+TITLES, PEOPLE = (0x21c598, 0x21c888), (0x21c948, 0x21cae0)
+PRINTED = {
+    "e50035e6e_21c4d4": ((0x20ea74, 0x20ea74),),
+    # chapter line or "Completed Scenario Data", hours, minutes, money, character, level
+    "e50035e6e_21c504": (((0x21c540, 0x21c540), (0x21c89c, 0x21c89c)), 3, 2, 7, PEOPLE, 2),
+    "e50035e6e_21c540": (1, 2, TITLES),
+    # song, stage, character, score
+    "e50035e6e_21c55c": ((0x21cb54, 0x21cc28), (0x21ccd4, 0x21cd28), PEOPLE, 6),
+}
+PRINTF = re.compile(r"%[-+ 0#]*\d*(?:\.\d+)?[cdiouxXeEfgGs]")
 # Digits each number can show; three where nothing is listed.
 DIGITS = {
     "MONEY": 7, "REWARD_MONEY": 7, "HOUR": 2, "MINUTE": 2, "SCORE": 6, "EXP": 5, "CHAPTER_NO": 1, "PARTY_MIN": 1,
@@ -150,11 +180,10 @@ def tables():
 
 
 @lru_cache(None)
-def widest(variable, english):
-    """The widest name a variable can draw, English or Japanese, from the tables that fill it."""
-    measure = width if english else jp_width
-    return max(measure(line) for table, numbers in NAMES[variable] for number, jp, en in tables()[table]
-               if numbers is None or number in numbers for line in ((en or jp) if english else jp).split("\n"))
+def widest(variable):
+    """The widest English name a variable can draw, from the tables that fill it."""
+    return max(width(line) for table, numbers in NAMES[variable] for number, jp, en in tables()[table]
+               if numbers is None or number in numbers for line in (en or jp).split("\n"))
 
 
 def variable(token):
@@ -162,17 +191,13 @@ def variable(token):
     return re.sub(r"_?\d+$", "", token[1:-1].split(" ")[-1].upper())
 
 
-def draws_name(line):
-    return any(variable(t) in NAMES for t in TOKEN.findall(line))
-
-
-def token_width(token, english=True):
+def token_width(token):
     name = token[1:-1].split(" ")[-1].upper()
     if token.startswith("[CODE"):
         return 16
     if token.startswith(("[STR", "[NUM")):
         if variable(token) in NAMES:
-            return widest(variable(token), english)
+            return widest(variable(token))
         if name == "GOODS":
             return GOODS
         return DIGITS.get(name, 3) * widths()["0"]
@@ -185,22 +210,37 @@ def width(line):
     return sum(map(token_width, TOKEN.findall(line))) + sum(w.get(c, 16) for c in TOKEN.sub("", line))
 
 
-def jp_width(line):
-    """Width of the original line with its widest Japanese values. Kana and kanji advance by 16 less a small trim; 15 is
-    close enough for a floor."""
-    w = widths()
-    return sum(token_width(t, False) for t in TOKEN.findall(line)) + sum(w.get(c, 15) for c in TOKEN.sub("", line))
+@lru_cache(None)
+def executable_rows():
+    """{file offset: row} of the executable's strings."""
+    return {r["offset"]: r for _, rows in blocks() for r in rows if r["source"] == "EBOOT.ELF"}
+
+
+def printed(row, stored):
+    """A save detail as it can be at its longest: each %d with the widest digit, each %s with the longest English it
+    can name (itself expanded). None for a string that isn't built this way."""
+    if row["id"] not in PRINTED:
+        return None
+    digit = max("0123456789", key=widths().__getitem__)
+    fills = iter(PRINTED[row["id"]])
+
+    def fill(match):
+        what = next(fills)
+        if isinstance(what, int):
+            return digit * what
+        ranges = what if isinstance(what[0], tuple) else (what,)
+        found = [r for offset, r in executable_rows().items() for a, b in ranges if a <= offset <= b]
+        texts = [printed(r, r["en"] or r["jp"]) or r["en"] or r["jp"] for r in found]
+        return max(texts, key=lambda t: (t.count("\n"), max(map(width, t.split("\n")))))
+
+    return PRINTF.sub(fill, stored)
 
 
 def box(row):
-    """(widest line, lines) for the English of a row: the tightest window that shows it. A one-line label may be as
-    wide as the Japanese it replaces, which the original game already draws there. A line with a name in it may not:
-    nobody has seen the original draw its longest name."""
+    """(widest line, lines) for the English of a row: the tightest measured window that shows it, or the measured
+    exception in ROOMIER. The length of the Japanese is no limit: some windows scale or hold narrower fields."""
     sizes = [limits()[g] for g in windows.groups(row) if g != "speaker"]
     wide, high = min(s[0] for s in sizes), sizes[0][1]
-    if high == 1:
-        wide = max([wide, *(jp_width(line) for line in body(row).split("\n") if not draws_name(line))])
-        high = max(high, body(row).count("\n") + 1)
     more = ROOMIER.get(row["id"], (0, 0))
     return max(wide, more[0]), max(high, more[1])
 

@@ -151,7 +151,8 @@ def shown(row, stored):
 
 def width_problems(row, stored):
     wide, high = compose.box(row)
-    lines = shown(row, stored)
+    built = compose.printed(row, stored)  # a save detail is measured with its values in it
+    lines = shown(row, stored if built is None else built)
     out = [f"{compose.width(x)} px over the {wide} px line: {x!r}" for x in map(str.rstrip, lines) if compose.width(x) > wide]
     bar = compose.limits()["help"][0]
     if compose.in_help_bar(row) and compose.width("".join(lines)) > max(bar, wide):
