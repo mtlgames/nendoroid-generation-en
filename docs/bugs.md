@@ -34,3 +34,18 @@ installed offsets are a hypothesis. Trace the file selection and offsets
 during insertion work, keep translated resources consistent on both paths,
 and retest Options and New Game with a fresh install and an existing
 Japanese install before release.
+
+## 2026-12-31 playtest - nendoroid_generation_en.iso sha1 370885c3ba3f
+Evidence: `work/playtest/pt_ch3-bugs/NNNN.png|.sheetK.png|.<state>`, presses in `log.tsv`.
+
+- [x] (fixed in 18678f14: shortened "To Next LV" to "Next LV" in `mff3a8f60_c0`, giving 24+ px clearance even for 7-digit EXP; verified at LV 60 in `work/playtest/fix_verify/char_lv60_en.png`) step 0030 - text - Character Status menu - "To Next LV" label touches/collides with the 7-digit EXP number with zero spacing at LV 60 - "To Next LV2160010"
+
+## 2026-12-31 playtest - nendoroid_generation_en.iso sha1 370885c3ba3f
+Evidence: `work/playtest/pt_ch4-bugs/NNNN.png|.sheetK.png|.<state>`, presses in `log.tsv`.
+
+- [x] (fixed in 18678f14: same `mff3a8f60_c0` fix as above; verified at LV 60) step 0032 - text - Field Main Menu -> Character (Stats) - No space between the "To Next LV." label and 6-digit EXP numbers; the period touches the first digit - `To Next LV.160030`
+
+## 2026-12-31 playtest - nendoroid_generation_en.iso sha1 370885c3ba3f
+Evidence: `work/playtest/pt_ch5-bugs/NNNN.png|.sheetK.png|.<state>`, presses in `log.tsv`.
+
+- [x] (fixed in 18678f14: same `mff3a8f60_c0` fix as above; verified at LV 60) step 0040 - text - Character Status - "To Next LV" label touches 6-digit EXP value with no spacing - "To Next LV159950"

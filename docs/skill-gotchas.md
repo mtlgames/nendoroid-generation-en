@@ -43,3 +43,4 @@ One line each: the reference file it belongs in, then the fact.
 - `scripts/pool.py` (shared machine): old states stay in the folder when their job fails. After a partly failed run compare the files' times with the build's.
 - `scripts/textcover.py` / `references/emulator-qa.md` (Text coverage): a text hook at layout time also logs hidden menus that a screen prepares in advance. A string can count as shown while its real window, where it overflowed, was never opened.
 - `scripts/qa_gate.py` (scope): a job that starts from a savestate doesn't log texts the state already holds, so scope misses it after a change to that text.
+- `scripts/psp.py` (skill fix): added left analog stick keys (`aup`, `adown`, `aleft`, `aright`) via `input.analog.send` so `play.py` playtesters can walk in PSP games where 3D movement ignores the D-pad.

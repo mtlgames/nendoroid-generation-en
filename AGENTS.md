@@ -16,7 +16,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Smoke:    `python -X utf8 tools/smoke.py` (built ISO, cold boot to the title menu); `tools/smoke.py rom` does the original
 - Emulator: `python -X utf8 tools/skill.py emu.py IMAGE --out work/qa/NAME --route tools/routes/boot.txt --sheet` (never pipe it: the exit code is the result)
 - Warp:     `python -X utf8 tools/debug/warp.py regen tools/debug/scenes.tsv --rom ISO --out work/states --jobs 4 --sav-cases "work/saves/sav_*" --verify-viewer` (never ask the user to play to a scene; save editor: `tools/debug/save.py`; string viewer: `tools/debug/viewer.py`)
-- Release:  `python -X utf8 tools/release.py --version X.Y` (not written yet, phase 9; patch + verify; never publish without the user)
+- Release:  `python -X utf8 tools/release.py --version 1.0` (full gate, xdelta + DLC patches, verify, patchaudit, zip; never publish without the user)
 - Clean:    `python -X utf8 tools/skill.py clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 - Fresh clone: `git config core.hooksPath tools/hooks`
 
