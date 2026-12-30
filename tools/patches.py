@@ -14,7 +14,11 @@ NAMEPLATE = {
     0xd3948: (0x3407016f, 0x3407016b),  # right portrait: 367 -> 363
     0xd3968: (0x34040006, 0x34040005),
 }
-ALL = {**NAMEPLATE}
+# The pattern of the files that Data Install redirects to the memory stick, "DATAPACK\.KPD" -> "DATAPACK\.NOD". The
+# installed copy is the Japanese disc's archive (encrypted, with its offsets), so the game must go on reading the disc
+# (docs/bugs.md NG-1).
+INSTALL = {0x20e920: (0x504b2e5c, 0x4f4e2e5c)}
+ALL = {**NAMEPLATE, **INSTALL}
 
 
 def apply(elf, edits=None):

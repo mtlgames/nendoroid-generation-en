@@ -1,4 +1,8 @@
-"""Cold-boot a warp and capture the detail views opened from it."""
+"""Cold-boot a warp and capture the detail views opened from it.
+
+measure.py [--iso ISO --out DIR] [scene[=steps] ...]; the default image is the marker build.
+"""
+import os
 import sys
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
@@ -6,8 +10,8 @@ from pathlib import Path
 import warp
 
 ROOT = warp.ROOT
-WORK = ROOT / "work/qa/marker"
-ISO = ROOT / "build/marker/marker.iso"
+WORK = Path(os.environ.get("MEASURE_OUT") or ROOT / "work/qa/marker")
+ISO = Path(os.environ.get("MEASURE_ISO") or ROOT / "build/marker/marker.iso")
 SCENES = {r[0]: r for r in warp.read_scenes(ROOT/"tools/debug/scenes.tsv")}
 ROUTES = {
     "dance_menu": "circle:120 cross:120 down circle:120",
@@ -72,6 +76,13 @@ def route(scene):
 
 
 if __name__ == "__main__":
+    args = sys.argv[1:]
+    for flag, key in (("--iso", "MEASURE_ISO"), ("--out", "MEASURE_OUT")):
+        if flag in args:
+            i = args.index(flag)
+            os.environ[key] = str(Path(args[i + 1]).resolve())  # the workers import this module again
+            del args[i:i + 2]
+            globals()[key.removeprefix("MEASURE_").replace("OUT", "WORK")] = Path(os.environ[key])
     with ProcessPoolExecutor(max_workers=4) as pool:
-        for name in pool.map(route, sys.argv[1:] or ROUTES):
+        for name in pool.map(route, args or ROUTES):
             print(name)

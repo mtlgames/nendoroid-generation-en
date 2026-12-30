@@ -5,6 +5,7 @@ from struct import pack, pack_into
 from tempfile import TemporaryDirectory
 
 import iso9660
+import relocate
 from build import DATAPACK
 from dplk import Archive
 from extract import original_elf
@@ -117,7 +118,8 @@ def write(output, blocks, replacements, extra=(), patch=bytes):
             groups[scope][row["source"]].append((row, replacements[row["id"]]))
     disc = groups.pop("disc")
     sfo, eboot, data = read_iso(ROM, TITLE, EXE, DATAPACK)
-    elf = patch(fixed(original_elf(eboot), disc.pop("EBOOT.ELF")))
+    elf, moved = relocate.write(original_elf(eboot), disc.pop("EBOOT.ELF"))
+    elf = patch(elf)
     files = {TITLE: fixed(sfo, disc.pop("PARAM.SFO")), EXE: signed(elf),
              DATAPACK: repack(data, disc, 0, extra)}
     output.parent.mkdir(parents=True, exist_ok=True)
@@ -135,3 +137,4 @@ def write(output, blocks, replacements, extra=(), patch=bytes):
             name = f"DlcPack_{scope[-2:]}.EDAT"
             data = repack((DLC/name).read_bytes(), sources, int(scope[-2:]))
         (directory/name).write_bytes(data)
+    return moved

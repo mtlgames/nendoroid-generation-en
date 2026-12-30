@@ -1,8 +1,17 @@
 # Open bugs
 
+None.
+
+# Fixed
+
 ## NG-1 — Installed data and rebuilt archives
 
-**Release blocker.** Keep Data Install off during translation. The plain
+**Fixed in phase 7** (`tools/patches.py` `INSTALL`, decision A13). The game redirects `DATAPACK\.KPD` to the installed
+copy, which keeps the Japanese disc's offsets. The pattern now matches nothing, so the disc is always read. Verified on
+the English build: fresh install, then Options opens with installation ON (`work/qa/en/ni.png`). Still to check in
+phase 8: New Game with installed data, and a memory stick holding a Japanese install.
+
+The original report: Keep Data Install off during translation. The plain
 disc path works. Installing the original INSDIR data on a fresh marker
 stick completes, then returning to Options with installation enabled causes
 an alignment exception at PC 0x088042c0. The same actions on the original

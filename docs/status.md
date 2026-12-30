@@ -17,16 +17,23 @@ Updated at the end of every session. Keep it to what the next session needs; his
     The second phase review's one Important finding is fixed: Isekotts-sama in `l32d3fcab_5809`. `lint` now looks for each
     honorific on its own name (177 in the script, no other was wrong), and chapters 3 and 5a have new story verdicts.
     Four Important findings of the first phase review are fixed: nameplates match the glossary and the battle names, and `lint` compares them; the lost draft note is back; portrait nameplates are checked for width and drawn at 1.1x (`tools/patches.py`); drawn variables count as wide as their widest English name.
+- **Phase 7 so far:** `tools/build.py` makes the English disc and DLC sidecars (`tools/english.py`); the 13 long
+  executable strings are moved (`tools/relocate.py`); [NG-1](bugs.md) is fixed; all Minor wording findings are applied or
+  answered in `docs/polish.md`. The build boots to Options in the emulator; no full tour of it yet.
 - **Next (phase 7)**
-  - Make `tools/build.py` produce the English disc. `tools/draft.py` already does the parts: text (`insert.py`), code edits (`patches.py`), tighter font (`font.py`), credit sizes (`credits.py`), graphics (`gfx.py`). Then the DLC sidecars. `romdiff.py` must allow the four words in `patches.py`.
-  - Relocate the 13 executable strings that are longer than their slot; the draft leaves them Japanese and lists them.
-  - Work through `docs/polish.md`: layout items first (tab labels run off the left edge, "Back" touches the next icon), then the reviewers' Minor wording findings. A changed line in a chapter makes its story verdict stale: run `batches.py chapters`, `qa_gate.py init`, `review.py story NN` and `qa_gate.py verdict` again for it.
-  - Fix [NG-1](bugs.md).
+  - The 10 open layout items in `docs/polish.md`. Tab-label notes: `docs/re/text.md` §4c.
+  - **Phase 6's check fails until this is done:** the wording changes made all 17 story-pass verdicts stale. Run
+    `batches.py chapters`, `qa_gate.py init`, `review.py story 01 ... 17`, act on the findings, `qa_gate.py verdict`, then
+    `tools/translated.py`. Do it after the last text change.
+  - Write the phase 7 check: build, then confirm that only the allowed things differ from the original (PARAM.SFO; in the
+    executable the string slots, moved pointers and `patches.py` words; in the archive the text, font, credit and graphics
+    members), plus `batches.py lint`, `tools/check.py` and no `- [ ]` left in `docs/polish.md`.
 - **Not seen in the game yet (phase 8 must reach them):** the face and flag minigames (`???` in the Play menu; Mood 600 doesn't unlock them), whose flag callouts have many moved sprites (`gfx/games.ana.tsv`, g0394 and g0395); GAME OVER; Mission Clear; First Strike and Surprise Attack banners; tutorial cards; arc cards after the first. Look Away! was played: route from `ndch_room` in `tools/debug/measure.py`, `circle:220 200 200 100 down down circle:100 60 circle:100 circle:100`.
-- **Build limits** — `tools/build.py` still produces the unmodified Japanese disc. The draft and marker ISOs are for diagnosis only. Use a clean memory stick.
-- **Open bugs:** [NG-1](bugs.md) blocks release. Installed data plus the rebuilt disc crashed on entering Options. Original ISO passed the same sequence. Leave Data Install off until it is fixed in phase 7.
+- **Open bugs:** none. Use a clean memory stick for scripted runs.
 - **Not checked:** keyboard input in the PPSSPP window (`tools/ppsspp/`, default settings). Input through `emu.py` / `psp.py` is proven.
 - **Waiting on the user** (nothing blocks; the defaults below are in use):
+  - Data Install still installs, but the English game no longer reads the installed copy, so it does not shorten
+    loading (A13).
   - Stat codes (ATK, DEF, STR ...) beside numbers on the narrow panels are an exception to "no abbreviations" (A2 in `docs/decisions.md`).
   - Staff-roll names are romanised by the usual reading; most have no published spelling to check against.
   - The title logo and the Nendoroid brand logo stay as they are (A7).

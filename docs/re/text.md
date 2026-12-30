@@ -90,6 +90,17 @@ The extra scan for kana runs in other archive members found developer comments i
 - **verified** (screenshots): `staffroll/bin/staffroll_00.bin` holds the staff roll, one record per line; layout and
   sizes are in `tools/credits.py`. A line break inside a credit works and the roll spaces the next line correctly.
 
+## 4c. Where window text is drawn (phase 7, for the tab-label centring)
+Addresses are ELF addresses (load base `0x08804000`).
+- **verified** (breakpoints on the English disc, Options screen): every window string goes through `0xd4798`
+  (`a0` = text object, `a1` = UTF-16 string), called from `0xd2114` in a routine that runs in the draw pass from
+  `0x14c74`; glyphs are looked up at `0xd6730` from `0xd475c`. So the position is already in the object by then: look
+  for who creates the objects, not at the draw.
+- **checked, not it**: `0xd6ed4` is a min helper; the only `sll 3` indexing near the menus (`0xfe14c`) is an array
+  index; no float multiply by 8 or 16 sits next to a halved length.
+- Probe recipe: warp to `option_menu`, press Cross, run about 800 frames (the system data is saved), set the breakpoint,
+  press Circle, then step with `cpu.runUntilTime` (`cpu.resume` and memory breakpoints gave nothing).
+
 ## 5. Control Codes & Markup Tags
 - **verified** (exhaustive scan of every `.mwm` and `.lbn` string across disc + all 11 DLCs, plus MIPS disassembly of the tag parser at `0xd2468..0xd2584`):
   - The engine compares UTF-16LE code units directly against hardcoded ASCII immediates (`0x5b` `'['`, `0x5d` `']'`, `P A G E`, `C O L`, etc.).

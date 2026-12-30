@@ -1,4 +1,4 @@
-"""Build the PSP ISO. Phase 3 has no translation edits yet."""
+"""Build the English PSP ISO (tools/english.py). `--identity` checks the unmodified rebuild instead."""
 import argparse
 import hashlib
 import mmap
@@ -58,7 +58,7 @@ def check_dlc(folder):
     return counts
 
 
-def build(output=BUILD, *, identity=False):
+def build(output, *, identity=False):
     check_rom.check()
     if output.resolve() == ROM.resolve():
         raise ValueError("refusing to overwrite the original ISO")
@@ -85,4 +85,9 @@ if __name__ == "__main__":
     parser.add_argument("--identity", action="store_true",
                         help="verify full unmodified archive coverage and any available DLC packs")
     args = parser.parse_args()
-    build(identity=args.identity)
+    if args.identity:
+        build(BUILD.parent / "identity" / "identity.iso", identity=True)
+    else:
+        import english
+
+        english.build()

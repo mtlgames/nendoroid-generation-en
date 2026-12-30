@@ -15,6 +15,7 @@ from functools import lru_cache
 import font
 import windows
 from marker import excluded
+from relocate import PINNED
 from paths import ROOT
 
 SCRIPT = ROOT / "script"
@@ -23,8 +24,6 @@ TALK = re.compile(r"\[(TALK(?:_[LR])?)(?:[ 　]([^\]]*))?\]")
 TOKEN = re.compile(r"\[[^\]\n]*\]")
 TAIL = re.compile(r"(?:[\n 　]*\[PAGE\])?\n*\Z")
 CENTRED = re.compile(r"(\n*)[ 　]{4,}")
-# Rows whose address is also built in code (HI16/LO16): they stay in their original slot, so bytes count.
-PINNED = {0x21bc7c, 0x21bcf0, 0x21bd28, 0x21bfe4, 0x21bfac, 0x21c754, 0x21c740, 0x21c720}
 # Rows allowed more room than their box, {id: (px, lines)}. All but the last wait for a layout task of phase 7
 # (docs/polish.md): the skill list, item names in the battle result, the values in the mission details. One copyright line
 # takes two lines, which the staff roll draws and spaces correctly.
