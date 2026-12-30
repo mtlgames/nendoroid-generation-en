@@ -54,6 +54,9 @@ A defect that repeats is an `issue` on every sheet it shows on. "Minor" or "syst
 - In the item lists' sheet_help pages, only the help line at the bottom of the screen is shown, cut from the rest.
 - Small text: call it an issue only when something is wrong with it. If a word is hard to make out, read it with the rest
   of the line and with the other sheets; never answer "unreadable at sheet scale".
+- The minigames' big calls ("White down!", "Rock, Paper,") passing over the score: the original's calls cover it too.
+- The stat labels over a fighter in battle start left of the arrow and "UP"/"DOWN", as the original's do.
+- In the skills sheets, "LV" twice in one name, squeezed: the tour puts a name with a level into a row that adds its own.
 - Anything that looks the same in the original's sheet.
 
 ## Verdicts

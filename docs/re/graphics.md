@@ -3,6 +3,33 @@
 **State (phase 6):** 46 of the 48 textures are redrawn in English. g0426 (title logo) and g0004 (brand logo) are kept, see
 `gfx/keep.tsv`. `python -X utf8 tools/gfx.py check` proves it; its docstring explains the files in `gfx/`.
 
+**Seen in the game (phase 8):** every redrawn texture is on a sheet of the built disc, `work/qa/tour/<job>/`, made by
+`tools/debug/tour.py JOB`:
+
+| Texture | Job |
+|---|---|
+| g0048, g0078-g0083 / g0084-g0088 / g0089-g0091 (tutorial cards) | `tutorial_basics` / `tutorial_performer` / `tutorial_union` |
+| g0020 (GAME OVER) | `defeat` |
+| g0022 (Skill Lv.) | `battle_skills`, `battle_wheel` |
+| g0026 (OUTFIT GET!?), g0046 (results) | `focus_attack`; g0046 also `victory` |
+| g0028 (First Strike, Surprise Attack) | `openings` |
+| g0038 (stats), g0040 (ailments) | `battle_labels`; the enemy has no Charm, so that one word is only checked in the texture |
+| g0047 (Next, Done) | `victory`, `tutorial_*` |
+| g0420, g0421, g0425 (notice, copyright, title menu) | `scenes__boot_notice`, `scenes__boot_copyright`, `scenes__title_menu` |
+| g0230, g0385 (menu atlas) | `scenes__dlc_list`, `scenes__char_menu`, `shop_buy` |
+| g0232 (areas), g0247 (Data Install) | `areas`, `install` |
+| g0379 (field prompts) | Menu: `scenes__field_school`; Examine, Up, Down: `drawn_words`, played in Menu's place |
+| g0380 (Mission Clear), g0418 (credits logo) | `mission_clear`, `credits` |
+| g0248, g0249 (arc cards) | `chapter_cards` |
+| g0387-g0390 (Look Away!) | `game_look`; "Too bad...", "It's a tie!" and "Again!": `look_calls` |
+| g0391, g0392 (Face Quiz) | `game_faces` |
+| g0394, g0395 (flag calls, all eight), g0397 (rules) | `flag_calls`, `game_flags` |
+| g0399 (Ready, Go), g0402 (Mood) | `game_*`; "Finish", which no ending of the unlocked games shows: `drawn_words` |
+
+An animation (`@ANT` block, offsets from its start): +0x0C number of patterns, +0x18 their table of offsets, +0x1C its
+end. A pattern is a list of sprite numbers that ends at -1; a word usually has three (flies in, stands, fades). Running
+animations point at the lists, so `tour.patterns()` overwrites a list in RAM to play one word in another's place.
+
 **`.ana` sprite records (verified in PPSSPP by moving sprites):** `@ANA` files cut a texture into sprites. Each record
 is 0x60 bytes: u32 texture, 0, two flags; then floats u0 v0 u1 v1 at +0x10, x y at +0x20, half width and height at
 +0x30, x y again at +0x38, scale at +0x40. The origin is the screen centre with y up. Both copies of x y have to move.

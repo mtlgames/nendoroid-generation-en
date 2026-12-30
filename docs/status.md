@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator. Phase 7 (insert, fit, check) passed.
+- **Phase:** 9. Release. Phase 8 (QA in the emulator) passed.
 - **Done:**
   - Phase 0: hooks, `tools/check.py`, `tools/smoke.py`, `rom.sha1`, PPSSPP, rulings D1–D9. Original boots to title menu with `tools/routes/boot.txt` (~5 s).
   - Phase 1: Full recon documented in `docs/re/` (`disc-and-archives.md`, `text.md`, `font.md`, `graphics.md`, `debug-leads.md`). Key facts: uncompressed `DPLK` v1.0 containers (`DATAPACK.KPD` + 451 nested KPDs), `pyeboot`-roundtrippable `EBOOT.BIN`, 3 uncompressed text sources (`.mwm` UTF-16LE, `.lbn` Lua 5.1 UTF-8, `EBOOT.ELF` `.rodata` UTF-8), custom `FTLO` bitmap font with native ASCII + proportional VWF, 48 unique Japanese GIMs (0 PMF edits needed), 11 plain-`DPLK` DLC EDATs outside the ISO.
@@ -31,18 +31,22 @@ Updated at the end of every session. Keep it to what the next session needs; his
     (the replay warning's line break moved); the two width exceptions nobody has seen are flagged unverified
     (`compose.UNVERIFIED`); the build and check run without the plugin (`tools/gim.py` vendored, skill looked up only
     by QA tools, Pillow in the README). Its Minor 4 is the readback above, still not done.
-- **Next (phase 8)**
-  - Build the QA manifest from a tour of `build/nendoroid_generation_en.iso` and get codex verdicts (`vqa.py`).
-  - Check the PSP save list with a save made by the English build (the load panel is checked): the Japanese in the
-    scripted save and load shots comes from the seed save, which the original disc made.
-  - See "Which mode?" (locked minigame) on screen: its width is unverified. The XMB title of the download content needs
-    a real PSP (PPSSPP has no XMB).
-  - Stress the squeezed cells with long names (`fit_hook.FIT`: skill list, gear list, battle result, battle target,
-    song list, shop names); only a throwaway build with 40 px limits has shown them squeezing.
-  - See a two-line speech in the character's room (moved to y 26). `tools/debug/measure.py ndch_room` no longer finds
-    the greeting (its ink test expects the old position and longer text); fix that before touring the room.
-  - Install Data with a fresh stick, then New Game (NG-1).
-- **Not seen in the game yet (phase 8 must reach them):** the face and flag minigames (`???` in the Play menu; Mood 600 doesn't unlock them), whose flag callouts have many moved sprites (`gfx/games.ana.tsv`, g0394 and g0395); GAME OVER; Mission Clear; First Strike and Surprise Attack banners; tutorial cards; arc cards after the first. Look Away! was played: route from `ndch_room` in `tools/debug/measure.py`, `circle:220 200 200 100 down down circle:100 60 circle:100 circle:100`.
+  - Phase 8 passed with `python -X utf8 tools/qa.py`: the disc boots, 21,043 of 21,072 texts were drawn in the game (the
+    other 29 are waived with a reason, `docs/text_unshown.tsv`), centred text is centred, and all 1,120 contact sheets have a codex
+    verdict. The tours are `tools/debug/tour.py` (95 jobs: every menu, popup, card and minigame, stress saves) and
+    `tools/debug/talk_tour.py` (3,347 lines, no fault). Every redrawn texture was seen in the game; where is in
+    `docs/re/graphics.md`. `docs/re/debug-leads.md` §7 has the steps of a round.
+    Fixed on the way: place names, the song list and long equipment effects (`tools/fit_hook.py`), the battle's item
+    counts, the paused minigame's question ("Quit?"), "joined the party" on a tutorial card, cavern floors ("B10").
+    NG-1 is closed: a stick with the Japanese Data Install runs with the English disc (`tools/debug/old_install.py`).
+    The current build has a recorded waiver: after the last tour only one card's texture changed (compared byte by byte).
+- **Next (phase 9)**
+  - Write `tools/release.py` from the skill's `assets/release.py`, with the README's hashes and 4 page screenshots.
+  - Agent playtests of every chapter on the release candidate (`docs/playtester-brief.md` from the skill's asset).
+  - The QA waiver holds for this exact build only. A new build needs a tour of what `qa_gate.py scope` names.
+- **Not seen in the game:** "Which mode?", the title of a locked minigame menu (its width is an estimate from its
+  neighbours, `compose.UNVERIFIED`); the XMB title of the download content (PPSSPP has no XMB); the stat label "Charm",
+  which no enemy has. `measure.py ndch_room` only fits the marker build; the tour covers that room.
 - **Open bugs:** none. Use a clean memory stick for scripted runs.
 - **Not checked:** keyboard input in the PPSSPP window (`tools/ppsspp/`, default settings). Input through `emu.py` / `psp.py` is proven.
 - **Waiting on the user** (nothing blocks; the defaults below are in use):

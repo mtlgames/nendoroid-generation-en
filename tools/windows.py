@@ -152,7 +152,7 @@ def group(row):
             return "dance-result"
         return {19: "track", 20: "score", 21: "score"}.get(n, "dance")
     if key == "ndch":
-        if n in (1, 2, 28):
+        if n in (1, 2):  # 28, the question of a paused minigame, is the title of a small menu like the others
             return "popup"
         if n in (29, 30):
             return "choice"

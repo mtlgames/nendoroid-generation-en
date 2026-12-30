@@ -177,7 +177,7 @@ def g0084():
     img = gfx.original("g0084")
     title(img, "The Performer's Role")
     bubble(img)
-    speech(img, ["Haruhi-chan, a new", "\"Performer\", has joined", "the team, guma!", "",
+    speech(img, ["Haruhi-chan, a new", "\"Performer\", has joined", "the party, guma!", "",
                  "Haruhi-chan's support", "is super powerful,", "you know, guma!"], 82)
     gfx.save("g0084", img)
 

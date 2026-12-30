@@ -8,8 +8,9 @@ None.
 
 **Fixed in phase 7** (`tools/patches.py` `INSTALL`, decision A13). The game redirects `DATAPACK\.KPD` to the installed
 copy, which keeps the Japanese disc's offsets. The pattern now matches nothing, so the disc is always read. Verified on
-the English build: fresh install, then Options opens with installation ON (`work/qa/en/ni.png`). Still to check in
-phase 8: New Game with installed data, and a memory stick holding a Japanese install.
+the English build: fresh install, then Options opens with installation ON (`work/qa/en/ni.png`). Checked in
+phase 8: New Game after a fresh English install (`tour.py install`), and Options and New Game on a memory stick with
+the Japanese install, switched ON in the English game (`tools/debug/old_install.py`, exit 0).
 
 The original report: Keep Data Install off during translation. The plain
 disc path works. Installing the original INSDIR data on a fresh marker

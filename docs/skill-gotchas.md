@@ -37,3 +37,9 @@ One line each: the reference file it belongs in, then the fact.
 - `references/platform-psp.md` (layout hook): a hook keyed by position also catches other screens' strings at the same position. Look for other users of the key (`windows_probe.py --boot`), or move one of them by a pixel in code.
 - `scripts/sheet.py` / `vqa.py`: a sheet over about 1,000 px wide is unreadable once paired with the original's.
 - Git Bash: an empty `python -` opens a prompt that never ends in a background task. Always give it a heredoc with content.
+- `references/emulator-qa.md` (states): a states run that starts while the ISO is still being written gives worthless states. Wait for the exit code of the build you started, not for a line in a log an older build may have left.
+- `references/emulator-qa.md` (scripted checks): "it didn't crash" passed for a run that never left the title menu. End each scripted check on something only the right screen has (the game's own phase, a drawn text).
+- `references/emulator-qa.md` (text a game picks at random): play the game instead of hunting its random numbers. Save a state at each prompt, try every answer, keep the one that goes on.
+- `scripts/pool.py` (shared machine): old states stay in the folder when their job fails. After a partly failed run compare the files' times with the build's.
+- `scripts/textcover.py` / `references/emulator-qa.md` (Text coverage): a text hook at layout time also logs hidden menus that a screen prepares in advance. A string can count as shown while its real window, where it overflowed, was never opened.
+- `scripts/qa_gate.py` (scope): a job that starts from a savestate doesn't log texts the state already holds, so scope misses it after a change to that text.

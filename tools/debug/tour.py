@@ -28,6 +28,7 @@ import warp
 from stage import BASE, ROOT, STATES, Stage
 
 import compose
+import gfx
 import viewer
 import windows
 from paths import BUILD, ROM
@@ -693,6 +694,63 @@ def victory(s):
         s.tap("circle", 10)
 
 
+@job("battle_cmd", crop=(120, 0, 240, 200), cols=4, rows=3)
+def battle_labels(s):
+    """The drawn labels over a fighter: stats up and down (g0038) and ailments (g0040). Nanoha's attack, the first one,
+    gets each effect at 100%: 1-8 stats down, 10-18 up, 19-26 ailments."""
+    ram = b"".join(s.read(a, 0x400000) for a in range(*stage.USER_RAM, 0x400000))
+    part = records("table/skill/attackerrod_00.bin")[0][4 * 4:15 * 4]  # the game fills in fields around it
+    assert ram.count(part) == 1, f"{ram.count(part)} attack records"
+    attack = stage.USER_RAM[0] + ram.index(part) - 4 * 4
+    for effect in (*range(1, 9), *range(10, 27)):
+        s.load(STATES / "battle_cmd.ppst")
+        s.write(attack + 10 * 4, struct.pack("<4if", effect, 0, 0, 0, 100.0))  # four effects and the chance
+        s.play(MASH)
+        s.wait(548)
+        for i in range(3):
+            s.wait(16)
+            s.shot(f"effect{effect}_{i}")
+
+
+@job("field_school", cols=3, rows=4)
+def focus_attack(s):
+    """Tension: the team wheel with Focus Attack and Union Skills, the union skill list, a focus attack with its outfit
+    odds (g0026) and the outfit in the results (g0046)."""
+    flags = s.word(s.word(s.word(BASE + warp.G["prog"]) + 0x5EB8))
+    s.write(flags, struct.pack("<I", s.word(flags) | 0xC0000))  # the story unlocks the two commands
+    ram = b"".join(s.read(a, 0x400000) for a in range(*stage.USER_RAM, 0x400000))
+    parties = records("table/char/enemy_party_freemap_00.bin")
+    place = stage.USER_RAM[0] + ram.index(b"".join(parties[:3]))
+    dressed = 0x01000000  # enemy 0: a focus attack needs one who wears something
+    rows_ = [struct.unpack("<11i", p) for p in parties]
+    s.write(place, b"".join(struct.pack("<11i", *r[:7], *(dressed if e != -1 else -1 for e in r[7:])) for r in rows_))
+    s.poke("mode=1")
+    s.wait(650)
+    gauge = s.word(warp.phase_ptr(s.run, "battle") + 0xD4) + 0x4DF4
+    s.write(gauge, struct.pack("<I", 10000))
+    s.play("circle:60 cross:60 down:40")  # out and in again: the wheel is made anew
+    wheel = ready(s)
+    s.shot("focus")
+    s.play("down:40")
+    s.shot("union")
+    s.play("circle:60")
+    s.shot("unions")
+    s.load(wheel)
+    s.play("circle:60")
+    s.shot("target")
+    s.play("circle:60 circle:60")
+    for i in range(24):
+        s.play("circle:12 cross:12 square:12 triangle:12")  # one of them is the just hit
+        s.shot(f"hit{i}")
+    for i in range(42):
+        s.wait(100)
+        if 26 <= i < 36:  # the next round's attacks have begun; before that the game sets it back
+            s.poke("enemy_out=1")
+        if i > 35:
+            s.shot(f"result{i}")
+        s.tap("circle", 10)
+
+
 @job("battle_cmd")
 def defeat(s):
     s.play(MASH)
@@ -770,9 +828,112 @@ def game_look(s):
     minigame(s, 0)
 
 
+@job("ndch_room", cols=4, rows=5, crop=(0, 0, 400, 272))
+def look_calls(s):
+    """Look Away! with each hand: one of the three is a draw ("Again!", g0389), a loss shows "Too bad..." (g0387). Then
+    the game ended from its pause menu."""
+    s.poke("games=3")
+    s.play("circle:220 200 200 100 down:30 down:30 circle:100 circle:100 circle:100")
+    s.wait(140)
+    state = s.out / "call.ppst"
+    s.save(state)
+    for hand in ("left", "up", "right"):
+        s.load(state)
+        s.tap(hand, 10)
+        for i in range(16):
+            s.wait(28)
+            s.shot(f"{hand}{i}")
+    s.load(state)
+    s.play("start:60 up:20 circle:4")
+    for i in range(12):
+        s.shot(f"end{i}")
+        s.wait(12)
+
+
+def patterns(s, path, swaps):
+    """In the loaded .ana file at path, draw pattern {shown: wanted}. A pattern is a list of sprite numbers that ends at
+    -1; the @ANT block has a table of offsets to them, but running animations point at the lists, so those change. A
+    longer list runs over the next one."""
+    data = gfx.member(path)
+    block = data.index(b"@ANT")
+    count, at, end = (struct.unpack_from("<I", data, block + o)[0] for o in (0x0C, 0x18, 0x1C))
+    offsets = struct.unpack_from(f"<{count}I", data, block + at)
+    lists = data[block + offsets[0]:block + end]
+    ram = b"".join(s.read(a, 0x400000) for a in range(*stage.USER_RAM, 0x400000))
+    if ram.count(lists) != 1:
+        raise RuntimeError(f"{ram.count(lists)} times in RAM: {path}")
+    for shown, wanted in swaps.items():
+        s.write(stage.USER_RAM[0] + ram.index(lists) + offsets[shown] - offsets[0],
+                data[block + offsets[wanted]:block + offsets[wanted + 1]])
+
+
+@job("ndch_room", cols=3)
+def drawn_words(s):
+    """Drawn words no route brings up, in the place of others of their file: "Finish!" for "Ready..." (g0399), and the
+    map's Examine, Up and Down for its Menu prompt (g0379)."""
+    s.poke("games=3")
+    s.play("circle:220 200 200 100 down:30 down:30 circle:100 circle:100")
+    patterns(s, "pkdata/ndch.kpd::2d/mg.ana", {2: 9})  # each word flies in, stands and fades: three patterns
+    s.play("circle:20")
+    for i in range(6):
+        s.shot(f"finish{i}")
+        s.wait(16)
+    for name, wanted in (("examine", 12), ("up", 18), ("down", 24)):
+        s.load(STATES / "field_school.ppst")
+        patterns(s, "pkdata/mapcommon.kpd::ana/fd_menu.ana", dict.fromkeys(range(3, 9), wanted))
+        s.wait(20)
+        s.shot(name)
+
+
 @job("ndch_room")
 def game_flags(s):
     minigame(s, 1)
+
+
+@job("ndch_room", cols=2, rows=7, crop=(40, 20, 400, 100))
+def flag_calls(s):
+    """A flag game played well, for its eight calls (g0394, g0395). At each call every answer is tried from a state, and
+    the one that brings another call is kept; a wrong one ends the game."""
+    from PIL import Image
+
+    def look():
+        """call: white letter edges, not the solid white of the character's bubble; over: no orange score panel."""
+        s.run.shot("look.png")
+        with Image.open(s.out / "look.png") as im:
+            im = im.convert("RGB")
+            band = im.crop((110, 50, 300, 100)).tobytes()
+            white = bytes(min(band[i:i + 3]) > 250 for i in range(0, len(band), 3))
+            if white.count(1) > 200 and bytes([1] * 30) not in white:
+                return "call"
+            return "" if abs(im.getpixel((50, 42))[2] - 105) < 40 else "over"
+
+    def until(*wanted):
+        last = None
+        for _ in range(80):
+            s.wait(8)
+            now = look()
+            if now in wanted and now == last:  # twice: a bubble that is still growing looks like a call
+                return now
+            last = now
+        raise RuntimeError(f"never came: {wanted}")
+
+    s.poke("games=3")
+    s.play("circle:220 200 200 100 down:30 down:30 circle:100 down:30 circle:100 circle:200")
+    until("call")
+    state = s.out / "call.ppst"
+    for i in range(40):  # the "don't" calls start at the 29th
+        s.wait(8)
+        s.shot(f"call{i}")
+        s.save(state)
+        for answer in ("", "up", "down", "triangle", "cross"):
+            s.load(state)
+            if answer:
+                s.tap(answer, 1)
+            until("", "over")
+            if until("call", "over") == "call":
+                break
+        else:
+            raise RuntimeError(f"no answer to call {i} was right")
 
 
 @job("ndch_room")

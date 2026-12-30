@@ -79,11 +79,9 @@ def english():
 
 
 if __name__ == "__main__":
-    if "--keep" not in sys.argv:  # --keep: the stick of the last run
-        shutil.rmtree(OUT, ignore_errors=True)
-        OUT.mkdir(parents=True)
-        install()
-    shutil.rmtree(OUT / "english", ignore_errors=True)
+    shutil.rmtree(OUT, ignore_errors=True)
+    OUT.mkdir(parents=True)
+    install()
     archives = [p for p in STICK.rglob("DATAPACK.KPD") if p.stat().st_size > 100_000_000]
     print("installed:", *archives)
     alive = bool(archives) and english()

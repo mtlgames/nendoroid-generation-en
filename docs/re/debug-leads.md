@@ -62,6 +62,13 @@ All **verified** by the tour's screenshots. Addresses are ELF addresses.
 - On a map only the analog stick walks: `input.analog.send` (`Stage.walk`).
 - The result box of a dance picks its text while the dance loads, about 2,900 frames before it shows. Texts put in
   afterwards don't show, and swapping the table near the end crashed the game once.
+- Tension: battle object (`*(battle phase + 0xD4)`) +0x4DF4, 0 to 10000. The gauge, Focus Attack and Union Skills come
+  up only with progress flags 0x40000 and 0x80000, in the word `**(progress manager + 0x5EB8)`. Focus Attack stays grey
+  against an enemy that wears nothing (skeletons); the encounters are `table/char/enemy_party_freemap_00.bin` (44-byte
+  records, enemies in words 7-10 as 0x01000000 + id).
+- Skill effects: 1-8 lower a stat, 10-18 raise one, 19-26 are the ailments (Asleep, Smitten, Shocked, Angry, Crying,
+  Motivated, Timid, Tinnitus). A weapon attack has them in words 10-13 and the chance in word 14
+  (`table/skill/attacker*_00.bin`); the game changes other words of these records when it loads them.
 - "Rest", "Wake Up", "Endless" and "Which mode?" in the character's room come up with no flag that was tried.
 
 ## 7. A visual-QA round (phase 8)
@@ -76,5 +83,13 @@ All **verified** by the tour's screenshots. Addresses are ELF addresses.
 5. `python -X utf8 tools/qa.py` is the whole phase 8 check.
 6. `python -X utf8 tools/debug/old_install.py`: a memory stick with the Japanese Data Install (NG-1), once a build.
 
+The text log records a string when its window is laid out, and some screens (the character's room, a dance) lay out all
+their menus at once, hidden. So "shown" in the coverage check doesn't prove that anybody saw the text in its own window:
+"Do you want to stop?" stuck out of a paused minigame's menu for a whole round. Open every menu for its own shot.
+`qa_gate.py scope` has the same gap: after a text change also redo the jobs whose start state already holds the text.
+After a change to one texture, compare the old and new ISO byte by byte; `qa_gate.py waive` takes the result as its reason.
+
 Wait for `exit 0` in the build's own output, not in an old log: a state made while the ISO is being written is worthless.
+Don't run `build.py`, `inserted.py` and `translated.py` at the same time: a redraw empties `work/gfx/out/` first, and the
+other one then reports textures "not redrawn".
 The machine is shared: more than about five emulators of ours, and jobs fail with "debugger port never opened".

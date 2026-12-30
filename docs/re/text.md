@@ -113,6 +113,9 @@ Addresses are ELF addresses (load base `0x08804000`).
     string with the same key is squeezed too if it is wider than the limit: run the probe before adding a row.
   - Speech in the character's room goes through `0xceb58` from `0x102f28`; its Y is the constant at `0x102ef0`.
 - **verified** (phase 8 tours):
+  - Joining: a two-line string with the JOIN flag goes on one line down to a squeeze of 0.6 (it was 0.8); below that it
+    keeps two lines. Place names need 0.6. The song list (x 34) joins too: its highlight is one line high.
+  - An equipment effect ("Maximum HP +50%") is at x 343 in a panel that ends at x 468: 120 px.
   - The battle's item list: names at x 8, counts right-aligned at the constant of `0xb2b18` (moved from 220 to 244).
     The item's help below it uses three lines of 270 px, the same message as the menu's help bar.
   - The name over the portrait when an item is used: the constant at `0x1202d0` (moved from 376 to 378, out of the way of

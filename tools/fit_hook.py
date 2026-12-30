@@ -25,7 +25,7 @@ FIT = (
     (145, LEFT, 4, 150, None, False),    # battle result: item name before its count
     (478, RIGHT, 2, 140, None, False),   # battle: target names over their strip
     (376, CENTRE, 2, 138, 389, False),   # mission details: values, clear of their labels
-    (34, LEFT, 2, 137, None, False),     # dance: song list
+    (34, LEFT, 2, 137, None, JOIN),      # dance: song list, one line inside the highlight
     (23, LEFT, 2, 168, None, JOIN),      # dance: chosen song over "High Score"
     (120, CENTRE, 3, 232, None, JOIN),   # place name: one line on its dark band, as in the Japanese
     (32, LEFT, 2, 154, None, False),     # equipment: gear list, before its scroll bar at x 188
