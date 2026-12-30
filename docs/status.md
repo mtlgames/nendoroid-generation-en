@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 7. Insert, fit, check. Phase 6 (translation and graphics) passed.
+- **Phase:** 8. QA in the emulator. Phase 7 (insert, fit, check) passed.
 - **Done:**
   - Phase 0: hooks, `tools/check.py`, `tools/smoke.py`, `rom.sha1`, PPSSPP, rulings D1–D9. Original boots to title menu with `tools/routes/boot.txt` (~5 s).
   - Phase 1: Full recon documented in `docs/re/` (`disc-and-archives.md`, `text.md`, `font.md`, `graphics.md`, `debug-leads.md`). Key facts: uncompressed `DPLK` v1.0 containers (`DATAPACK.KPD` + 451 nested KPDs), `pyeboot`-roundtrippable `EBOOT.BIN`, 3 uncompressed text sources (`.mwm` UTF-16LE, `.lbn` Lua 5.1 UTF-8, `EBOOT.ELF` `.rodata` UTF-8), custom `FTLO` bitmap font with native ASCII + proportional VWF, 48 unique Japanese GIMs (0 PMF edits needed), 11 plain-`DPLK` DLC EDATs outside the ISO.
@@ -17,17 +17,20 @@ Updated at the end of every session. Keep it to what the next session needs; his
     The second phase review's one Important finding is fixed: Isekotts-sama in `l32d3fcab_5809`. `lint` now looks for each
     honorific on its own name (177 in the script, no other was wrong), and chapters 3 and 5a have new story verdicts.
     Four Important findings of the first phase review are fixed: nameplates match the glossary and the battle names, and `lint` compares them; the lost draft note is back; portrait nameplates are checked for width and drawn at 1.1x (`tools/patches.py`); drawn variables count as wide as their widest English name.
-- **Phase 7 so far:** `tools/build.py` makes the English disc and DLC sidecars (`tools/english.py`); the 13 long
-  executable strings are moved (`tools/relocate.py`); [NG-1](bugs.md) is fixed; all Minor wording findings are applied or
-  answered in `docs/polish.md`. The build boots to Options in the emulator; no full tour of it yet.
-- **Next (phase 7)**
-  - The 10 open layout items in `docs/polish.md`. Tab-label notes: `docs/re/text.md` §4c.
-  - **Phase 6's check fails until this is done:** the wording changes made all 17 story-pass verdicts stale. Run
-    `batches.py chapters`, `qa_gate.py init`, `review.py story 01 ... 17`, act on the findings, `qa_gate.py verdict`, then
-    `tools/translated.py`. Do it after the last text change.
-  - Write the phase 7 check: build, then confirm that only the allowed things differ from the original (PARAM.SFO; in the
-    executable the string slots, moved pointers and `patches.py` words; in the archive the text, font, credit and graphics
-    members), plus `batches.py lint`, `tools/check.py` and no `- [ ]` left in `docs/polish.md`.
+  - Phase 7 passed with `python -X utf8 tools/inserted.py`: the build differs from the original only in PARAM.SFO's title,
+    the executable's strings, moved pointers, `tools/patches.py` words and the layout hook, and the text, font, credit and
+    graphics members of the archives and DLC packs; lint and tests pass; `docs/polish.md` is ticked. The layout items are
+    solved by `tools/fit_hook.py` and `tools/patches.py` (`docs/re/text.md` §4d). All 30 scenes render on the build.
+    Phase 6's check passes again (17 story verdicts on the final text).
+- **Next (phase 8)**
+  - Build the QA manifest from a tour of `build/nendoroid_generation_en.iso` and get codex verdicts (`vqa.py`).
+  - Make a new save on the English build and check the PSP save list and load panel are English: the Japanese in the
+    scripted save and load shots comes from the seed save, which the original disc made.
+  - Stress the squeezed cells with long names (`fit_hook.FIT`: skill list, gear list, battle result, battle target,
+    song list, shop names); only a throwaway build with 40 px limits has shown them squeezing.
+  - See a two-line speech in the character's room (moved to y 26). `tools/debug/measure.py ndch_room` no longer finds
+    the greeting (its ink test expects the old position and longer text); fix that before touring the room.
+  - Install Data with a fresh stick, then New Game (NG-1).
 - **Not seen in the game yet (phase 8 must reach them):** the face and flag minigames (`???` in the Play menu; Mood 600 doesn't unlock them), whose flag callouts have many moved sprites (`gfx/games.ana.tsv`, g0394 and g0395); GAME OVER; Mission Clear; First Strike and Surprise Attack banners; tutorial cards; arc cards after the first. Look Away! was played: route from `ndch_room` in `tools/debug/measure.py`, `circle:220 200 200 100 down down circle:100 60 circle:100 circle:100`.
 - **Open bugs:** none. Use a clean memory stick for scripted runs.
 - **Not checked:** keyboard input in the PPSSPP window (`tools/ppsspp/`, default settings). Input through `emu.py` / `psp.py` is proven.

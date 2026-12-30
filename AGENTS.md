@@ -9,6 +9,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Text:     `python -X utf8 tools/batches.py lint | fix FILE [--dry] | fit "text" --id ID` (review fixes are id<TAB>English rows; `tools/compose.py` adds tags, wrap and codes)
 - Graphics: `python -X utf8 tools/gfx.py draw | check` (work/gfx/out/ is redrawn from the disc by `tools/gfx_*.py` and `gfx/`)
 - Reviews:  `python -X utf8 tools/review.py batch bNNN | story NN | verify | open` (`verify` after any fix of a finding); `tools/translated.py` is the whole phase 6 check
+- Layout:   `python -X utf8 tools/debug/windows_probe.py ISO SCENE "steps" [--boot]` prints each window string's X, alignment and size; limits live in `tools/fit_hook.py` (docs/re/text.md §4d). `tools/inserted.py` is the phase 7 check.
 - Views:    `python -X utf8 tools/debug/measure.py --iso build/nendoroid_generation_en.iso --out work/qa/en [scene[=steps]]`
 - Smoke:    `python -X utf8 tools/smoke.py` (built ISO, cold boot to the title menu); `tools/smoke.py rom` does the original
 - Emulator: `python -X utf8 tools/skill.py emu.py IMAGE --out work/qa/NAME --route tools/routes/boot.txt --sheet` (never pipe it: the exit code is the result)
