@@ -13,7 +13,7 @@ import insert
 import windows
 from dplk import Archive
 from paths import ROM, ROOT
-from skill import SCRIPTS
+from skill import require
 
 ISO = ROOT / "build/marker/marker.iso"
 WORK = ROOT / "work/qa/marker"
@@ -140,6 +140,7 @@ def check():
         subprocess.run([sys.executable, "-X", "utf8", script, *args], cwd=ROOT,
                        stdin=subprocess.DEVNULL, check=True)
 
+    SCRIPTS = require()
     run(Path(SCRIPTS)/"emu.py", ISO, "--out", WORK/"smoke", "--route",
         "tools/routes/boot.txt", "--smoke")
     run("tools/debug/warp.py", "regen", "tools/debug/scenes.tsv", "--rom", ISO,

@@ -24,13 +24,9 @@ import re
 import sys
 from functools import lru_cache
 
+import ana
+import gim
 from paths import ROM, ROOT
-from skill import SCRIPTS
-
-sys.path.append(SCRIPTS)
-import gim  # noqa: E402
-
-import ana  # noqa: E402
 
 SURVEY = ROOT / "docs/re/graphics.md"
 WORK = ROOT / "work/gfx"

@@ -120,11 +120,22 @@ Addresses are ELF addresses (load base `0x08804000`).
   ("Rotate"), 227 ("Gear Skills"), 310 ("Details") and stay clear of the next icon. The character-room game menu is
   centred on x 105 and holds more than its 111 px "What game?" (the `room` box was measured too small). The battle
   HUD draws "Black★Rock Shooter" from x 333 to 478. Shop prices end at x 254.
-- **not seen:** "Which mode?" (a locked minigame) and the download content's XMB title in PARAM.PBP.
+- **unverified** (`compose.UNVERIFIED`; lint names them on every run): "Which mode?" is a locked minigame's menu,
+  allowed 120 px (the Japanese is 146), and nothing shows it uses the room menu's layout. The download content's XMB
+  title in PARAM.PBP is allowed 336 px; the firmware draws it, and only the 127-byte field is known.
 - **verified** (a save made by the English disc, then its SFO detail set to the widest values, PPSSPP load panel):
   the panel shows four lines and then "...". So the detail keeps four lines: the episode title is on its own line and
-  play time and money share one. `compose.PRINTED` fills the printf templates with their widest values for the lint.
-  A PSP's own font and line count are not checked.
+  play time and money share one. A PSP's own font and line count are not checked.
+
+## 4f. printf strings and the values they get
+`compose.PRINTED` fills every executable string that has a conversion, and the lint measures the result (read from the
+disassembly, addresses as ELF addresses; a test fails on a new string that isn't listed). Not seen on screen.
+- The save-data warnings go through `0x167538`: 320 KB (`0x162b34`, `0x162d20`, `0x163eec`, `0x1640d8`, `0x168cfc`),
+  352 KB (`0x169564`).
+- Data install: "about %d minutes" gets 4 (`0x165254`); the two "%dMB" strings get the install size rounded up to MB
+  (`0x1651c8`, `0x165a60`), about 292, so three digits.
+- The two "You need %dKB more" strings are shortfalls; six digits cover the whole install.
+- "%s" in "Install data for" and "System data for" is the game's title (`0x20ea74`).
 
 ## 5. Control Codes & Markup Tags
 - **verified** (exhaustive scan of every `.mwm` and `.lbn` string across disc + all 11 DLCs, plus MIPS disassembly of the tag parser at `0xd2468..0xd2584`):

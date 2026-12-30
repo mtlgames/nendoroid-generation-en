@@ -27,11 +27,16 @@ Updated at the end of every session. Keep it to what the next session needs; his
     save details are linted with their values (four lines, checked on an English save); the lint no longer widens a
     box to the Japanese length (measured exceptions in `compose.ROOMIER`, `docs/re/text.md` §4e). Its Minor 5 (a
     Japanese-text readback of the built disc, run from the pre-commit hook) is not done.
+    The second phase 7 review's three Important findings are fixed: all 16 printf strings are linted with their values
+    (the replay warning's line break moved); the two width exceptions nobody has seen are flagged unverified
+    (`compose.UNVERIFIED`); the build and check run without the plugin (`tools/gim.py` vendored, skill looked up only
+    by QA tools, Pillow in the README). Its Minor 4 is the readback above, still not done.
 - **Next (phase 8)**
   - Build the QA manifest from a tour of `build/nendoroid_generation_en.iso` and get codex verdicts (`vqa.py`).
   - Check the PSP save list with a save made by the English build (the load panel is checked): the Japanese in the
     scripted save and load shots comes from the seed save, which the original disc made.
-  - See "Which mode?" (locked minigame) on screen.
+  - See "Which mode?" (locked minigame) on screen: its width is unverified. The XMB title of the download content needs
+    a real PSP (PPSSPP has no XMB).
   - Stress the squeezed cells with long names (`fit_hook.FIT`: skill list, gear list, battle result, battle target,
     song list, shop names); only a throwaway build with 40 px limits has shown them squeezing.
   - See a two-line speech in the character's room (moved to y 26). `tools/debug/measure.py ndch_room` no longer finds

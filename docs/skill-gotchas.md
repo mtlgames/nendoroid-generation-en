@@ -30,3 +30,4 @@ One line each: the reference file it belongs in, then the fact.
 - `references/translation.md` (story pass): `qa_gate.py verdict` takes the output file name as the chapter id; the chapter files are already named `NN_name.txt`, so do not append to the report stem.
 - `references/pipeline.md` (Checks): `romdiff.py` walks a rewritten archive byte by byte; this repo's `tools/romdiff.py` counts a sector that lies wholly inside one write at once.
 - `references/platform-psp.md` (saves): PPSSPP's load panel shows four lines of SAVEDATA_DETAIL and then "...". Lint printf-built details with their values filled in.
+- `SKILL.md` (copy into `tools/`): the list of helpers the build imports leaves out `gim.py` on PSP; a skill script imported by the build also breaks a plugin-less clone. Look the skill up only when a QA tool runs, and test a fresh clone with `TRANSLATE_SKILL` pointing nowhere.

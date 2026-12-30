@@ -30,11 +30,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "tools"))
 from paths import ROM  # noqa: E402
-from skill import SCRIPTS  # noqa: E402
-
-sys.path.append(str(SCRIPTS))
+from skill import lazy, require  # noqa: E402
 import iso9660  # noqa: E402
-import psp  # noqa: E402
+
+psp = lazy("psp")
 
 BASE_ADDR = 0x08804000
 BP_UTF8 = BASE_ADDR + 0x0D1494  # ConvertUtf8ToUtf16(this=$a0, utf8_ptr=$a1, out_len=$a2)
@@ -331,7 +330,7 @@ def view_strings(iso: Path, out_dir: Path, items: list[tuple[str, str]], raw: bo
     (out_dir / "cover.log").write_text("\n".join(cover_lines) + "\n", encoding="utf-8")
     if sheet:
         subprocess.run(
-            [sys.executable, "-X", "utf8", str(Path(SCRIPTS) / "sheet.py"),
+            [sys.executable, "-X", "utf8", str(Path(require()) / "sheet.py"),
              str(out_dir / "v*.png"), "--out", str(out_dir / "sheet.png"), "--cols", "2"],
             check=True,
         )

@@ -37,7 +37,8 @@ Known issues: <none known / see [Issues](../../issues)>.
 
 ## Build your own patched ROM
 
-Needs Python 3.12+ and your own dump of the Japanese game. Install the test and extraction dependencies with `python -m pip install pytest pyeboot==0.3.0`.
+Needs Python 3.12+ and your own dump of the Japanese game. Install the dependencies (Pillow redraws the textures,
+pyeboot reads the executable, pytest runs the check) with `python -m pip install pillow pyeboot==0.3.0 pytest`.
 
 ```sh
 git clone https://github.com/mtlgames/nendoroid-generation-en

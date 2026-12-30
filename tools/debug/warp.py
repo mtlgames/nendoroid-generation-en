@@ -28,12 +28,10 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "tools"))
 sys.path.insert(0, str(ROOT / "tools/debug"))
 from paths import ROM  # noqa: E402
-from skill import SCRIPTS  # noqa: E402
+from skill import lazy  # noqa: E402
 import save as savemod  # noqa: E402
 
-sys.path.append(str(SCRIPTS))
-import pool  # noqa: E402
-import psp  # noqa: E402
+pool, psp = lazy("pool"), lazy("psp")
 
 BASE_ADDR = 0x08804000
 PLAIN_INI = Path(__file__).resolve().parent / "ppsspp-plain-save.ini"

@@ -1,12 +1,15 @@
 """What the phase 7 check (tools/inserted.py) must catch: a graphics cache that isn't complete, a changed volume size,
 and a save detail that only fits before its values are filled in."""
+import os
+import subprocess
 import sys
 from pathlib import Path
 from struct import pack_into
 
 import pytest
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "tools"))
 
 import compose  # noqa: E402
 import gfx  # noqa: E402
@@ -61,6 +64,26 @@ def test_save_detail_is_measured_with_its_values():
     assert compose.width(compose.printed(row, 'Chapter %d, Episode %d: "%s"')) > compose.box(row)[0]
     built = compose.printed(row, row["en"])
     assert "Holy Tree" in built and max(map(compose.width, built.split("\n"))) <= compose.box(row)[0]
+
+
+def test_every_printf_string_is_measured_with_values():
+    rows = compose.executable_rows().values()
+    assert {r["id"] for r in rows if compose.PRINTF.search(r["jp"])} == set(compose.PRINTED)
+
+
+def test_replay_warning_is_measured_with_its_size():
+    row = compose.executable_rows()[0x21de00]
+    old = compose.printed(row, "Saving replay data needs at least %dKB")
+    assert "320KB" in old and compose.width(old) > compose.box(row)[0]
+    built = compose.printed(row, row["en"])
+    assert max(map(compose.width, built.split("\n"))) <= compose.box(row)[0]
+
+
+def test_build_and_check_import_without_the_skill(tmp_path):
+    env = dict(os.environ, TRANSLATE_SKILL=str(tmp_path / "absent"))
+    code = ("import sys; sys.path[:0] = ['tools', 'tools/debug']; "
+            "import build, inserted, batches, marker, smoke, save, warp, viewer")
+    subprocess.run([sys.executable, "-X", "utf8", "-c", code], cwd=ROOT, env=env, stdin=subprocess.DEVNULL, check=True)
 
 
 def test_every_volume_byte_is_part_of_a_write(tmp_path):

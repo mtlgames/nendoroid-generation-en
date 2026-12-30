@@ -10,6 +10,9 @@ from pathlib import Path
 import warp
 
 sys.path.insert(0, str(warp.ROOT / "tools"))
+from skill import require  # noqa: E402
+
+require()
 import psp  # noqa: E402
 
 BASE = 0x08804000

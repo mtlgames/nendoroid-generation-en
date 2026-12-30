@@ -380,6 +380,8 @@ def check_all(units, terms, strict):
             bad.append(f"{u.id}: no English: {u.row['jp'][:40]!r}")
     print(f"{len(units)} lines, {sum(bool(u.en) for u in units.values())} translated, {len(bad)} problems")
     print("\n".join(bad[:200]))
+    for rid, (wide, _, why) in compose.UNVERIFIED.items():
+        print(f"unverified width: {rid} is allowed {wide} px: {why}")
     return 1 if bad else 0
 
 

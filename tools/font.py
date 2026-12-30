@@ -18,8 +18,6 @@ CELL, COLUMNS, PER_SHEET = 18, 28, 784
 
 def tighten(flo, sheet):
     """The layout with each printable ASCII glyph trimmed to its inked columns (sheet: fonttexture0's GIM)."""
-    from skill import SCRIPTS
-    sys.path.append(SCRIPTS)
     import gim
 
     sheet = bytes(sheet)

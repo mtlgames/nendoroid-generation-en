@@ -44,19 +44,30 @@ ROOMIER = {
     "mff3a8f60_400": (60, 1),  # "x0(1)" in the gear panel on the equipment page, x 343
     "mff3a8f60_580": (98, 1),  # "Gear Skills" button caption, x 227, clear of the next icon
     # The game menu in the character's room is centred on x 105 and about 150 px wide, not the 100 px of `room`.
-    # "Which mode?" belongs to a locked game and is not seen yet; the Japanese it replaces is 146 px.
-    "mb2cffb7d_f0": (111, 1), "mb2cffb7d_100": (107, 1), "mb2cffb7d_140": (120, 1),
+    "mb2cffb7d_f0": (111, 1), "mb2cffb7d_100": (107, 1),
     # The shop's price is the original's own string, right-aligned at x 254: "12000G" starts at x 203, and the layout
     # hook ends the item names at x 201.
     "mc3f5d4d5_1c0": (98, 1),
-    # XMB title of the download content (PARAM.PBP): the firmware's font, not seen; the field holds 127 bytes.
-    "pdb44abe0_158": (336, 1),
 }
-# Strings the executable builds with printf (save details). Per conversion: the digits a %d can show, or the file
-# offsets (first, last) of the EBOOT rows a %s can name.
-TITLES, PEOPLE = (0x21c598, 0x21c888), (0x21c948, 0x21cae0)
+# Rows over their box that nobody has seen drawn, {id: (px, lines, why)}: lint allows the width, so the check can run,
+# and names each one on every run. Phase 8 or a PSP has to show them; neither width is a measurement.
+UNVERIFIED = {
+    "mb2cffb7d_140": (120, 1, '"Which mode?" is a locked minigame\'s menu; its layout is not known'),
+    "pdb44abe0_158": (336, 1, "the download content's XMB title (PARAM.PBP) is drawn by the PSP's firmware"),
+}
+# Every string the executable builds with printf. Per conversion: a number (the digits a %d can show), a string (the
+# value its caller always passes), or the file offsets (first, last) of the EBOOT rows a %s can name. The values come
+# from the callers (docs/re/text.md 4f).
+TITLES, PEOPLE, GAME = (0x21c598, 0x21c888), (0x21c948, 0x21cae0), (0x20ea74, 0x20ea74)
 PRINTED = {
-    "e50035e6e_21c4d4": ((0x20ea74, 0x20ea74),),
+    # KB short of saving or installing; the install takes about 292 MB, so six digits.
+    "e50035e6e_20d2d8": (6,), "e50035e6e_20d4b0": (6,),
+    "e50035e6e_20dca8": (GAME,), "e50035e6e_21c4d4": (GAME,),
+    "e50035e6e_21b934": (3,), "e50035e6e_21c068": (3,),  # MB the data install needs
+    "e50035e6e_21b9b4": ("4",),  # minutes
+    # KB the save-data warnings ask for
+    "e50035e6e_21d068": ("320",), "e50035e6e_21d18c": ("320",), "e50035e6e_21d948": ("320",),
+    "e50035e6e_21da34": ("320",), "e50035e6e_21de00": ("320",), "e50035e6e_21d554": ("352",),
     # chapter line or "Completed Scenario Data", hours, minutes, money, character, level
     "e50035e6e_21c504": (((0x21c540, 0x21c540), (0x21c89c, 0x21c89c)), 3, 2, 7, PEOPLE, 2),
     "e50035e6e_21c540": (1, 2, TITLES),
@@ -217,8 +228,8 @@ def executable_rows():
 
 
 def printed(row, stored):
-    """A save detail as it can be at its longest: each %d with the widest digit, each %s with the longest English it
-    can name (itself expanded). None for a string that isn't built this way."""
+    """A printf string as it can be at its longest: each %d with its caller's value or the widest digit, each %s with
+    the longest English it can name (itself expanded). None for a string that isn't built this way."""
     if row["id"] not in PRINTED:
         return None
     digit = max("0123456789", key=widths().__getitem__)
@@ -228,6 +239,8 @@ def printed(row, stored):
         what = next(fills)
         if isinstance(what, int):
             return digit * what
+        if isinstance(what, str):
+            return what
         ranges = what if isinstance(what[0], tuple) else (what,)
         found = [r for offset, r in executable_rows().items() for a, b in ranges if a <= offset <= b]
         texts = [printed(r, r["en"] or r["jp"]) or r["en"] or r["jp"] for r in found]
@@ -238,10 +251,10 @@ def printed(row, stored):
 
 def box(row):
     """(widest line, lines) for the English of a row: the tightest measured window that shows it, or the measured
-    exception in ROOMIER. The length of the Japanese is no limit: some windows scale or hold narrower fields."""
+    exception in ROOMIER (or the unverified one in UNVERIFIED). The length of the Japanese is no limit: some windows scale or hold narrower fields."""
     sizes = [limits()[g] for g in windows.groups(row) if g != "speaker"]
     wide, high = min(s[0] for s in sizes), sizes[0][1]
-    more = ROOMIER.get(row["id"], (0, 0))
+    more = ROOMIER.get(row["id"]) or UNVERIFIED.get(row["id"], (0, 0))
     return max(wide, more[0]), max(high, more[1])
 
 
