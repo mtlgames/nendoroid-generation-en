@@ -11,6 +11,8 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Reviews:  `python -X utf8 tools/review.py batch bNNN | story NN | verify | open` (`verify` after any fix of a finding); `tools/translated.py` is the whole phase 6 check
 - Layout:   `python -X utf8 tools/debug/windows_probe.py ISO SCENE "steps" [--boot]` prints each window string's X, alignment and size; limits live in `tools/fit_hook.py` (docs/re/text.md §4d). `tools/inserted.py` is the phase 7 check.
 - Views:    `python -X utf8 tools/debug/measure.py --iso build/nendoroid_generation_en.iso --out work/qa/en [scene[=steps]]`
+- Tours:    `python -X utf8 tools/debug/tour.py [JOB ...]` (every menu, popup and card), `tools/debug/talk_tour.py` (every dialogue line) -> work/qa/tour; `--jp` makes the original's sheets. A whole review round: docs/re/debug-leads.md §7
+- QA:       `python -X utf8 tools/qa.py` (the whole phase 8 check); `tools/qa.py init` first takes new sheets into its manifest
 - Smoke:    `python -X utf8 tools/smoke.py` (built ISO, cold boot to the title menu); `tools/smoke.py rom` does the original
 - Emulator: `python -X utf8 tools/skill.py emu.py IMAGE --out work/qa/NAME --route tools/routes/boot.txt --sheet` (never pipe it: the exit code is the result)
 - Warp:     `python -X utf8 tools/debug/warp.py regen tools/debug/scenes.tsv --rom ISO --out work/states --jobs 4 --sav-cases "work/saves/sav_*" --verify-viewer` (never ask the user to play to a scene; save editor: `tools/debug/save.py`; string viewer: `tools/debug/viewer.py`)

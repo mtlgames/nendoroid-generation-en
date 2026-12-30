@@ -31,3 +31,9 @@ One line each: the reference file it belongs in, then the fact.
 - `references/pipeline.md` (Checks): `romdiff.py` walks a rewritten archive byte by byte; this repo's `tools/romdiff.py` counts a sector that lies wholly inside one write at once.
 - `references/platform-psp.md` (saves): PPSSPP's load panel shows four lines of SAVEDATA_DETAIL and then "...". Lint printf-built details with their values filled in.
 - `SKILL.md` (copy into `tools/`): the list of helpers the build imports leaves out `gim.py` on PSP; a skill script imported by the build also breaks a plugin-less clone. Look the skill up only when a QA tool runs, and test a fresh clone with `TRANSLATE_SKILL` pointing nowhere.
+- `references/platform-psp.md` (PPSSPP debugger): numbers in breakpoint expressions and log formats are hexadecimal (`[a1+0x10]`). A log breakpoint that doesn't stop (`enabled=false, log=true, logFormat=...`, emulator started with `--log --loglevel=1`) records every drawn string; the emulator buffers its log, so make it log filler before closing it (`stage.flush`).
+- `references/platform-psp.md` (text log): a line with colour codes reaches the draw routine piece by piece. Join neighbouring pieces before matching them to the script.
+- `references/emulator-qa.md` (Stress saves): the stress save found four overflows that no list tour had, because it puts the widest name and the largest count in the same row.
+- `references/platform-psp.md` (layout hook): a hook keyed by position also catches other screens' strings at the same position. Look for other users of the key (`windows_probe.py --boot`), or move one of them by a pixel in code.
+- `scripts/sheet.py` / `vqa.py`: a sheet over about 1,000 px wide is unreadable once paired with the original's.
+- Git Bash: an empty `python -` opens a prompt that never ends in a background task. Always give it a heredoc with content.

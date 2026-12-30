@@ -96,7 +96,7 @@ def g0022():
         clear(img, box)
     # 42 px cannot hold the words: the sprite moves to a wider free cell and grows to the left of the Japanese
     label(img, "Skill Lv.", SKILL, (137, 98, 52, 20))
-    move("g0022", (78, 98, 42, 20), (137, 98, 52, 20), -5, 0)
+    move("g0022", (78, 98, 42, 20), (137, 98, 52, 20), -2, 0)  # clear of the screen's left edge
     gfx.save("g0022", img)
 
 

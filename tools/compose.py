@@ -31,7 +31,9 @@ ROOMIER = {
     # The chosen song on the dance panel: one line when it fits squeezed to 0.8, else two lines raised 8 px.
     "m2742b3c6_150": (290, 1), "m1db09151_150": (290, 1),
     "madfc2c77_150": (280, 2),"madfc2c77_160": (200, 2), "mc412a28f_150": (280, 2), "mc412a28f_160": (200, 2),
-    "mf423b4dd_1e0": (220, 1), "mff3a8f60_540": (283, 1), "mf8c3e138_20": (218, 1),
+    # "Dance Song 180 BPM" in the song list: one line as in the original, squeezed to 0.87
+    **{f"{table}_{row}0": (200, 1) for table in ("madfc2c77", "mc412a28f") for row in "abcde"},
+    "mf423b4dd_1e0": (220, 1),"mff3a8f60_540": (283, 1), "mf8c3e138_20": (218, 1),
     "m49152664_1e0": (229, 1), "m49152664_e0": (233, 1), "m49152664_f0": (224, 1), "m90740923_3c0": (560, 2),
     "m90740923_3e0": (560, 3),  # "Produced by", a blank line and the company, the original's own three lines
     # The rest were seen on the built disc with tools/debug/windows_probe.py and screenshots (docs/re/text.md 4e).
@@ -314,6 +316,8 @@ def build(row, text):
         text = "\n".join(wrap(part, wide) for part in text.split("\n"))
     if in_help_bar(row):
         text = text.replace("\n", " \n")
+    if follows_help(row):
+        text = "  " + text
     if bare(text) and not bare(body(row)):
         text += " "
     return tag(row) + text + tail
@@ -323,6 +327,11 @@ def in_help_bar(row):
     """The menus' bottom bar draws a text's lines end to end on one row, so each join keeps a space and the whole
     text has to fit the `help` width; a battle window shows the same text on separate lines."""
     return "help" in windows.groups(row)
+
+
+def follows_help(row):
+    """The help bar draws a union skill's members after its help, one blank too early, so this text starts with two."""
+    return windows.group(row) == "partners"
 
 
 def bare(text):
@@ -335,7 +344,7 @@ def plain(row, stored):
     r"""Prose with only the forced breaks left, as `\n`."""
     text = stored[len(tag(row)):] if stored.startswith(tag(row)) else stored
     text = text[:TAIL.search(text).start()].strip("\n").replace(" \n", "\n")
-    if CENTRED.match(body_raw(row)) or bare(text.strip(" ")):
+    if CENTRED.match(body_raw(row)) or bare(text.strip(" ")) or follows_help(row):
         text = text.strip(" ")
     joined = text.replace("\n", " ")
     return joined if build(row, joined) == stored else text.replace("\n", "\\n")

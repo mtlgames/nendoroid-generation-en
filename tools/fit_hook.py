@@ -17,6 +17,8 @@ LEFT, CENTRE, RIGHT = 0, 1, 2
 # 3 = 0.9x, 4 = 1.0x. X is the one the screen passes (tools/debug/windows_probe.py prints it).
 FIT = (
     (397, LEFT, 2, 24, None, False),     # "Back" beside the next button icon at x 430
+    (399, LEFT, 2, 26, None, False),     # the same button on the equipment pages
+    (370, RIGHT, 2, 49, None, False),    # shop: "Quantity" after its d-pad icon, which ends at x 320
     (275, LEFT, 2, 62, None, False),     # character menu: "Gear Skill" before the L/R icon
     (421, RIGHT, 2, 125, None, False),   # character menu: skill list
     (437, RIGHT, 2, 135, None, False),   # character menu: gear list
@@ -26,7 +28,11 @@ FIT = (
     (34, LEFT, 2, 137, None, False),     # dance: song list
     (23, LEFT, 2, 168, None, JOIN),      # dance: chosen song over "High Score"
     (120, CENTRE, 3, 232, None, JOIN),   # place name: one line on its dark band, as in the Japanese
-    (32, LEFT, 2, 168, None, False),     # equipment: gear list
+    (32, LEFT, 2, 154, None, False),     # equipment: gear list, before its scroll bar at x 188
+    (36, LEFT, 2, 160, None, False),     # equipment: the gear one member wears, in a panel that ends at x 200
+    (468, RIGHT, 2, 108, None, False),   # equipment: the same after the kind icons, which end at x 357
+    (343, LEFT, 2, 120, None, False),    # equipment: effects ("Maximum HP +50%") in the panel that ends at x 468
+    (50, CENTRE, 2, 90, None, False),   # options: labels on their buttons, which end at x 98
     (44, LEFT, 2, 157, None, False),     # shop: names before the price
 )
 END = -0x8000
@@ -143,9 +149,9 @@ def program():
             ("lh", "t7", 4, "s0"), ("bgez", "t7", "limit"), ("nop",), ("subu", "t7", "zero", "t7"),
             "limit", ("mtc1", "t7", "f4"), ("cvt.s.w", "f4", "f4"),
             ("c.le.s", "f0", "f4"), ("nop",), ("bc1t", "place"), ("nop",),
-            # a joined title that would be squeezed below 0.8 goes back to two lines, 8 px higher
+            # a joined title that would be squeezed below 0.6 goes back to two lines, 8 px higher
             ("beq", "s1", "zero", "squeeze"), ("nop",),
-            ("lui", "t7", 0x3f4c), ("ori", "t7", "t7", 0xcccd), ("mtc1", "t7", "f6"), ("mul.s", "f6", "f0", "f6"),
+            ("lui", "t7", 0x3f19), ("ori", "t7", "t7", 0x999a), ("mtc1", "t7", "f6"), ("mul.s", "f6", "f0", "f6"),
             ("c.le.s", "f6", "f4"), ("nop",), ("bc1t", "squeeze"), ("nop",),
             ("addiu", "t5", "zero", -2), ("sh", "t5", 0, "s1"),
             ("lui", "t7", 0x4100), ("mtc1", "t7", "f6"), ("lwc1", "f8", 0x4c, "s2"), ("sub.s", "f8", "f8", "f6"),

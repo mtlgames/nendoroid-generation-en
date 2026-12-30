@@ -46,3 +46,35 @@ All major game modes are explicit `KITY::PSP::Scene` / Phase classes:
   - `CGameData` at `*(BASE + 0x234538)` and `CProgressManager` at `*(BASE + 0x234540)` map 1:1 to `ULJS00441GAME0000/SAVE.DAT` (`0x9b28` bytes, magic `NNDG`, 64-bit checksum at `0x1670e8` verified on both `GAME0000` and `SYSTEM`; full map in `tools/debug/save_layout.md`).
   - String viewer hook: `ConvertUtf8ToUtf16` at `BASE + 0x0d1494` (`$a0 = CMessageRenderer*`, `$a1 = utf8_ptr`); safe 2048-byte scratch buffer at `a0 + 0x4940 + (((*(a0 + 0x6940) + 2) & 3) << 11)`.
   - `tools/debug/ppsspp-plain-save.ini` sets `EncryptSave = False` inside `[SystemParam]` for plain `SAVE.DAT` capture/edit/load verification.
+
+## 6. Steering the game to a screen (phase 8, `tools/debug/stage.py`)
+All **verified** by the tour's screenshots. Addresses are ELF addresses.
+- Code words changed in RAM (`stage.PATCHES`): the battle script a battle runs (0x8A11C), who starts a battle (0xC124C),
+  how many minigames the character's room offers (0xF6570), the union skill of the character page's rows (0x119910,
+  0x11997C, 0x11A9EC, 0x11AA64). A character's own unique skills are data: `*(0x234538)`, 0x154 bytes a character, ids at
+  +0x118 and +0x11c (0 to 37).
+- The arc card: the word at `*(0x226370) + 0x1740 + 0x1F4`, once the map script has loaded it (0 to 7).
+- Battles: the fighters start at `*(*(battle phase + 0xD4) + 0xCA88)`, 0x4C0 bytes each, 4 of the party and 4 enemies;
+  +0x338 = 1 is a knocked-out one. That reaches Mission Clear and GAME OVER.
+- Missions (`table/mission/*_00.bin`, 292-byte records): words 54-57 the characters a mission asks for, 58-61 those it
+  bars, word 62 the smallest and largest party. No mission on the disc sets any, so the "Terms" texts and the warning
+  box show only with a record changed in RAM. Status bytes: progress + 0x10 (main), + 0x80 (sub), + 0x100 (free).
+- On a map only the analog stick walks: `input.analog.send` (`Stage.walk`).
+- The result box of a dance picks its text while the dance loads, about 2,900 frames before it shows. Texts put in
+  afterwards don't show, and swapping the table near the end crashed the game once.
+- "Rest", "Wake Up", "Endless" and "Which mode?" in the character's room come up with no flag that was tried.
+
+## 7. A visual-QA round (phase 8)
+1. Build with no emulator holding the ISO open.
+2. `warp.py regen tools/debug/scenes.tsv --rom build/nendoroid_generation_en.iso --out work/qa/tour_states --jobs 5`
+3. `tour.py` (all screens, about 12 minutes) and `talk_tour.py` (every dialogue line, about 10), into `work/qa/tour/`.
+   A job fails when a text it means to show was not drawn. `tour.py --jp` makes the original's sheets once.
+4. `python -X utf8 tools/qa.py init`, then `skill.py qa_gate.py todo work/qa/manifest.tsv work/qa/verdicts --out-dir
+   work/qa/chunks` and `skill.py vqa.py codex CHUNK.. --verdicts work/qa/verdicts --brief docs/visual-qa-brief.md
+   --glossary glossary.md --jp work/qa/tour_jp`.
+   Sheets are at most 1000 x 768 (dialogue 2000 x 768): codex called taller ones "unreadable at sheet scale".
+5. `python -X utf8 tools/qa.py` is the whole phase 8 check.
+6. `python -X utf8 tools/debug/old_install.py`: a memory stick with the Japanese Data Install (NG-1), once a build.
+
+Wait for `exit 0` in the build's own output, not in an old log: a state made while the ISO is being written is worthless.
+The machine is shared: more than about five emulators of ours, and jobs fail with "debugger port never opened".

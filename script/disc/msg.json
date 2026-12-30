@@ -6559,7 +6559,7 @@
   "jp": "ミッション参加条件を満たしていません。",
   "status": "done",
   "notes": "",
-  "en": "You don't meet the\nrequirements to\njoin this mission."
+  "en": "Mission requirements not met."
  },
  {
   "id": "mb561e48c_a0",
@@ -6593,7 +6593,7 @@
   "jp": "【参加禁止】",
   "status": "done",
   "notes": "",
-  "en": "Not Allowed"
+  "en": "Banned"
  },
  {
   "id": "mb561e48c_c0",
@@ -8531,7 +8531,7 @@
   "jp": "ナゾの地下空洞・地下10階",
   "status": "done",
   "notes": "",
-  "en": "Mysterious Cavern\nUnderground Level 10"
+  "en": "Mysterious Cavern B10"
  },
  {
   "id": "mea0a058d_700",
@@ -8548,7 +8548,7 @@
   "jp": "ナゾの地下空洞・地下20階",
   "status": "done",
   "notes": "",
-  "en": "Mysterious Cavern\nUnderground Level 20"
+  "en": "Mysterious Cavern B20"
  },
  {
   "id": "mea0a058d_710",
@@ -8565,7 +8565,7 @@
   "jp": "ナゾの地下空洞・地下30階",
   "status": "done",
   "notes": "",
-  "en": "Mysterious Cavern\nUnderground Level 30"
+  "en": "Mysterious Cavern B30"
  },
  {
   "id": "mea0a058d_720",
@@ -8582,7 +8582,7 @@
   "jp": "ナゾの地下空洞・地下40階",
   "status": "done",
   "notes": "",
-  "en": "Mysterious Cavern\nUnderground Level 40"
+  "en": "Mysterious Cavern B40"
  },
  {
   "id": "mea0a058d_730",
@@ -8599,7 +8599,7 @@
   "jp": "ナゾの地下空洞・地下50階",
   "status": "done",
   "notes": "",
-  "en": "Mysterious Cavern\nUnderground Level 50"
+  "en": "Mysterious Cavern B50"
  },
  {
   "id": "mea0a058d_740",
@@ -8616,7 +8616,7 @@
   "jp": "ナゾの地下空洞・地下60階",
   "status": "done",
   "notes": "",
-  "en": "Mysterious Cavern\nUnderground Level 60"
+  "en": "Mysterious Cavern B60"
  },
  {
   "id": "mea0a058d_750",
@@ -8633,7 +8633,7 @@
   "jp": "ナゾの地下空洞・地下70階",
   "status": "done",
   "notes": "",
-  "en": "Mysterious Cavern\nUnderground Level 70"
+  "en": "Mysterious Cavern B70"
  },
  {
   "id": "mea0a058d_760",
@@ -8650,7 +8650,7 @@
   "jp": "ナゾの地下空洞・地下80階",
   "status": "done",
   "notes": "",
-  "en": "Mysterious Cavern\nUnderground Level 80"
+  "en": "Mysterious Cavern B80"
  },
  {
   "id": "mea0a058d_770",
@@ -8667,7 +8667,7 @@
   "jp": "ナゾの地下空洞・地下90階",
   "status": "done",
   "notes": "",
-  "en": "Mysterious Cavern\nUnderground Level 90"
+  "en": "Mysterious Cavern B90"
  },
  {
   "id": "mea0a058d_780",
@@ -8684,7 +8684,7 @@
   "jp": "ナゾの地下空洞・地下100階",
   "status": "done",
   "notes": "",
-  "en": "Mysterious Cavern\nUnderground Level 100"
+  "en": "Mysterious Cavern B100"
  },
  {
   "id": "mea0a058d_790",
@@ -9177,6 +9177,6 @@
   "jp": "ナゾの地下空洞・地下[NUM FLOOR]階",
   "status": "done",
   "notes": "",
-  "en": "Mysterious Cavern\nUnderground Level [NUM FLOOR]"
+  "en": "Mysterious Cavern B[NUM FLOOR]"
  }
 ]

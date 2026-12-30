@@ -35,3 +35,14 @@ Made by the agent during phase 6 under D6 (pre-approved, sensible defaults). The
 | A11 | 2026-12-30 | People with a different name in battle than in talk | either name | One name each: Road Warrior, Lieutenant Colonel, Chinese Dress Girl, Japanese Chef, Young Lady. `batches.py lint` compares them. |
 | A13 | 2026-12-30 | Data Install with a rebuilt disc (NG-1) | ignore the installed copy, ship an English copy, leave the crash | The game ignores the installed copy and reads the disc. An English install copy would put about 300 MB of re-encrypted game data in the patch. Installing still works but no longer shortens loading; listed under "Waiting on the user". |
 | A12 | 2026-12-30 | Room speech marked as a draft by the developers (`me491a92c_c0`) | keep the variable, keep "as always" | Three lines run over the balloon, so the present's name is left to the popup that follows. The draft note stays. |
+
+Made by the agent during phase 8 under D6.
+
+| # | Date | Question | Options | Decision and reason |
+|---|---|---|---|---|
+| A14 | 2026-12-31 | Long gear names on the equipment page | shorten the names, squeeze them | Squeezed into their cell by the layout hook (at most to 0.66 on the member page, where the cell is 108 px). Every name stays whole, as with A9. |
+| A15 | 2026-12-31 | "※参加メンバー(...)" after a union skill's help | "* With ...", "(With ...)" | "(With A, B and C)": it follows the help on the same scrolling line, where an asterisk reads like a footnote. |
+| A16 | 2026-12-31 | Strings the tours can't log (`docs/text_unshown.tsv`) | drop, waive | Waived with a reason each: the PSP's own save panel and home menu, rows that are only a variable, the developers' "Chapter N Title" table, and one room heading no flag brings up. |
+| A17 | 2026-12-31 | Place names wider than their one-line band | two lines, shorten, squeeze | One line, squeezed by the layout hook to no less than 0.6. On two lines they stuck out above and below the band; the original has one line. |
+| A18 | 2026-12-31 | Floors of the Mysterious Cavern (地下N階) | "Underground Level N", "BN" | "B10", as floors are numbered in buildings: "Mysterious Cavern Underground Level 100" could only be shown very small. |
+| A19 | 2026-12-31 | サブミッション | "Sub-Mission", "Sub Mission" | "Sub Mission", as the redrawn heading beside "Main Mission" has it. |

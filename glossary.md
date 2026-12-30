@@ -153,7 +153,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 |---|---|---|---|---|
 | ミッション / みっしょん | mission / missions / Mission | | | quest |
 | メインミッション | Main Mission | | | |
-| サブミッション | Sub-Mission | | | |
+| サブミッション | Sub Mission | | | |
 | リタイア | give up / Give Up / Give up / gave up | | leave a mission | retire |
 | あたっかー | Attacker / Attackers | | battle role: physical, HP damage | |
 | ぱふぉーまー / パフォーマー | Performer / Performers | | battle role: mental, crystal damage | |

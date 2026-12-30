@@ -63,6 +63,8 @@ def group(row):
         return "battle-quote"
     if key.startswith("ndchdialog"):
         return "room-talk"
+    if key == "item_exp":
+        return "skill-info"  # a battle's item list has the skill list's help box
     if key.endswith("_exp"):
         return "help"
     if key in ("accessory", "body", "leg", "hair", "martialarts", "gun", "rod", "sword", "pole"):
@@ -82,7 +84,7 @@ def group(row):
     if key == "systemmessage":
         return "choice" if n < 2 else "popup"
     if key == "immenu":
-        return "hub" if n < 6 else "popup"
+        return "hub" if n < 6 else {7: "notice", 8: "terms", 9: "terms"}.get(n, "popup")
     if key == "optionmenu":
         if n in (1, 2):
             return "button"
@@ -102,11 +104,11 @@ def group(row):
             return "time" if n == 7 else "gold"
         if n in (60, 61):
             return "choice"
-        if n in (23, 24, 47, 48, 49, 50, 55, 56, 57, 58, 68):
+        if n in (23, 24, 39, 47, 48, 49, 50, 55, 56, 57, 58, 68) or 69 <= n <= 80:  # 39, 69-80: an item was used
             return "help"
-        if n in (37, 39) or 69 <= n <= 80 or 83 <= n <= 85:
-            return "popup"
-        return {22: "trait", 36: "heading", 46: "gear", 54: "member",
+        if 83 <= n <= 85:
+            return "partners"
+        return {37: "popup", 22: "trait", 36: "heading", 46: "gear", 54: "member",
                 62: "count", 82: "skill", 86: "hint"}.get(n, "command")
     if key == "missionmenu":
         if n in (1, 2):
@@ -123,15 +125,17 @@ def group(row):
     if key == "shopmenu":
         if n in (3, 4, 7, 8, 27):
             return "button"
-        if n in (5, 17, 18, 22, 23, 40, 41):
+        if n in (5, 15, 17, 18, 22, 23, 40, 41):  # 15 asks in the one-line help bar
             return "help"
-        if n in (15, 16, 42, 43):
+        if n in (16, 42, 43):
             return "popup"
         if n in (19, 26):
             return "price"
         return {6: "heading", 10: "count", 13: "stat", 14: "stat", 20: "gear", 28: "gold",
                 29: "count"}.get(n, "command")
     if key == "dance":
+        if 1 <= n <= 4:
+            return "pause"
         if n in (5, 6):
             return "choice"
         if n in (9, 10):
@@ -140,11 +144,15 @@ def group(row):
             return "heading"
         if 27 <= n <= 38:
             return "help"
-        if n in (7, 8, 26) or n >= 39:
+        if n in (7, 8, 49, 50):
             return "popup"
+        if n in (39, 40, 46):
+            return "dance-learned"
+        if n == 26 or n >= 41:
+            return "dance-result"
         return {19: "track", 20: "score", 21: "score"}.get(n, "dance")
     if key == "ndch":
-        if n in (1, 2, 28, 49):
+        if n in (1, 2, 28):
             return "popup"
         if n in (29, 30):
             return "choice"
@@ -152,7 +160,7 @@ def group(row):
             return "button"
         if 36 <= n <= 47:
             return "attribute" if n == 38 else "stat"
-        return {31: "heading", 48: "help", 50: "help"}.get(n, "room")
+        return {31: "heading", 48: "help", 49: "help", 50: "popup"}.get(n, "room")
     return {"battlemenu": "battle", "battlesystem": "battle-quote",
             "battleresult": "loot" if n == 0 else "result", "character": "party",
             "enemy": "target", "chapter": "heading", "face": "member",

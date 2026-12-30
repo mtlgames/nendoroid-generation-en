@@ -184,7 +184,8 @@ def ensure_seed_save(iso: Path) -> Path:
 
 
 def run_scene(iso: Path, out_dir: Path, row: tuple[str, str, str, int, str], timeout: int = 90,
-              *, seed=None, follow=None, dlc=None) -> str | None:
+              *, seed=None, follow=None, dlc=None, flags=(), begin=None) -> str | None:
+    """follow(run) replaces saving the state; begin(run) is called at frame 0; flags go to the emulator."""
     name, kind, proof_phase, frames, arg = row
     run_dir = out_dir / "_run" / name
     shutil.rmtree(run_dir, ignore_errors=True)
@@ -201,9 +202,11 @@ def run_scene(iso: Path, out_dir: Path, row: tuple[str, str, str, int, str], tim
         psp.seed_saves(str(ms), str(sav_dir))
         extra = [f"--appendconfig={PLAIN_INI}"]
 
-    run = psp.Run(psp.find_emu(None), str(iso), str(run_dir), memstick=str(ms), extra=extra)
+    run = psp.Run(psp.find_emu(None), str(iso), str(run_dir), memstick=str(ms), extra=[*extra, *flags])
     run.ws.s.settimeout(min(timeout, 25))
     try:
+        if begin:
+            begin(run)
         if kind == "boot_frame":
             for f, k in [(200, set()), (206, {"left"}), (246, set()), (252, {"circle"}), (258, set())]:
                 run.run_to(f)

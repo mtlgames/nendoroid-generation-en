@@ -112,6 +112,15 @@ Addresses are ELF addresses (load base `0x08804000`).
     which squeezes, joins or moves the strings listed in `fit_hook.FIT`, keyed by X, alignment and size index. Another
     string with the same key is squeezed too if it is wider than the limit: run the probe before adding a row.
   - Speech in the character's room goes through `0xceb58` from `0x102f28`; its Y is the constant at `0x102ef0`.
+- **verified** (phase 8 tours):
+  - The battle's item list: names at x 8, counts right-aligned at the constant of `0xb2b18` (moved from 220 to 244).
+    The item's help below it uses three lines of 270 px, the same message as the menu's help bar.
+  - The name over the portrait when an item is used: the constant at `0x1202d0` (moved from 376 to 378, out of the way of
+    the mission page's column in `fit_hook.FIT`).
+  - What an item did ("Mood went up!") shows in the help bar, on one line.
+  - A union skill's members are drawn after its help in the help bar, which scrolls. They start one blank too early, so
+    the text has two leading blanks (`compose.follows_help`).
+  - The result box of a dance is one line of 350 px, two when a skill is learned.
 
 ## 4e. Width exceptions and the save detail (phase 7 review)
 - The lint's limit is the measured box of `docs/boxes.tsv`; the Japanese string's length is no limit. A row over it is

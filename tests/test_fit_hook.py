@@ -9,6 +9,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
 
 import compose  # noqa: E402
 import fit_hook  # noqa: E402
+import windows  # noqa: E402
 
 BASE = 0x20d500
 
@@ -44,4 +45,11 @@ def test_dance_panel_titles():
     width, = [f[3] for f in fit_hook.FIT if f[0] == 23]
     joined = compose.width("♪A Wonderful Generation") * 0.8  # size index 2
     assert joined * 0.8 <= width
-    assert compose.width("♪Love-Colored Master Spark - Generation Edit.") * 0.8 * 0.8 > width
+    assert compose.width("♪Love-Colored Master Spark - Generation Edit.") * 0.8 * 0.6 > width
+
+
+def test_place_names_take_one_line():
+    """The band behind a place name is one line high: every name must join."""
+    width, = [f[3] for f in fit_hook.FIT if f[0] == 120]
+    names = [r["en"] for _, rows in compose.blocks() for r in rows if windows.group(r) == "area"]
+    assert names and max(compose.width(n.replace("\n", " ")) for n in names) * 0.9 * 0.6 <= width  # size index 3

@@ -26,7 +26,12 @@ INSTALL = {0x20e920: (0x504b2e5c, 0x4f4e2e5c)}
 MEASURE = {0xd56a4: (0x14950003, 0x10000003)}  # bne $a0, $s5, +3 -> b +3
 # The character's speech in her room starts at y 18, on top of the place name; 26 keeps two lines inside the balloon.
 BALLOON = {0x102ef0: (0x3c044190, 0x3c0441d0)}  # lui $a0, 18.0f -> 26.0f
-ALL = {**NAMEPLATE, **INSTALL, **MEASURE, **BALLOON}
+# The battle's item list has 40 px free after its counts, and long item names need them: the counts end at x 244.
+COUNTS = {0xb2b18: (0x3c04435c, 0x3c044374)}  # lui $a0, 220.0f -> 244.0f
+# The name of the one who gets the item, over the portrait: x 376 is also the mission page's value column, which
+# fit_hook.FIT moves. 378 keeps the name out of that and nearer the middle of its plate.
+CHIP = {0x1202d0: (0x3c0543bc, 0x3c0543bd)}  # lui $a1, 376.0f -> 378.0f
+ALL = {**NAMEPLATE, **INSTALL, **MEASURE, **BALLOON, **COUNTS, **CHIP}
 
 
 def build(elf, block):

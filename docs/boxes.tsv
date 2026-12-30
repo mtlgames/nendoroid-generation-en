@@ -47,6 +47,7 @@ target	px	206	work/qa/marker/detail/battle_cmd_02.png	1 x323-478 right aligned a
 battle-quote	px	400	work/qa/marker/detail/battle_result_00.png	3 x40-445
 result	px	352	work/qa/marker/detail/battle_result_01.png	1 x56-410 before cursor
 loot	px	203	work/qa/marker/detail/battle_result_02.png	1 x145-300 before count, once drawn at 0.75x (docs/polish.md)
+pause	px	126	work/qa/tour/dance_play/0001_pause.png	1 x176-305 centered, the box is as wide as its title "Pause Menu"
 dance	px	186	work/qa/marker/tour/dance_menu.png	1 x34-180 at 0.75x
 track	px	220	work/qa/marker/tour/dance_menu.png	1 x23-191 at 0.75x
 score	px	100	work/qa/marker/tour/dance_menu.png	1 x23-98 before score at 0.75x
@@ -63,3 +64,8 @@ save-label	px	284	work/qa/marker/detail/load_menu_00.png	1 x175-466 PSP subtitle
 save-detail	px	400	work/qa/marker/detail/load_menu_00.png	4 x175-466 PSP detail, whose font is about 0.7 of the game font
 save-value	px	330	work/qa/marker/detail/load_menu_00.png	1 x175-466 inside a detail line, PSP font
 hint	px	90	work/qa/marker/tour/obeya_equip.png	1 x276-343 before shoulder icon at 0.75x on the character page
+notice	px	308	work/qa/tour/requirements/0000_caution.png	1 x86-394 centered under "!!Caution!!"
+terms	px	84	work/qa/tour/requirements/0001_page0.png	1 x100-184 before the names at x190
+dance-result	px	350	work/qa/tour/dance_end/0006_message0.png	1 x65-415 centered in the box of the screen after a dance
+dance-learned	px	350	work/qa/tour/dance_end/0006_message0.png	2 as dance-result; the original has two lines too
+partners	px	1000	work/qa/tour/unions/0000_union0_0.png	1 follows a skill help in the bottom bar, which scrolls when the two are wider than the screen

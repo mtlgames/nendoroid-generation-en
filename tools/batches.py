@@ -184,6 +184,10 @@ def problems(row, stored, terms):
     if compose.bare(text) and not compose.bare(compose.body(row)):
         out.append("only a variable left: the game hangs on this (docs/re/text.md)")
     prose = plain.replace(" \n", "\n") if compose.in_help_bar(row) else plain
+    if compose.follows_help(row):
+        if not prose.startswith("  "):
+            out.append("needs two leading blanks: it is drawn right after the skill's help")
+        prose = prose[2:]
     if not compose.CENTRED.match(compose.body_raw(row)) and not compose.bare(text.strip(" ")) and re.search(r"  |(?:^|\n) | (?:\n|$)", prose.strip("\n")):
         out.append("stray blank (double, leading or trailing)")
     if codes(row["jp"]) - LEFT_OUT.get(row["id"], Counter()) != codes(stored):
